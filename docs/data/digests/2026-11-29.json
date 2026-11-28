@@ -1,0 +1,76 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T06:13:13.509989+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 5,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "米OpenAIなどは11月27日（現地時間）、Appleが元社員を再雇用してOpenAIの未発表端末の機密情報を入手し、両社に共通する取引先に圧力をかけて開発を妨げたとして、Appleを反訴した。Appleが7月に起こした営業秘密をめぐる訴訟で、米カリフォルニア州北部地区連邦地裁に反訴状を提出した。ロイターによると、A",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、OPENAI",
+   "item": {
+    "id": "e257d5c810dea171",
+    "title": "OpenAI、Appleを反訴　Appleが未発表端末の機密を入手し、取引先に圧力をかけたと主張",
+    "url": "https://japan.cnet.com/article/35255544/",
+    "source_name": "CNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "米OpenAIは、12月から有料プラン「Plus」「Pro」「Business」でChatGPTとソフトウェア開発支援ツール「Codex」の利用枠を共通化すると、公式ヘルプで明らかにした。ChatGPTで使った分とCodexで使った分を、同じ枠から差し引く仕組みになる。",
+   "so_what": "（自動要約なし）スコアの根拠: OPENAI",
+   "item": {
+    "id": "320a2e25d07559f9",
+    "title": "ChatGPTとCodex、12月から利用枠を共通化　Plus・Pro・Businessが対象",
+    "url": "https://japan.cnet.com/article/35255534/",
+    "source_name": "CNET Japan",
+    "category": "その他",
+    "region": "domestic",
+    "score": 19
+   }
+  },
+  {
+   "point": "アスカネットは11月25日、島根県松江市の松江しんじ湖温泉駅に、空中に浮かぶAI案内係と話せる観光案内システムを導入したと発表した。観光客は人物型のアバターに話しかけて、市内の観光スポットや飲食店、交通手段などを尋ねられる。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ",
+   "item": {
+    "id": "e0b68a59e9ae8030",
+    "title": "「空中ホログラム映像」で観光案内　アスカネット、温泉駅に導入",
+    "url": "https://japan.cnet.com/article/35255514/",
+    "source_name": "CNET Japan",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 19
+   }
+  },
+  {
+   "point": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "so_what": "（自動要約なし）スコアの根拠: OPENAI",
+   "item": {
+    "id": "da0dc6110f1178a4",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "source_name": "TechCrunch (AI)",
+    "category": "投資・M&A",
+    "region": "global",
+    "score": 17
+   }
+  },
+  {
+   "point": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+   "so_what": "（自動要約なし）",
+   "item": {
+    "id": "3973f080fe72e258",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "source_name": "TechCrunch (AI)",
+    "category": "技術・モデル",
+    "region": "global",
+    "score": 9
+   }
+  }
+ ],
+ "watchlist": []
+}
