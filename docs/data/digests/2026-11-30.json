@@ -1,0 +1,76 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T06:25:43.330872+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 5,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ",
+   "item": {
+    "id": "f41be86037909918",
+    "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+    "source_name": "ITmedia AI+",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 19
+   }
+  },
+  {
+   "point": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探りま",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ",
+   "item": {
+    "id": "837093bb979eb69f",
+    "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+    "source_name": "ITmedia AI+",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 18
+   }
+  },
+  {
+   "point": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "so_what": "（自動要約なし）スコアの根拠: ANTHROPIC",
+   "item": {
+    "id": "7441c59b5063247a",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source_name": "TechCrunch (AI)",
+    "category": "投資・M&A",
+    "region": "global",
+    "score": 17
+   }
+  },
+  {
+   "point": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "so_what": "（自動要約なし）スコアの根拠: OPENAI",
+   "item": {
+    "id": "da0dc6110f1178a4",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "source_name": "TechCrunch (AI)",
+    "category": "投資・M&A",
+    "region": "global",
+    "score": 17
+   }
+  },
+  {
+   "point": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを...",
+   "so_what": "（自動要約なし）",
+   "item": {
+    "id": "84201dc787cafe39",
+    "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+    "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+    "source_name": "Publickey",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 16
+   }
+  }
+ ],
+ "watchlist": []
+}
