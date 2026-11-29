@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-11-29T04:35:38.651606+09:00",
+ "generated_at": "2026-11-29T11:56:15.260581+09:00",
  "runs": [
+  {
+   "at": "2026-11-29T11:56:15.260581+09:00",
+   "slot": "昼",
+   "fetched": 10,
+   "added": 3,
+   "enriched": 0
+  },
   {
    "at": "2026-11-29T04:35:38.651606+09:00",
    "slot": "朝",
@@ -203,16 +210,81 @@
    "fetched": 141,
    "added": 19,
    "enriched": 0
-  },
-  {
-   "at": "2026-11-19T12:05:55.078710+09:00",
-   "slot": "昼",
-   "fetched": 156,
-   "added": 66,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "f41be86037909918",
+   "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+   "title_original": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+   "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "summary_original": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "source_id": "itmedia_ai",
+   "source_name": "ITmedia AI+",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "企業導入",
+   "published_at": "2026-11-29T08:00:00+09:00",
+   "collected_at": "2026-11-29T11:56:15.260581+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 19,
+   "priority": "reference",
+   "reasons": [
+    "企業導入カテゴリ"
+   ]
+  },
+  {
+   "id": "837093bb979eb69f",
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "title_original": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+   "summary_original": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "source_id": "itmedia_ai",
+   "source_name": "ITmedia AI+",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "企業導入",
+   "published_at": "2026-11-29T08:00:00+09:00",
+   "collected_at": "2026-11-29T11:56:15.260581+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 18,
+   "priority": "reference",
+   "reasons": [
+    "企業導入カテゴリ"
+   ]
+  },
+  {
+   "id": "7441c59b5063247a",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "title_original": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "summary_original": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-11-29T05:45:00+09:00",
+   "collected_at": "2026-11-29T11:56:15.260581+09:00",
+   "slot": "昼",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 17,
+   "priority": "reference",
+   "reasons": [
+    "ANTHROPIC"
+   ]
+  },
   {
    "id": "da0dc6110f1178a4",
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -14747,106 +14819,36 @@
     "企業導入カテゴリ",
     "ROI"
    ]
-  },
-  {
-   "id": "4dfb05778661f082",
-   "title": "OpenAI、GPT-6.2 AstraとSolを発表　ChatGPT WorkとCodexで提供開始",
-   "title_original": "OpenAI、GPT-6.2 AstraとSolを発表　ChatGPT WorkとCodexで提供開始",
-   "summary": "OpenAIは、複雑な業務向けのGPT-6.2 Astraと、日常業務向けのGPT-6.2 Solを発表した。ChatGPT Work、Codex、APIを通じて提供する。",
-   "summary_original": "OpenAIは、複雑な業務向けのGPT-6.2 Astraと、日常業務向けのGPT-6.2 Solを発表した。ChatGPT Work、Codex、APIを通じて提供する。",
-   "url": "https://japan.cnet.com/article/35255041/",
-   "source_id": "cnet_jp",
-   "source_name": "CNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-11-18T10:15:00+09:00",
-   "collected_at": "2026-11-18T12:33:37.259097+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 16,
-   "priority": "reference",
-   "reasons": [
-    "OPENAI"
-   ]
-  },
-  {
-   "id": "544dd4fcf4702d55",
-   "title": "「Gemini」、会話履歴を保持しながら学習への利用を拒否できるように",
-   "title_original": "「Gemini」、会話履歴を保持しながら学習への利用を拒否できるように",
-   "summary": "グーグルは「Gemini」の設定を見直し、チャット履歴を保持したまま、会話データをAIモデルの学習に利用させない選択を可能にする。",
-   "summary_original": "グーグルは「Gemini」の設定を見直し、チャット履歴を保持したまま、会話データをAIモデルの学習に利用させない選択を可能にする。",
-   "url": "https://japan.zdnet.com/article/35255042/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-11-18T09:47:00+09:00",
-   "collected_at": "2026-11-18T12:33:37.259097+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 14,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "947d2a09f4bc7f7e",
-   "title": "NVIDIA、フアン氏退任後初の決算　取締役会「正式なCEOは急がず適任者を選ぶ」",
-   "title_original": "NVIDIA、フアン氏退任後初の決算　取締役会「正式なCEOは急がず適任者を選ぶ」",
-   "summary": "NVIDIAは、フアン前CEO退任後初となる第3四半期決算を発表した。売上高は前年同期比103％増と好調を維持。電話会議でジョーンズ会長は、行動規範違反を理由に「前CEOを復帰させる意向はない」と明言した。本人の復帰希望を退けた形で、新CEO探しは社内外から慎重に進めるとしている。",
-   "summary_original": "NVIDIAは、フアン前CEO退任後初となる第3四半期決算を発表した。売上高は前年同期比103％増と好調を維持。電話会議でジョーンズ会長は、行動規範違反を理由に「前CEOを復帰させる意向はない」と明言した。本人の復帰希望を退けた形で、新CEO探しは社内外から慎重に進めるとしている。",
-   "url": "https://www.itmedia.co.jp/news/article/2611/18/2000003280/",
-   "source_id": "itmedia_news",
-   "source_name": "ITmedia NEWS",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "投資・M&A",
-   "published_at": "2026-11-18T09:38:00+09:00",
-   "collected_at": "2026-11-18T12:33:37.259097+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 22,
-   "priority": "reference",
-   "reasons": [
-    "NVIDIA"
-   ]
   }
  ],
- "slot": "朝",
+ "slot": "昼",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "AI関連なし（全20件）",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "AI関連なし（全50件）",
+   "status": "1件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "1件 / 全50件",
+   "status": "AI関連なし（全50件）",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "AI関連なし（全30件）",
+   "status": "1件 / 全30件",
    "ok": true
   },
   {
@@ -14958,7 +14960,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "2件 / 全20件",
+   "status": "3件 / 全20件",
    "ok": true
   },
   {
@@ -14972,7 +14974,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "1件 / 全10件",
+   "status": "AI関連なし（全10件）",
    "ok": true
   },
   {
