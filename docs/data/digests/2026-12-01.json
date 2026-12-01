@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T13:05:39.150257+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You ",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、EU AI ACT、AI ACT、AMAZON",
+   "item": {
+    "id": "ab032c4e503745fa",
+    "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+    "source_name": "AWS Machine Learning Blog",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 45
+   }
+  },
+  {
+   "point": "デジタル庁は、擬人化された政府職員向けのAI基盤「源内」が政府内の課題を解決する様子を描いた漫画を公式XやInstagramで公開した。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア、デジタル庁",
+   "item": {
+    "id": "88ed7744d3f3fe77",
+    "title": "デジ庁のAI「源内」がまさかの擬人化　「メロい」「漫画出している場合じゃない」など賛否　「ネギま！」作者の政務官が描き下ろし",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 39
+   }
+  },
+  {
+   "point": "株式会社日立製作所（以下、日立）は11月30日、製造業向けに「設計製造ナレッジプラットフォーム」の提供を開始した。同プラットフォームは、設計書、部品表（BOM）、故障モード影響解析（FMEA）、不具合情報、保守記録など、これまで部門ごとに分散して管理されていたモノづくりに関するデータや知識を、ネットワーク状に構造化した",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、全社、日立",
+   "item": {
+    "id": "6ed2a2b36086206d",
+    "title": "日立、モノづくりの知識を構造化したデータベースと生成AIを融合して意思決定を高度化する「設計製造ナレッジプラットフォーム」を提供",
+    "url": "https://cloud.watch.impress.co.jp/docs/news/2160502.html",
+    "source_name": "クラウド Watch",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 35
+   }
+  },
+  {
+   "point": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、OPENAI、ANTHROPIC",
+   "item": {
+    "id": "5e96a7c737304ab8",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 35
+   }
+  },
+  {
+   "point": "米Informaticaは現地時間11月17日、「Microsoft Ignite 2026」において、Microsoftとの協業を拡大すると発表した。協業では、Microsoft CopilotおよびMicrosoft Teamsとの統合を新たに提供するとともに、Microsoft FoundryとMicrosoft",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、MICROSOFT、エンタープライズ",
+   "item": {
+    "id": "6eefc1e68c80c5ec",
+    "title": "Informatica、Microsoftとの協業を拡大、エンタープライズデータを「Microsoft Copilot」「Microsoft Foundry」に提供",
+    "url": "https://cloud.watch.impress.co.jp/docs/news/2160039.html",
+    "source_name": "クラウド Watch",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、ANTHROPIC",
+   "item": {
+    "id": "23438729759bc735",
+    "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
+    "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 34
+   }
+  }
+ ],
+ "watchlist": []
+}
