@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T06:34:57.288879+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "OpenAIやAnthropic、Googleなど米テック大手8社は、ポスト量子暗号への早期移行を促す米政府の指針を支持する共同声明を発表した。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア、OPENAI、ANTHROPIC",
+   "item": {
+    "id": "1f0b2a50aa6b41af",
+    "title": "「無視してはならない」――Cloudflare CEOが警鐘　OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 47
+   }
+  },
+  {
+   "point": "引き算で堅実に仕上げるAI、足し算で意図を汲むAI、赤字を悟ると稼働を絞るAI。スペック表には載らない振る舞いを、記者の2モデル比較とPwCの実店舗での実験から紹介。AIに任せる前に読んでおきたい。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、PWC",
+   "item": {
+    "id": "ab7c396d30671408",
+    "title": "AIにも\"性格\"がある　使って分かった任せ方のヒント",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news066.html",
+    "source_name": "ITmedia エンタープライズ",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 40
+   }
+  },
+  {
+   "point": "米Amazon Web Services（AWS）がパートナー企業向けにFDE（Forward Deployed Engineer）の認定プログラムを新設した。まずNTTデータなど22社を認定した。AWSは自社の技術に精通したFDEを増やし、AI（人工知能）関連の製品・サービスの提供拡大に向けた起爆剤にしたい考えだ。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、NTT、AMAZON",
+   "item": {
+    "id": "523b5988d89f8a63",
+    "title": "AWSがFDEの認定制度を新設、パートナー向け　まずNTTデータなど22社",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120400005/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 35
+   }
+  },
+  {
+   "point": "OpenAIはSalesforceとの提携拡大を発表した。音声による顧客情報の確認やAIエージェントへの実務の委任が可能になり、商談準備や見積もり作成を効率化できる。セキュリティと権限管理は既存のSalesforce環境を引き継ぐ。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、OPENAI",
+   "item": {
+    "id": "421ed3b88b5151b3",
+    "title": "ChatGPTでSalesforceの業務フローを実行　権限や承認はどうなる？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "社員のほぼ100％が日常業務でAIを使うというDXCテクノロジー・ジャパンが、次の目標に「全社員FDE化」を掲げた。同社はなぜ全員をFDEにするのか。そもそも、日本企業のAI活用でROIが上がらない原因は何か。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、全社、ROI",
+   "item": {
+    "id": "bab4d757b88ace8e",
+    "title": "「AI利用率ほぼ100％」はゴールではなかった　DXC Japanが次に「全社員FDE化」を掲げる理由",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news022.html",
+    "source_name": "ITmedia エンタープライズ",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "鉄道インフラのデジタル化が進み、設計から施工、運用／保守までのデータ連携が広がる一方、サイバー攻撃への備えやデータの信頼性確保が重要になっている。さらにAIエージェントが設計データを変更する時代には、誰が何を変更したのかを追跡する仕組みも欠かせない。Autodesk 最高信頼責任者に、データ保護の考え方やAIの透明性を",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "af83376338ddcf6f",
+    "title": "鉄道データをどう守り、AIの変更をどう追う？　Autodesk最高信頼責任者に聞く",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news005.html",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 33
+   }
+  }
+ ],
+ "watchlist": []
+}
