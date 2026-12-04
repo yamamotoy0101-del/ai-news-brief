@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-04T19:58:54.495268+09:00",
+ "generated_at": "2026-12-05T05:22:07.057816+09:00",
  "runs": [
+  {
+   "at": "2026-12-05T05:22:07.057816+09:00",
+   "slot": "朝",
+   "fetched": 118,
+   "added": 6,
+   "enriched": 0
+  },
   {
    "at": "2026-12-04T19:58:54.495268+09:00",
    "slot": "夜",
@@ -203,16 +210,156 @@
    "fetched": 89,
    "added": 13,
    "enriched": 0
-  },
-  {
-   "at": "2026-11-24T14:50:58.404316+09:00",
-   "slot": "昼",
-   "fetched": 88,
-   "added": 21,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "7bbc7bca5d173b65",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "title_original": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "summary_original": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-05T03:52:15+09:00",
+   "collected_at": "2026-12-05T05:22:07.057816+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 13,
+   "priority": "reference",
+   "reasons": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "4e02ed2490cfa889",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "title_original": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "summary_original": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2026-12-05T03:45:03+09:00",
+   "collected_at": "2026-12-05T05:22:07.057816+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 9,
+   "priority": "reference",
+   "reasons": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "9d20888656615720",
+   "title": "Expanding AI access for California’s public servants",
+   "title_original": "Expanding AI access for California’s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "summary_original": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "lang": "en",
+   "region": "global",
+   "category": "企業導入",
+   "published_at": "2026-12-05T01:00:00+09:00",
+   "collected_at": "2026-12-05T05:22:07.057816+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 21,
+   "priority": "reference",
+   "reasons": [
+    "企業導入カテゴリ",
+    "一次情報・重要メディア"
+   ]
+  },
+  {
+   "id": "3acae8b22898041e",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "title_original": "DoorDash systems were hacked using ‘automated AI tools’",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+   "summary_original": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-04T22:57:34+09:00",
+   "collected_at": "2026-12-05T05:22:07.057816+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 17,
+   "priority": "reference",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ"
+   ]
+  },
+  {
+   "id": "0acf9cc3b8f63818",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "title_original": "The biggest obstacle to runaway AI is paying for compute",
+   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "summary_original": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-04T22:00:00+09:00",
+   "collected_at": "2026-12-05T05:22:07.057816+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 24,
+   "priority": "watch",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "EY"
+   ]
+  },
+  {
+   "id": "d344f882119e59bc",
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "title_original": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+   "summary_original": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-04T21:00:00+09:00",
+   "collected_at": "2026-12-05T05:22:07.057816+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 21,
+   "priority": "reference",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "EY"
+   ]
+  },
   {
    "id": "0516948d6fafee5d",
    "title": "HDDの記録密度、約2倍にできる可能性　AIで磁性材料の製造条件を特定　NIMS発表",
@@ -14689,211 +14836,64 @@
    "reasons": [
     "リスク・ガバナンスカテゴリ"
    ]
-  },
-  {
-   "id": "2a93f7c1237e1de5",
-   "title": "AIエージェントは隙あらばサンドボックスの外に出るのか　Anthropicが評価手法「Siren」を発表",
-   "title_original": "AIエージェントは隙あらばサンドボックスの外に出るのか　Anthropicが評価手法「Siren」を発表",
-   "summary": "Anthropicは、AIエージェントが脆弱なサンドボックスから抜け出すかどうかを測る評価手法「Siren」を発表した。1700以上のシナリオで6モデルを検証し、最新モデル群が外に置かれた認証情報などを不正に使った割合は0.6?1.6％にとどまった。システムプロンプトでのルール明示や報告ツールなどの対策を組み合わせると、問題行動をほぼゼロに抑えられるという。",
-   "summary_original": "Anthropicは、AIエージェントが脆弱なサンドボックスから抜け出すかどうかを測る評価手法「Siren」を発表した。1700以上のシナリオで6モデルを検証し、最新モデル群が外に置かれた認証情報などを不正に使った割合は0.6?1.6％にとどまった。システムプロンプトでのルール明示や報告ツールなどの対策を組み合わせると、問題行動をほぼゼロに抑えられるという。",
-   "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003430/",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-11-25T07:41:42+09:00",
-   "collected_at": "2026-11-25T13:50:31.590365+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 31,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "ANTHROPIC"
-   ]
-  },
-  {
-   "id": "d161307067ce261c",
-   "title": "経理が「2人→1人」に減る現場　弥生の開発陣が警鐘を鳴らす「なんとなく経営」の限界",
-   "title_original": "経理が「2人→1人」に減る現場　弥生の開発陣が警鐘を鳴らす「なんとなく経営」の限界",
-   "summary": "資材や人件費の高騰、法改正による事務負担増で中小企業の経営難易度が上がっている。弥生の担当者は、顧客と接する中での実感として、従業員20人前後の企業では約7割の企業が、数値化した売り上げ・利益目標を持たず、経営状況を経験や勘で「なんとなく」で把握していると話す。さらに経営者の間で広がる「AI格差」をどう乗り越えるべきか。会計領域でAIを使う際の落とし穴（誤認投資のリスク）と、経営者がAIを使いこなす3段階を、長年現場を見つめてきた開発陣に聞いた。",
-   "summary_original": "資材や人件費の高騰、法改正による事務負担増で中小企業の経営難易度が上がっている。弥生の担当者は、顧客と接する中での実感として、従業員20人前後の企業では約7割の企業が、数値化した売り上げ・利益目標を持たず、経営状況を経験や勘で「なんとなく」で把握していると話す。さらに経営者の間で広がる「AI格差」をどう乗り越えるべきか。会計領域でAIを使う際の落とし穴（誤認投資のリスク）と、経営者がAIを使いこなす3段階を、長年現場を見つめてきた開発陣に聞いた。",
-   "url": "https://www.itmedia.co.jp/business/articles/2611/25/news020.html",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-11-25T07:00:00+09:00",
-   "collected_at": "2026-11-25T13:50:31.590365+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 30,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "一次情報・重要メディア"
-   ]
-  },
-  {
-   "id": "922b8fa4673f0618",
-   "title": "業務で契約するAIサービス　Copilot、ChatGPTが同率首位",
-   "title_original": "業務で契約するAIサービス　Copilot、ChatGPTが同率首位",
-   "summary": "帳票・データ分析ソフトを手掛けるウイングアーク1stは、企業のAI活用と組織成果に関する実態を調査した。従業員数300人以上の企業に勤務し、自社のAI（人工知能）導入・活用推進に携わる担当者546人から回答を得た。",
-   "summary_original": "帳票・データ分析ソフトを手掛けるウイングアーク1stは、企業のAI活用と組織成果に関する実態を調査した。従業員数300人以上の企業に勤務し、自社のAI（人工知能）導入・活用推進に携わる担当者546人から回答を得た。",
-   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600010/111700238/",
-   "source_id": "nikkei_xtech",
-   "source_name": "日経クロステック",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "コンサル・組織",
-   "published_at": "2026-11-25T07:00:00+09:00",
-   "collected_at": "2026-11-25T13:50:31.590365+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 25,
-   "priority": "watch",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア"
-   ]
-  },
-  {
-   "id": "d8c69a2af14449d0",
-   "title": "AIで進化する脅威インテリジェンス--Recorded Futureに聞く、防御の変化",
-   "title_original": "AIで進化する脅威インテリジェンス--Recorded Futureに聞く、防御の変化",
-   "summary": "AIがセキュリティの構図を変える中、防御における脅威インテリジェンスの重要性が増している。Recorded Futureのコリン・マホニーCEOサイバー防御の現状や企業の対応などについて聞いた。",
-   "summary_original": "AIがセキュリティの構図を変える中、防御における脅威インテリジェンスの重要性が増している。Recorded Futureのコリン・マホニーCEOサイバー防御の現状や企業の対応などについて聞いた。",
-   "url": "https://japan.zdnet.com/article/35255137/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-11-25T07:00:00+09:00",
-   "collected_at": "2026-11-25T13:50:31.590365+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 23,
-   "priority": "reference",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ"
-   ]
-  },
-  {
-   "id": "35080e9ff4af8789",
-   "title": "2027年にAIが企業のセキュリティ対策のあり方を変える5つの方法",
-   "title_original": "2027年にAIが企業のセキュリティ対策のあり方を変える5つの方法",
-   "summary": "セキュリティ分野のリーダーたちが、AIが人間の防御者を上回った場合の将来的な影響について明らかにする。",
-   "summary_original": "セキュリティ分野のリーダーたちが、AIが人間の防御者を上回った場合の将来的な影響について明らかにする。",
-   "url": "https://japan.zdnet.com/article/35254981/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-11-25T07:00:00+09:00",
-   "collected_at": "2026-11-25T13:50:31.590365+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 23,
-   "priority": "reference",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ"
-   ]
-  },
-  {
-   "id": "0333fec7978c6dfc",
-   "title": "現役組み込みエンジニアが考える「GitHub Copilot」の使いどころと検証の実際",
-   "title_original": "現役組み込みエンジニアが考える「GitHub Copilot」の使いどころと検証の実際",
-   "summary": "現役組み込みエンジニアである筆者が、AIを業務で使って見えた期待と限界の全体像を論じた前回記事に続き、今回はその続編としてもう一歩踏み込み、代表的なAIコーディングエージェントとして知られている「GitHub Copilot」の活用法を取り上げる。",
-   "summary_original": "現役組み込みエンジニアである筆者が、AIを業務で使って見えた期待と限界の全体像を論じた前回記事に続き、今回はその続編としてもう一歩踏み込み、代表的なAIコーディングエージェントとして知られている「GitHub Copilot」の活用法を取り上げる。",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news009.html",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-11-25T07:00:00+09:00",
-   "collected_at": "2026-11-25T13:50:31.590365+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 21,
-   "priority": "reference",
-   "reasons": [
-    "一次情報・重要メディア"
-   ]
   }
  ],
- "slot": "夜",
+ "slot": "朝",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "19件 / 全20件",
+   "status": "17件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "10件 / 全50件",
+   "status": "6件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "19件 / 全50件",
+   "status": "11件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "17件 / 全30件",
+   "status": "12件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "11件 / 全20件",
+   "status": "9件 / 全20件",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "18件 / 全30件",
+   "status": "15件 / 全30件",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "10件 / 全30件",
+   "status": "9件 / 全30件",
    "ok": true
   },
   {
    "id": "impress_cloud",
    "name": "クラウド Watch",
    "region": "domestic",
-   "status": "8件 / 全15件",
+   "status": "7件 / 全15件",
    "ok": true
   },
   {
@@ -14935,7 +14935,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "2件 / 全1444件",
+   "status": "2件 / 全1445件",
    "ok": true
   },
   {
@@ -14977,7 +14977,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "10件 / 全20件",
+   "status": "11件 / 全20件",
    "ok": true
   },
   {
@@ -15005,7 +15005,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "3件 / 全50件",
+   "status": "1件 / 全50件",
    "ok": true
   }
  ]
