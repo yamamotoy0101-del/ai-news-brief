@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-05T12:30:27.150764+09:00",
+ "generated_at": "2026-12-05T21:29:28.669677+09:00",
  "runs": [
+  {
+   "at": "2026-12-05T21:29:28.669677+09:00",
+   "slot": "夜",
+   "fetched": 54,
+   "added": 0,
+   "enriched": 0
+  },
   {
    "at": "2026-12-05T12:30:27.150764+09:00",
    "slot": "昼",
@@ -202,13 +209,6 @@
    "slot": "昼",
    "fetched": 116,
    "added": 26,
-   "enriched": 0
-  },
-  {
-   "at": "2026-11-25T06:57:03.793746+09:00",
-   "slot": "朝",
-   "fetched": 106,
-   "added": 30,
    "enriched": 0
   }
  ],
@@ -14835,48 +14835,48 @@
    ]
   }
  ],
- "slot": "昼",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "17件 / 全20件",
+   "status": "10件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "6件 / 全50件",
+   "status": "3件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "10件 / 全50件",
+   "status": "7件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "12件 / 全30件",
+   "status": "4件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "10件 / 全20件",
+   "status": "1件 / 全20件",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "13件 / 全30件",
+   "status": "8件 / 全30件",
    "ok": true
   },
   {
@@ -14890,7 +14890,7 @@
    "id": "impress_cloud",
    "name": "クラウド Watch",
    "region": "domestic",
-   "status": "6件 / 全15件",
+   "status": "3件 / 全15件",
    "ok": true
   },
   {
@@ -14932,7 +14932,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "2件 / 全1446件",
+   "status": "1件 / 全1446件",
    "ok": true
   },
   {
@@ -14960,7 +14960,7 @@
    "id": "nvidia",
    "name": "NVIDIA Blog",
    "region": "global",
-   "status": "4件 / 全18件",
+   "status": "AI関連なし（全18件）",
    "ok": true
   },
   {
@@ -14974,7 +14974,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "12件 / 全20件",
+   "status": "6件 / 全20件",
    "ok": true
   },
   {
@@ -14988,7 +14988,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "10件 / 全10件",
+   "status": "3件 / 全10件",
    "ok": true
   },
   {
@@ -15002,7 +15002,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "2件 / 全50件",
+   "status": "AI関連なし（全50件）",
    "ok": true
   }
  ]
