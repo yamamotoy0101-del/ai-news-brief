@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T06:26:24.433369+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 16,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア、NIST、OPENAI",
+   "item": {
+    "id": "819f28e69b8a52d5",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source_name": "OpenAI News",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 46
+   }
+  },
+  {
+   "point": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These fla",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、OPENAI、ANTHROPIC",
+   "item": {
+    "id": "aa094c6772274c77",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source_name": "The Verge (AI)",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 33
+   }
+  },
+  {
+   "point": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、業界初、GOOGLE",
+   "item": {
+    "id": "6dbdc37d9676247b",
+    "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+    "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+    "source_name": "ITmedia NEWS",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 30
+   }
+  },
+  {
+   "point": "メッセージを送るとき、ネットで買い物をするとき、ファイルを共有するとき。私たちは、暗号化によってデータが守られていることを当然のように考えている。暗号化は、情報をそのままでは読み取れない形に変え、ネット上の機密情報をサイバー犯罪から守る。ところが米政府は、AIモデルの性能向上によって、現在使われている暗号の一部にリスク",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ",
+   "item": {
+    "id": "5e6b0e46e8ef746a",
+    "title": "AIによる暗号解読の懸念、私たちはどこまで心配すべきか",
+    "url": "https://japan.cnet.com/article/35255873/",
+    "source_name": "CNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company buildi",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、EY",
+   "item": {
+    "id": "84099a80f39a3bf6",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source_name": "The Verge (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 27
+   }
+  },
+  {
+   "point": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、NVIDIA",
+   "item": {
+    "id": "1df613d9bd9b396b",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 25
+   }
+  }
+ ],
+ "watchlist": []
+}
