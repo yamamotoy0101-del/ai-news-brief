@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-06T21:27:15.007522+09:00",
+ "generated_at": "2026-12-07T04:54:25.039302+09:00",
  "runs": [
+  {
+   "at": "2026-12-07T04:54:25.039302+09:00",
+   "slot": "朝",
+   "fetched": 20,
+   "added": 4,
+   "enriched": 0
+  },
   {
    "at": "2026-12-06T21:27:15.007522+09:00",
    "slot": "夜",
@@ -203,16 +210,99 @@
    "fetched": 95,
    "added": 14,
    "enriched": 0
-  },
-  {
-   "at": "2026-11-26T13:03:39.056559+09:00",
-   "slot": "昼",
-   "fetched": 115,
-   "added": 39,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "de9e873ad9967df9",
+   "title": "Apple could build an App Store for AI agents",
+   "title_original": "Apple could build an App Store for AI agents",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+   "summary_original": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2026-12-07T04:11:59+09:00",
+   "collected_at": "2026-12-07T04:54:25.039302+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 5,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "fb3623615be25da7",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "title_original": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "summary_original": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-12-07T01:32:36+09:00",
+   "collected_at": "2026-12-07T04:54:25.039302+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 11,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "59c6f2f7c7dfd345",
+   "title": "YouTube is demonetizing AI music",
+   "title_original": "YouTube is demonetizing AI music",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+   "summary_original": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-07T01:21:15+09:00",
+   "collected_at": "2026-12-07T04:54:25.039302+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 8,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "8b641ee2db8c8ac6",
+   "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+   "title_original": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+   "summary": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...",
+   "summary_original": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...",
+   "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+   "source_id": "publickey",
+   "source_name": "Publickey",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-07T00:58:21+09:00",
+   "collected_at": "2026-12-07T04:54:25.039302+09:00",
+   "slot": "朝",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 21,
+   "priority": "reference",
+   "reasons": [
+    "生産性"
+   ]
+  },
   {
    "id": "c55dff041f42cc76",
    "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
@@ -14740,104 +14830,9 @@
     "META",
     "AMAZON"
    ]
-  },
-  {
-   "id": "9edbb62c9bcf9b95",
-   "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-   "title_original": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-   "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-   "summary_original": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-   "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "投資・M&A",
-   "published_at": "2026-11-25T22:00:00+09:00",
-   "collected_at": "2026-11-26T06:07:11.585946+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 17,
-   "priority": "reference",
-   "reasons": [
-    "NVIDIA"
-   ]
-  },
-  {
-   "id": "929f2b2360df7688",
-   "title": "Has vibe coding made open source the new normal for synths?",
-   "title_original": "Has vibe coding made open source the new normal for synths?",
-   "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no […]",
-   "summary_original": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no […]",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-   "source_id": "verge_ai",
-   "source_name": "The Verge (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-11-25T22:00:00+09:00",
-   "collected_at": "2026-11-26T06:07:11.585946+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 8,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "570b39bfa866a172",
-   "title": "AI is straining America’s open records systems",
-   "title_original": "AI is straining America’s open records systems",
-   "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…",
-   "summary_original": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…",
-   "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-   "source_id": "mit_tr_ai",
-   "source_name": "MIT Technology Review (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "政策・規制",
-   "published_at": "2026-11-25T19:00:00+09:00",
-   "collected_at": "2026-11-25T22:22:51.223616+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 28,
-   "priority": "watch",
-   "reasons": [
-    "政策・規制カテゴリ",
-    "一次情報・重要メディア"
-   ]
-  },
-  {
-   "id": "6af47c24f2096440",
-   "title": "SB OAI Japan、侵入口を診断する新サービス--初期侵入リスクを可視化",
-   "title_original": "SB OAI Japan、侵入口を診断する新サービス--初期侵入リスクを可視化",
-   "summary": "SB OAI Japanは、AIを活用したサイバーセキュリティ対策サービスPatching as a Service（PaaS）の新メニューとして、「侵入可否診断」の提供を開始した。",
-   "summary_original": "SB OAI Japanは、AIを活用したサイバーセキュリティ対策サービスPatching as a Service（PaaS）の新メニューとして、「侵入可否診断」の提供を開始した。",
-   "url": "https://japan.zdnet.com/article/35255401/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-11-25T17:30:00+09:00",
-   "collected_at": "2026-11-25T22:22:51.223616+09:00",
-   "slot": "夜",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 23,
-   "priority": "reference",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ"
-   ]
   }
  ],
- "slot": "夜",
+ "slot": "朝",
  "sources": [
   {
    "id": "itmedia_ai",
@@ -14857,7 +14852,7 @@
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "3件 / 全50件",
+   "status": "2件 / 全50件",
    "ok": true
   },
   {
@@ -14906,7 +14901,7 @@
    "id": "publickey",
    "name": "Publickey",
    "region": "domestic",
-   "status": "AI関連なし（全15件）",
+   "status": "1件 / 全15件",
    "ok": true
   },
   {
@@ -14990,7 +14985,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "2件 / 全10件",
+   "status": "4件 / 全10件",
    "ok": true
   },
   {
