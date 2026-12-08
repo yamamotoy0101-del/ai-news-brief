@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T12:07:35.537079+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、OPENAI、MICROSOFT、NVIDIA",
+   "item": {
+    "id": "bd9a288cdb2dac58",
+    "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+    "source_name": "ITmedia AI+",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 37
+   }
+  },
+  {
+   "point": "米ナスダック上場を果たした生成AI大手Anthropicで、日本と韓国の広報を1人で担う寒田美緒氏。ZoomやSlackでも1人広報を立ち上げた経験を持つ同氏に、少人数チームでのClaude実践術を聞いた。3時間かかっていた日程調整を1時間以内に短縮した自動化ノウハウや、「アイデア出しの拡張より苦手業務の自動化から始め",
+   "so_what": "（自動要約なし）スコアの根拠: 一次情報・重要メディア、ANTHROPIC",
+   "item": {
+    "id": "8f781d8e556d1734",
+    "title": "日程調整「3時間→1時間」に　Anthropic日韓“1人広報”が明かすClaude実践術",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+    "source_name": "ITmedia AI+",
+    "category": "投資・M&A",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for ever",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、OPENAI、AMAZON",
+   "item": {
+    "id": "c98b6d0aad62a24b",
+    "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+    "source_name": "AWS Machine Learning Blog",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 29
+   }
+  },
+  {
+   "point": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hid",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "f5e8afd938ecc52f",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "source_name": "MIT Technology Review (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 28
+   }
+  },
+  {
+   "point": "AIの利便性の裏には、見過ごせないリスクがある。Microsoft 365 Copilotのガードレールを擦り抜ける3つの攻撃手法が見つかった。攻撃者はメールを送り付けるだけでユーザーの操作を必要とせずにCopilotからの情報流出を引き起こせるという。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、MICROSOFT",
+   "item": {
+    "id": "762bcd36cd10e4f3",
+    "title": "未読メールを送り付けてCopilotから情報を流出　ゼロクリック攻撃「ReLeak」の仕組みと対策",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news024.html",
+    "source_name": "＠IT",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 27
+   }
+  },
+  {
+   "point": "米Anthropic（アンソロピック）と米ハーバード大学の研究者らは、AI（人工知能）モデル「Claude」を使用して8つのタスクにわたってより効率的な量子回路を設計し、量子アルゴリズムで使用される主要な処理に必要な計算リソースの推定量を削減した。",
+   "so_what": "（自動要約なし）スコアの根拠: 一次情報・重要メディア、ANTHROPIC",
+   "item": {
+    "id": "874943ddc4221683",
+    "title": "米Anthropic、量子回路設計にClaude活用　計算リソース推定量を削減",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03098/110400094/",
+    "source_name": "日経クロステック",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 27
+   }
+  }
+ ],
+ "watchlist": []
+}
