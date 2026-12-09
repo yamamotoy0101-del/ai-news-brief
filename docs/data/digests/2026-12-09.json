@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T09:16:09.243017+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "日本生命保険は、全社でのDX（デジタルトランスフォーメーション）推進を強化するため、DX戦略企画部内に「デジタル・AI推進室」を新設した。2026年度からは、これまで部門ごとに進めてきたデジタル化やAI（人工知能）活用に、全社規模の視点で取り組む。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、全社",
+   "item": {
+    "id": "3bf34c8dd82ad654",
+    "title": "部門任せDXと決別、日本生命が90の全社案件　オフィス業務の全プロセスにAI",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120700003/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、MICROSOFT",
+   "item": {
+    "id": "77b763625ca478b9",
+    "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言　2027年上半期の法制化を要請",
+    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 33
+   }
+  },
+  {
+   "point": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、OPENAI、MICROSOFT",
+   "item": {
+    "id": "c2bbf368ec9d0e37",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 32
+   }
+  },
+  {
+   "point": "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "282749093417fac8",
+    "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ　高市政権が示す「成長戦略」の勝ち筋",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、MICROSOFT",
+   "item": {
+    "id": "a60ac911e7b4b36d",
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 28
+   }
+  },
+  {
+   "point": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the perfo",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、NVIDIA、AMAZON",
+   "item": {
+    "id": "e4507a5db64452d1",
+    "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+    "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+    "source_name": "AWS Machine Learning Blog",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 28
+   }
+  }
+ ],
+ "watchlist": []
+}
