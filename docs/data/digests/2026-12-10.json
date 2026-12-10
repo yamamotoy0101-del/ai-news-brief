@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T13:27:24.518751+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "中国外務省の毛寧報道官は現地時間12月8日の定例記者会見で、国連などを通じたAIの安全性を巡る国際協力を支持すると述べた。米Anthropicのダリオ・アモデイCEOの発言を受け、中国も他国と足並みをそろえてAI開発を遅らせる用意があるかと問われたが、明言しなかった。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、ANTHROPIC",
+   "item": {
+    "id": "15522e20adfc80ea",
+    "title": "中国政府、AI開発の減速について明言避ける　米AnthropicのCEO発言受け",
+    "url": "https://japan.cnet.com/article/35256110/",
+    "source_name": "CNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "米Googleは12月9日（現地時間）、メールの返信案作成や会議の日程調整など、複数のアプリにまたがる仕事を任せられる法人向け「Geminiエージェント」の世界展開を段階的に始めたと発表した。組織の管理者はAnthropicのAIモデル「Claude」を有効にできる。GoogleはOpenAIのモデルも、発表の翌週から",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、OPENAI、ANTHROPIC、GOOGLE",
+   "item": {
+    "id": "065414af9c56fb4d",
+    "title": "Google、仕事を丸ごと任せる「Geminiエージェント」提供開始",
+    "url": "https://japan.cnet.com/article/35256107/",
+    "source_name": "CNET Japan",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "2026年度から新体制で全社DX（デジタルトランスフォーメーション）に取り組む日本生命保険。様々な業務での生成AI（人工知能）活用を進める中で苦労しているのが、複雑な保険事務への適用だ。業務の集約・廃止を視野に入れつつ、既存システムへのAI組み込みやAIツールの導入を検討する。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、全社",
+   "item": {
+    "id": "3c84080026eff20b",
+    "title": "日本生命が挑む最難関「保険事務AI活用」、25工程を5つのAIエージェントで",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03845/120700004/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプ",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、OPENAI、ANTHROPIC、GOOGLE",
+   "item": {
+    "id": "5b1ad7f3917400a0",
+    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+    "source_name": "ITmedia AI+",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 33
+   }
+  },
+  {
+   "point": "Searchlight CyberはOpenAIのAIモデルを活用し、Microsoft IISとASP.NETの認証前RCE脆弱性「NemesIIS」を発見した。デフォルト構成でも単一のHTTPリクエストで悪用可能だという。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、OPENAI、MICROSOFT",
+   "item": {
+    "id": "0c959fcb11be33f0",
+    "title": "HTTPリクエスト「わずか1回」で陥落――「Microsoft IIS」に認証前のRCE脆弱性",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news047.html",
+    "source_name": "＠IT",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "広く利用されているWebサーバーソフト「nginx（エンジンエックス）」に深刻な脆弱性が見つかった。細工が施されたデータを送られるだけで、Webサイトを乗っ取られる恐れがある。開発元の米F5は2026年11月18日に修正版を公開した。利用している企業は、修正版への更新が急務だ。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "688445302afb44ff",
+    "title": "Webサーバーソフト「nginx」　危険な脆弱性、複数組織がAIで発見",
+    "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001534/",
+    "source_name": "日経クロステック",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 30
+   }
+  }
+ ],
+ "watchlist": []
+}
