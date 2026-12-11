@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T15:45:02.995845+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "米Amazon Web Services（アマゾン・ウェブ・サービス）は、顧客のデータセンターにAWSがAIインフラストラクチャーを構築・運用するサービス「AWS AI Factories」において、米Anthropic（アンソロピック）と米OpenAI（オープンAI）のモデルを使えるようにした。",
+   "so_what": "（自動要約なし）スコアの根拠: 一次情報・重要メディア、OPENAI、ANTHROPIC、AMAZON",
+   "item": {
+    "id": "05da55dd6bc6aa99",
+    "title": "AWS、Claudeを顧客データセンターで利用可能に　AI基盤を構築・運用",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/",
+    "source_name": "日経クロステック",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 36
+   }
+  },
+  {
+   "point": "AI時代、サイバーセキュリティをどのように見直すべきか。OpenAIと国内IT大手が語った。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、OPENAI",
+   "item": {
+    "id": "e29daecacac9b858",
+    "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "国産のフロンティア（最先端）モデルの実現を目指している日本にとって朗報がある。フロンティアモデルの開発に必要な計算量が、従来の想定よりも少ないことが明らかになったのだ。ただし国産フロンティアモデルを本当に開発するのであれば、海外並みのAI（人工知能）開発規制を設ける必要もある。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "81d383df9beb11ca",
+    "title": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/",
+    "source_name": "日経クロステック",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 33
+   }
+  },
+  {
+   "point": "画面だけでなく、APIやSaaS、AIとの連携まで。内製化を進める企業が設計段階で決めるべきことは増え続けている。事業部門の要求を手戻りなく形にするために、IT部門は何を標準化し、担当者に何を求めるべきか。PM歴40年の筆者が解説する。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、内製化",
+   "item": {
+    "id": "4125af4e17d3b5b3",
+    "title": "事業部門が「やりたいこと」、なぜ手戻りにつながるのか？　内製化でIT部門が決めるべきこと",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news075.html",
+    "source_name": "ITmedia エンタープライズ",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 32
+   }
+  },
+  {
+   "point": "株式会社MetaMoJiは10日、施工管理アプリ「eYACHO」の次期バージョンに搭載予定の建設AI「DEKKKAI（デッカイ）」の開発構想を発表した。DEKKKAIの実証を共同で実施する企業の募集を開始する。また、AIによるメソッド活用基盤「MethodWare（メソッドウェア）」を発表した。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、META",
+   "item": {
+    "id": "bcbe5c6da518c37a",
+    "title": "MetaMoJi、次期「eYACHO」に搭載する建設AI「DEKKKAI」の開発構想を公開",
+    "url": "https://cloud.watch.impress.co.jp/docs/news/2163844.html",
+    "source_name": "クラウド Watch",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 32
+   }
+  },
+  {
+   "point": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
+   "so_what": "（自動要約なし）スコアの根拠: 一次情報・重要メディア、OPENAI、MICROSOFT",
+   "item": {
+    "id": "1df78f1b1b7d6516",
+    "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+    "source_name": "ITmedia AI+",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 30
+   }
+  }
+ ],
+ "watchlist": []
+}
