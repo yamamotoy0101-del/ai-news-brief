@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-11T20:29:14.354586+09:00",
+ "generated_at": "2026-12-12T04:59:43.661983+09:00",
  "runs": [
+  {
+   "at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "fetched": 105,
+   "added": 7,
+   "enriched": 0
+  },
   {
    "at": "2026-12-11T20:29:14.354586+09:00",
    "slot": "夜",
@@ -203,16 +210,107 @@
    "fetched": 118,
    "added": 35,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-01T10:11:26.689918+09:00",
-   "slot": "朝",
-   "fetched": 99,
-   "added": 49,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "b981da76d36a5bc0",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "title_original": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+   "summary_original": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-12T04:00:00+09:00",
+   "collected_at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 14,
+   "priority": "reference",
+   "reasons": [
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "4763bfe7d1fae129",
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "title_original": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+   "summary_original": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source_id": "aws_ml",
+   "source_name": "AWS Machine Learning Blog",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-12T01:12:47+09:00",
+   "collected_at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 17,
+   "priority": "reference",
+   "reasons": [
+    "ANTHROPIC",
+    "AMAZON"
+   ]
+  },
+  {
+   "id": "fd1350157aecac81",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "title_original": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "summary_original": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-12T01:05:06+09:00",
+   "collected_at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 24,
+   "priority": "watch",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "EY"
+   ]
+  },
+  {
+   "id": "54204154201bc888",
+   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "title_original": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+   "summary_original": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "政策・規制",
+   "published_at": "2026-12-11T22:00:00+09:00",
+   "collected_at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 20,
+   "priority": "reference",
+   "reasons": [
+    "政策・規制カテゴリ"
+   ]
+  },
   {
    "id": "0b5d360fed9a23ef",
    "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
@@ -940,8 +1038,8 @@
    "id": "263e403ca27cf405",
    "title": "Nvidia’s stock gives back its Huang bump entirely",
    "title_original": "Nvidia’s stock gives back its Huang bump entirely",
-   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-   "summary_original": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "summary_original": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
    "source_id": "techcrunch_ai",
    "source_name": "TechCrunch (AI)",
@@ -1061,6 +1159,32 @@
    ]
   },
   {
+   "id": "e9e709dd7903baff",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "title_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "summary_original": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-11T09:00:00+09:00",
+   "collected_at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 29,
+   "priority": "watch",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "一次情報・重要メディア",
+    "EY"
+   ]
+  },
+  {
    "id": "0d9d9000796a9c97",
    "title": "The more AI can do, the more purpose matters",
    "title_original": "The more AI can do, the more purpose matters",
@@ -1082,6 +1206,56 @@
    "priority": "reference",
    "reasons": [
     "コンサル・組織カテゴリ",
+    "一次情報・重要メディア"
+   ]
+  },
+  {
+   "id": "2742f96807a4f960",
+   "title": "Scaling agentic AI across the healthcare revenue cycle",
+   "title_original": "Scaling agentic AI across the healthcare revenue cycle",
+   "summary": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
+   "summary_original": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
+   "url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
+   "source_id": "mckinsey",
+   "source_name": "McKinsey Insights",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-11T09:00:00+09:00",
+   "collected_at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "一次情報・重要メディア"
+   ]
+  },
+  {
+   "id": "a1248384f9d633cc",
+   "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
+   "title_original": "How AI Labs at Salesforce is putting AI to work across the enterprise",
+   "summary": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers.",
+   "summary_original": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers.",
+   "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
+   "source_id": "mckinsey",
+   "source_name": "McKinsey Insights",
+   "lang": "en",
+   "region": "global",
+   "category": "企業導入",
+   "published_at": "2026-12-11T09:00:00+09:00",
+   "collected_at": "2026-12-12T04:59:43.661983+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 21,
+   "priority": "reference",
+   "reasons": [
+    "企業導入カテゴリ",
     "一次情報・重要メディア"
    ]
   },
@@ -14617,185 +14791,15 @@
    "score": 10,
    "priority": "reference",
    "reasons": []
-  },
-  {
-   "id": "b0abd1155426749f",
-   "title": "AIに「この商標は登録できます」と答えさせていいのか　弁理士法の制限　国にルール明確化を要望",
-   "title_original": "AIに「この商標は登録できます」と答えさせていいのか　弁理士法の制限　国にルール明確化を要望",
-   "summary": "オンラインで商標登録を支援するcotoboxは12月2日、AIサービスが商品名を「商標登録できる」と判断して利用者に伝えてよいのか、国に指針を示すよう求めた。政府の規制改革推進会議の作業部会（議事次第）で、AIが出願書類を下書きする際に弁理士がどう関与すべきかも、具体例で示すよう要望した。",
-   "summary_original": "オンラインで商標登録を支援するcotoboxは12月2日、AIサービスが商品名を「商標登録できる」と判断して利用者に伝えてよいのか、国に指針を示すよう求めた。政府の規制改革推進会議の作業部会（議事次第）で、AIが出願書類を下書きする際に弁理士がどう関与すべきかも、具体例で示すよう要望した。",
-   "url": "https://japan.cnet.com/article/35255744/",
-   "source_id": "cnet_jp",
-   "source_name": "CNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "政策・規制",
-   "published_at": "2026-12-03T08:15:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 28,
-   "priority": "watch",
-   "reasons": [
-    "政策・規制カテゴリ"
-   ]
-  },
-  {
-   "id": "5a95a3014330474b",
-   "title": "「7日分の開発作業→AIで半日」も、”PCリソースが限界”に　デルタ航空はどう対処？",
-   "title_original": "「7日分の開発作業→AIで半日」も、”PCリソースが限界”に　デルタ航空はどう対処？",
-   "summary": "AIエージェントによってアプリケーション開発の効率化が進む一方、開発者のPCのリソース不足などの新たな課題が生じる可能性がある。デルタ航空がAI駆動開発を進めるに当たって直面した課題と解決策とは。",
-   "summary_original": "AIエージェントによってアプリケーション開発の効率化が進む一方、開発者のPCのリソース不足などの新たな課題が生じる可能性がある。デルタ航空がAI駆動開発を進めるに当たって直面した課題と解決策とは。",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news016.html",
-   "source_id": "atmarkit",
-   "source_name": "＠IT",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-03T08:15:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 11,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "ff9ecb6e4e4ed4c9",
-   "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？　第三者機関が評価を公開",
-   "title_original": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？　第三者機関が評価を公開",
-   "summary": "Gray Swan Securityは、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。",
-   "summary_original": "Gray Swan Securityは、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-03T08:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 35,
-   "priority": "watch",
-   "reasons": [
-    "一次情報・重要メディア",
-    "OPENAI",
-    "ANTHROPIC",
-    "GOOGLE"
-   ]
-  },
-  {
-   "id": "8e004f8a3da56877",
-   "title": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
-   "title_original": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
-   "summary": "WrikeとWrike Japanは記者発表会で、戦略的ポートフォリオ管理や自律AI「Workmates」などの新製品について説明。さらに、SkyDriveの活用事例や2027年からの業界特化パートナー提携方針についても明かした。",
-   "summary_original": "WrikeとWrike Japanは記者発表会で、戦略的ポートフォリオ管理や自律AI「Workmates」などの新製品について説明。さらに、SkyDriveの活用事例や2027年からの業界特化パートナー提携方針についても明かした。",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T08:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 24,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "一次情報・重要メディア"
-   ]
-  },
-  {
-   "id": "fec2964fc269f3b3",
-   "title": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
-   "title_original": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
-   "summary": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPIの目標を達成したのは37％にとどまった。それでも組織の68％が導入または計画を進める領域がある。選ぶ方針次第で使えるベンダーもクラウドも決まり、後から変えにくいという領域とは。",
-   "summary_original": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPIの目標を達成したのは37％にとどまった。それでも組織の68％が導入または計画を進める領域がある。選ぶ方針次第で使えるベンダーもクラウドも決まり、後から変えにくいという領域とは。",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-03T08:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 22,
-   "priority": "reference",
-   "reasons": [
-    "コンサル・組織カテゴリ"
-   ]
-  },
-  {
-   "id": "8ef094ef36c3634b",
-   "title": "「Akamai Agent Security」発表。プラットフォーム横断で社内のAIエージェントを検出し、保護・管理",
-   "title_original": "「Akamai Agent Security」発表。プラットフォーム横断で社内のAIエージェントを検出し、保護・管理",
-   "summary": "アカマイ・テクノロジーズ合同会社（Akamai）は12月2日、企業が構築・運用しているAIエージェントの探索・管理・保護を支援するサービス「Akamai Agent Security」を発表した。",
-   "summary_original": "アカマイ・テクノロジーズ合同会社（Akamai）は12月2日、企業が構築・運用しているAIエージェントの探索・管理・保護を支援するサービス「Akamai Agent Security」を発表した。",
-   "url": "https://internet.watch.impress.co.jp/docs/news/2161345.html",
-   "source_id": "impress_internet",
-   "source_name": "INTERNET Watch",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "その他",
-   "published_at": "2026-12-03T08:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 8,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "e9baef30aaffc4f2",
-   "title": "Google翻訳、話し始めてから訳が聞こえるまで2秒未満に　「Gemini 4 Live Translate」発表",
-   "title_original": "Google翻訳、話し始めてから訳が聞こえるまで2秒未満に　「Gemini 4 Live Translate」発表",
-   "summary": "Googleは12月2日、スマートフォン向け「Google 翻訳」で、話し始めてから訳が聞こえるまでの待ち時間を短くすると発表した。新モデル「Gemini 4 Live Translate」を同日からAndroid版とiOS版に世界で順次導入する。同社のテストでは、翻訳音声が流れ始めるまでの時間が従来モデルの3.20秒から1.83秒に短くなった。",
-   "summary_original": "Googleは12月2日、スマートフォン向け「Google 翻訳」で、話し始めてから訳が聞こえるまでの待ち時間を短くすると発表した。新モデル「Gemini 4 Live Translate」を同日からAndroid版とiOS版に世界で順次導入する。同社のテストでは、翻訳音声が流れ始めるまでの時間が従来モデルの3.20秒から1.83秒に短くなった。",
-   "url": "https://japan.cnet.com/article/35255743/",
-   "source_id": "cnet_jp",
-   "source_name": "CNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T07:55:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 32,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "ROI",
-    "GOOGLE"
-   ]
   }
  ],
- "slot": "夜",
+ "slot": "朝",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "19件 / 全20件",
+   "status": "17件 / 全20件",
    "ok": true
   },
   {
@@ -14809,28 +14813,28 @@
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "14件 / 全50件",
+   "status": "7件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "8件 / 全30件",
+   "status": "6件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "6件 / 全20件",
+   "status": "5件 / 全20件",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "18件 / 全30件",
+   "status": "13件 / 全30件",
    "ok": true
   },
   {
@@ -14886,7 +14890,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "4件 / 全1457件",
+   "status": "5件 / 全1459件",
    "ok": true
   },
   {
@@ -14900,7 +14904,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "6件 / 全20件",
+   "status": "7件 / 全20件",
    "ok": true
   },
   {
@@ -14928,7 +14932,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "11件 / 全20件",
+   "status": "10件 / 全20件",
    "ok": true
   },
   {
@@ -14942,7 +14946,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "7件 / 全10件",
+   "status": "8件 / 全10件",
    "ok": true
   },
   {
@@ -14956,7 +14960,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "4件 / 全50件",
+   "status": "3件 / 全50件",
    "ok": true
   }
  ]
