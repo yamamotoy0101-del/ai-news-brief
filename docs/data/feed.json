@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-12T20:47:09.435292+09:00",
+ "generated_at": "2026-12-13T03:48:28.638896+09:00",
  "runs": [
+  {
+   "at": "2026-12-13T03:48:28.638896+09:00",
+   "slot": "夜",
+   "fetched": 26,
+   "added": 4,
+   "enriched": 0
+  },
   {
    "at": "2026-12-12T20:47:09.435292+09:00",
    "slot": "夜",
@@ -203,16 +210,108 @@
    "fetched": 125,
    "added": 16,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-02T19:12:54.256430+09:00",
-   "slot": "夜",
-   "fetched": 129,
-   "added": 57,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "77fc56c4ac3c2f61",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "title_original": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "summary_original": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "政策・規制",
+   "published_at": "2026-12-13T03:00:00+09:00",
+   "collected_at": "2026-12-13T03:48:28.638896+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 35,
+   "priority": "watch",
+   "reasons": [
+    "政策・規制カテゴリ",
+    "OPENAI",
+    "ANTHROPIC"
+   ]
+  },
+  {
+   "id": "ee664cb86545b692",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "title_original": "OpenAI reportedly sees major revenue slowdown",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "summary_original": "OpenAI reportedly missed most of its revenue targets in November.",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-12-13T02:27:55+09:00",
+   "collected_at": "2026-12-13T03:48:28.638896+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 17,
+   "priority": "reference",
+   "reasons": [
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "be3cd8a1227feda5",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "title_original": "OpenAI’s new water and power numbers are missing the big picture",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+   "summary_original": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2026-12-13T02:24:57+09:00",
+   "collected_at": "2026-12-13T03:48:28.638896+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 11,
+   "priority": "reference",
+   "reasons": [
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "c4d283eb67132a0e",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "title_original": "AI fan films have none of their low-budget predecessors’ human charm",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+   "summary_original": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-12T21:00:00+09:00",
+   "collected_at": "2026-12-13T03:48:28.638896+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 21,
+   "priority": "reference",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "EY"
+   ]
+  },
   {
    "id": "c6696c27d22e2d0d",
    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
@@ -14692,104 +14791,6 @@
     "企業導入カテゴリ",
     "一次情報・重要メディア"
    ]
-  },
-  {
-   "id": "3773cc8fb2d8e22a",
-   "title": "AIエージェント活用に向けて知っておきたい3つのワードを紐解く",
-   "title_original": "AIエージェント活用に向けて知っておきたい3つのワードを紐解く",
-   "summary": "「これはもっと理解を深めておかないといけない」と思うワードが幾つかある。「コンテキスト」「オントロジー」「セマンティクス」を取り上げ、それぞれの意味やAIとの関係などを紐解いてみたい。",
-   "summary_original": "「これはもっと理解を深めておかないといけない」と思うワードが幾つかある。「コンテキスト」「オントロジー」「セマンティクス」を取り上げ、それぞれの意味やAIとの関係などを紐解いてみたい。",
-   "url": "https://japan.zdnet.com/article/35255728/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T10:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 19,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ"
-   ]
-  },
-  {
-   "id": "38cd61a2b2646128",
-   "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告　AIによる暗号研究の進展受け",
-   "title_original": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告　AIによる暗号研究の進展受け",
-   "summary": "米国家安全保障局（NSA）は、最先端AIによる暗号研究の進展を受け、国家安全保障システムの耐量子暗号（PQC）への移行を直ちに加速するよう勧告した。現在の暗号に直ちに広範な脅威をもたらすものではないと評価しつつ、計画的な移行を促している。",
-   "summary_original": "米国家安全保障局（NSA）は、最先端AIによる暗号研究の進展を受け、国家安全保障システムの耐量子暗号（PQC）への移行を直ちに加速するよう勧告した。現在の暗号に直ちに広範な脅威をもたらすものではないと評価しつつ、計画的な移行を促している。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
-   "source_id": "itmedia_news",
-   "source_name": "ITmedia NEWS",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T09:51:45+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 19,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ"
-   ]
-  },
-  {
-   "id": "5f2754fde4510c5c",
-   "title": "HPE、ソブリン対応の「エージェント型企業の設計図」を示す--NVIDIAとAMDの二刀流",
-   "title_original": "HPE、ソブリン対応の「エージェント型企業の設計図」を示す--NVIDIAとAMDの二刀流",
-   "summary": "HPEはスペインで開催した「Discover」イベントで、ソブリン（主権）にフォーカスする企業のためのAIプラットフォームの新たな展開を多数発表した。",
-   "summary_original": "HPEはスペインで開催した「Discover」イベントで、ソブリン（主権）にフォーカスする企業のためのAIプラットフォームの新たな展開を多数発表した。",
-   "url": "https://japan.zdnet.com/article/35255749/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T09:26:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 23,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ",
-    "NVIDIA"
-   ]
-  },
-  {
-   "id": "6a4c6a8a3bf15a8b",
-   "title": "AI is changing the way consumers shop. Are CMOs ready?",
-   "title_original": "AI is changing the way consumers shop. Are CMOs ready?",
-   "summary": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap.",
-   "summary_original": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap.",
-   "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
-   "source_id": "mckinsey",
-   "source_name": "McKinsey Insights",
-   "lang": "en",
-   "region": "global",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-03T09:00:00+09:00",
-   "collected_at": "2026-12-04T06:26:02.594841+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 22,
-   "priority": "reference",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア"
-   ]
   }
  ],
  "slot": "夜",
@@ -14798,7 +14799,7 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "10件 / 全20件",
+   "status": "5件 / 全20件",
    "ok": true
   },
   {
@@ -14812,49 +14813,49 @@
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "5件 / 全50件",
+   "status": "2件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "2件 / 全30件",
+   "status": "1件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "1件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "8件 / 全30件",
+   "status": "2件 / 全30件",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "10件 / 全30件",
+   "status": "5件 / 全30件",
    "ok": true
   },
   {
    "id": "impress_cloud",
    "name": "クラウド Watch",
    "region": "domestic",
-   "status": "5件 / 全15件",
+   "status": "AI関連なし（全15件）",
    "ok": true
   },
   {
    "id": "impress_internet",
    "name": "INTERNET Watch",
    "region": "domestic",
-   "status": "1件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
@@ -14889,7 +14890,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "1件 / 全1459件",
+   "status": "AI関連なし（全1459件）",
    "ok": true
   },
   {
@@ -14931,7 +14932,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "3件 / 全20件",
+   "status": "4件 / 全20件",
    "ok": true
   },
   {
@@ -14945,7 +14946,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "4件 / 全10件",
+   "status": "6件 / 全10件",
    "ok": true
   },
   {
@@ -14959,7 +14960,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "4件 / 全50件",
+   "status": "AI関連なし（全50件）",
    "ok": true
   }
  ]
