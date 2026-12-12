@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-12T04:59:43.661983+09:00",
+ "generated_at": "2026-12-12T14:12:26.590182+09:00",
  "runs": [
+  {
+   "at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
+   "fetched": 96,
+   "added": 7,
+   "enriched": 0
+  },
   {
    "at": "2026-12-12T04:59:43.661983+09:00",
    "slot": "朝",
@@ -203,16 +210,148 @@
    "fetched": 106,
    "added": 27,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-01T19:35:42.278381+09:00",
-   "slot": "夜",
-   "fetched": 118,
-   "added": 35,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "c6696c27d22e2d0d",
+   "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "title_original": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+   "summary_original": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "source_id": "itmedia_ai",
+   "source_name": "ITmedia AI+",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-12T09:26:31+09:00",
+   "collected_at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "1c8aad50fffc5ec1",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "title_original": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+   "summary_original": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2026-12-12T08:13:05+09:00",
+   "collected_at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 12,
+   "priority": "reference",
+   "reasons": [
+    "GOOGLE",
+    "META"
+   ]
+  },
+  {
+   "id": "1e95bec792e7406a",
+   "title": "タイミー、利用者5人の個人情報も漏えい Notion AIの利用記録から",
+   "title_original": "タイミー、利用者5人の個人情報も漏えい Notion AIの利用記録から",
+   "summary": "タイミーは12月11日、同社が業務に使う「Notion AI」のチャット記録の流出を巡る調査で、スキマバイトサービス「タイミー」を利用する求職者5人の個人情報が漏えいしていたと発表した。氏名や住所、勤務先の一部などが含まれる。タイミーは新たに対象と分かった人へ順次個別に連絡する。",
+   "summary_original": "タイミーは12月11日、同社が業務に使う「Notion AI」のチャット記録の流出を巡る調査で、スキマバイトサービス「タイミー」を利用する求職者5人の個人情報が漏えいしていたと発表した。氏名や住所、勤務先の一部などが含まれる。タイミーは新たに対象と分かった人へ順次個別に連絡する。",
+   "url": "https://japan.cnet.com/article/35256244/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "その他",
+   "published_at": "2026-12-12T08:09:00+09:00",
+   "collected_at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 13,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "47a3abdd558bc9ff",
+   "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+   "title_original": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+   "summary": "米OpenAIは日本時間12月12日、動画の動きと音を直接読み取れる新型AIモデル「GPT-6.3 Astra」を発表した。ChatGPT Workと開発支援ツール「Codex」で順次提供し、Plus、Pro、Businessでは同じプランのGPT-6.2 Astraに比べて利用枠を3倍にする。",
+   "summary_original": "米OpenAIは日本時間12月12日、動画の動きと音を直接読み取れる新型AIモデル「GPT-6.3 Astra」を発表した。ChatGPT Workと開発支援ツール「Codex」で順次提供し、Plus、Pro、Businessでは同じプランのGPT-6.2 Astraに比べて利用枠を3倍にする。",
+   "url": "https://japan.cnet.com/article/35256246/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-12T06:05:00+09:00",
+   "collected_at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "2f2e662a28c6304d",
+   "title": "グーグル、文字起こしAIを刷新　最長8時間の音声に対応　YouTubeの字幕生成も",
+   "title_original": "グーグル、文字起こしAIを刷新　最長8時間の音声に対応　YouTubeの字幕生成も",
+   "summary": "グーグルは米国時間12月10日、最長8時間の録音を一度に文字起こしできるAIモデル「Gemini Transcribe 1」を発表した。同社によると、ショート動画を含むYouTubeの自動字幕にも同日から使われている。",
+   "summary_original": "グーグルは米国時間12月10日、最長8時間の録音を一度に文字起こしできるAIモデル「Gemini Transcribe 1」を発表した。同社によると、ショート動画を含むYouTubeの自動字幕にも同日から使われている。",
+   "url": "https://japan.cnet.com/article/35256233/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-12T05:30:00+09:00",
+   "collected_at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 14,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "1138ab3f7a12b492",
+   "title": "PLAUD、通話も対面会議も録音できるAIイヤホン「Plaud One」　14日発売、3万6300円",
+   "title_original": "PLAUD、通話も対面会議も録音できるAIイヤホン「Plaud One」　14日発売、3万6300円",
+   "summary": "PLAUDは12月11日、通話をワイヤレスイヤホンで、対面の会議を充電ケースで録音できる「Plaud One」を12月14日に国内で発売すると発表した。メーカー希望小売価格は3万6300円（税込）。10月の事前登録開始時に示していた4万4000円から引き下げた。",
+   "summary_original": "PLAUDは12月11日、通話をワイヤレスイヤホンで、対面の会議を充電ケースで録音できる「Plaud One」を12月14日に国内で発売すると発表した。メーカー希望小売価格は3万6300円（税込）。10月の事前登録開始時に示していた4万4000円から引き下げた。",
+   "url": "https://japan.cnet.com/article/35256229/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "その他",
+   "published_at": "2026-12-12T05:20:00+09:00",
+   "collected_at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 13,
+   "priority": "reference",
+   "reasons": []
+  },
   {
    "id": "b981da76d36a5bc0",
    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -1224,6 +1363,31 @@
    "published_at": "2026-12-11T09:00:00+09:00",
    "collected_at": "2026-12-12T04:59:43.661983+09:00",
    "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "一次情報・重要メディア"
+   ]
+  },
+  {
+   "id": "9759df231ec779b8",
+   "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
+   "title_original": "AI’s next power play: Perspectives on the future of AI infrastructure",
+   "summary": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two decades.",
+   "summary_original": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two decades.",
+   "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
+   "source_id": "mckinsey",
+   "source_name": "McKinsey Insights",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-11T09:00:00+09:00",
+   "collected_at": "2026-12-12T14:12:26.590182+09:00",
+   "slot": "昼",
    "translated": false,
    "insight": "",
    "confidence": "",
@@ -14626,180 +14790,15 @@
     "コンサル・組織カテゴリ",
     "一次情報・重要メディア"
    ]
-  },
-  {
-   "id": "fb372cd6cc8ddf0d",
-   "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
-   "title_original": "Insurance’s moonshot: Automated, end-to-end claims processing",
-   "summary": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
-   "summary_original": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
-   "url": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
-   "source_id": "mckinsey",
-   "source_name": "McKinsey Insights",
-   "lang": "en",
-   "region": "global",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-03T09:00:00+09:00",
-   "collected_at": "2026-12-04T13:43:28.495735+09:00",
-   "slot": "昼",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 22,
-   "priority": "reference",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア"
-   ]
-  },
-  {
-   "id": "cdc90dd893c8bf30",
-   "title": "「PRの25％はゴミコードだが、生成AIはOSS参加の障壁を下げた」　疲弊するメンテナンス現場に生じた“摩擦”",
-   "title_original": "「PRの25％はゴミコードだが、生成AIはOSS参加の障壁を下げた」　疲弊するメンテナンス現場に生じた“摩擦”",
-   "summary": "Linux Foundationは、生成AIがOSSの開発をどう変えているかを調べた調査結果を発表した。コントリビューションの量が増えたと答えたメンテナーが59％に上る一方、届くプルリクエストの25％は低品質な「AIスロップ」と推定されている。",
-   "summary_original": "Linux Foundationは、生成AIがOSSの開発をどう変えているかを調べた調査結果を発表した。コントリビューションの量が増えたと答えたメンテナーが59％に上る一方、届くプルリクエストの25％は低品質な「AIスロップ」と推定されている。",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news034.html",
-   "source_id": "atmarkit",
-   "source_name": "＠IT",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T09:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 18,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ"
-   ]
-  },
-  {
-   "id": "dea950ffebe4075b",
-   "title": "Google、音声対話モデル「Gemini 4 Live」発表　応答開始まで0.39秒に　70以上の言語の同時通訳モデルも",
-   "title_original": "Google、音声対話モデル「Gemini 4 Live」発表　応答開始まで0.39秒に　70以上の言語の同時通訳モデルも",
-   "summary": "Googleは、リアルタイム音声対話モデル「Gemini 4 Live」と70以上の言語に対応する音声翻訳モデル「Gemini 4 Live Translate」を発表した。応答開始までの時間を0.39秒に短縮し、映像から自発的に話し掛ける機能も追加。GeminiアプリやGoogle翻訳、スマートグラスなどに順次展開する。",
-   "summary_original": "Googleは、リアルタイム音声対話モデル「Gemini 4 Live」と70以上の言語に対応する音声翻訳モデル「Gemini 4 Live Translate」を発表した。応答開始までの時間を0.39秒に短縮し、映像から自発的に話し掛ける機能も追加。GeminiアプリやGoogle翻訳、スマートグラスなどに順次展開する。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
-   "source_id": "itmedia_news",
-   "source_name": "ITmedia NEWS",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-03T08:33:22+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 20,
-   "priority": "reference",
-   "reasons": [
-    "GOOGLE"
-   ]
-  },
-  {
-   "id": "b4d40a95005e670e",
-   "title": "「ヒューマノイドのハッキングはWebよりもシャレにならない」　日本のロボットベンチャーがわざわざ独自チップを作った理由",
-   "title_original": "「ヒューマノイドのハッキングはWebよりもシャレにならない」　日本のロボットベンチャーがわざわざ独自チップを作った理由",
-   "summary": "ドーナッツロボティクスが、ロボットをオフラインで自律稼働させる独自AIチップの試作品を発表した。高速化・省電力化に加え、セキュリティ耐性を高め、米中が先行するフィジカルAI市場での普及を目指す。",
-   "summary_original": "ドーナッツロボティクスが、ロボットをオフラインで自律稼働させる独自AIチップの試作品を発表した。高速化・省電力化に加え、セキュリティ耐性を高め、米中が先行するフィジカルAI市場での普及を目指す。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
-   "source_id": "itmedia_news",
-   "source_name": "ITmedia NEWS",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-03T08:30:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 23,
-   "priority": "reference",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ"
-   ]
-  },
-  {
-   "id": "2efe930e5e7ea427",
-   "title": "ラック、サイバー攻撃の検知から対処まで一貫して支援する「JSOC Defense360°」",
-   "title_original": "ラック、サイバー攻撃の検知から対処まで一貫して支援する「JSOC Defense360°」",
-   "summary": "株式会社ラックは1日、AI時代のサイバー脅威に対抗する統合マネージドセキュリティサービスとして、サイバー攻撃の検知から判断・対処までを一貫して支援する「JSOC Defense360°」を2027年4月より提供すると発表した。",
-   "summary_original": "株式会社ラックは1日、AI時代のサイバー脅威に対抗する統合マネージドセキュリティサービスとして、サイバー攻撃の検知から判断・対処までを一貫して支援する「JSOC Defense360°」を2027年4月より提供すると発表した。",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2160953.html",
-   "source_id": "impress_cloud",
-   "source_name": "クラウド Watch",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-03T08:30:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 23,
-   "priority": "reference",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ"
-   ]
-  },
-  {
-   "id": "71f2abedea7c3440",
-   "title": "SpaceX傘下のAIコーディングツール「Cursor」が「Grok Build」に刷新――AI製品群はどうなる？",
-   "title_original": "SpaceX傘下のAIコーディングツール「Cursor」が「Grok Build」に刷新――AI製品群はどうなる？",
-   "summary": "SpaceXは、AIコーディングツール「Cursor」を「Grok Build」にブランド統合したと発表した。「Cursor CLI」は「Grok Build TUI」に変わり、新機能も多数追加されている。",
-   "summary_original": "SpaceXは、AIコーディングツール「Cursor」を「Grok Build」にブランド統合したと発表した。「Cursor CLI」は「Grok Build TUI」に変わり、新機能も多数追加されている。",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news033.html",
-   "source_id": "atmarkit",
-   "source_name": "＠IT",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-03T08:30:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 11,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "0c0e1e741c007958",
-   "title": "PFU、小型スキャナー「ScanSnap iX110」に「ScanSnap Cloud+」Sプランの1年ライセンスを同梱",
-   "title_original": "PFU、小型スキャナー「ScanSnap iX110」に「ScanSnap Cloud+」Sプランの1年ライセンスを同梱",
-   "summary": "株式会社PFUは12月1日、小型スキャナー「ScanSnap iX110」に、12月1日出荷分よりAI機能を備えたクラウドサービス「ScanSnap Cloud+」Sプランの1年ライセンスを同梱すると発表した。直販サイト「PFUダイレクト」におけるScanSnap iX110の販売価格は2万7500円。",
-   "summary_original": "株式会社PFUは12月1日、小型スキャナー「ScanSnap iX110」に、12月1日出荷分よりAI機能を備えたクラウドサービス「ScanSnap Cloud+」Sプランの1年ライセンスを同梱すると発表した。直販サイト「PFUダイレクト」におけるScanSnap iX110の販売価格は2万7500円。",
-   "url": "https://internet.watch.impress.co.jp/docs/news/2161138.html",
-   "source_id": "impress_internet",
-   "source_name": "INTERNET Watch",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "その他",
-   "published_at": "2026-12-03T08:30:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 10,
-   "priority": "reference",
-   "reasons": []
   }
  ],
- "slot": "朝",
+ "slot": "昼",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "17件 / 全20件",
+   "status": "16件 / 全20件",
    "ok": true
   },
   {
@@ -14820,7 +14819,7 @@
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "6件 / 全30件",
+   "status": "5件 / 全30件",
    "ok": true
   },
   {
@@ -14841,7 +14840,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "7件 / 全30件",
+   "status": "10件 / 全30件",
    "ok": true
   },
   {
@@ -14890,7 +14889,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "5件 / 全1459件",
+   "status": "1件 / 全1459件",
    "ok": true
   },
   {
@@ -14904,7 +14903,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "7件 / 全20件",
+   "status": "5件 / 全20件",
    "ok": true
   },
   {
@@ -14918,7 +14917,7 @@
    "id": "nvidia",
    "name": "NVIDIA Blog",
    "region": "global",
-   "status": "1件 / 全18件",
+   "status": "AI関連なし（全18件）",
    "ok": true
   },
   {
@@ -14932,7 +14931,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "10件 / 全20件",
+   "status": "6件 / 全20件",
    "ok": true
   },
   {
@@ -14960,7 +14959,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "3件 / 全50件",
+   "status": "4件 / 全50件",
    "ok": true
   }
  ]
