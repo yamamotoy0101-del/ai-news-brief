@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-13T18:31:23.415799+09:00",
+ "generated_at": "2026-12-14T03:17:37.603847+09:00",
  "runs": [
+  {
+   "at": "2026-12-14T03:17:37.603847+09:00",
+   "slot": "夜",
+   "fetched": 13,
+   "added": 3,
+   "enriched": 0
+  },
   {
    "at": "2026-12-13T18:31:23.415799+09:00",
    "slot": "夜",
@@ -203,16 +210,75 @@
    "fetched": 116,
    "added": 26,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-03T23:32:52.393657+09:00",
-   "slot": "夜",
-   "fetched": 122,
-   "added": 31,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "20e7485230e4f27f",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "title_original": "There’s more to the AI viking slop that’s circulating the internet",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "summary_original": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-12-14T01:00:00+09:00",
+   "collected_at": "2026-12-14T03:17:37.603847+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 11,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "81a68e9e8b5eab2f",
+   "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+   "title_original": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+   "summary": "オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Graf...",
+   "summary_original": "オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Graf...",
+   "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+   "source_id": "publickey",
+   "source_name": "Publickey",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-14T00:08:28+09:00",
+   "collected_at": "2026-12-14T03:17:37.603847+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 16,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "19c6a327d78a4daf",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "title_original": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "summary_original": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-14T00:00:00+09:00",
+   "collected_at": "2026-12-14T03:17:37.603847+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 9,
+   "priority": "reference",
+   "reasons": []
+  },
   {
    "id": "309f5a5e7f4e2676",
    "title": "退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
@@ -14710,79 +14776,6 @@
    "score": 11,
    "priority": "reference",
    "reasons": []
-  },
-  {
-   "id": "a2bbe83533141005",
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "title_original": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "summary_original": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "投資・M&A",
-   "published_at": "2026-12-03T11:10:36+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 13,
-   "priority": "reference",
-   "reasons": [
-    "OPENAI"
-   ]
-  },
-  {
-   "id": "c6ea4a9ad303c75b",
-   "title": "NEC、災害対応の判断に必要な情報をAIが自律的に取得する技術を開発",
-   "title_original": "NEC、災害対応の判断に必要な情報をAIが自律的に取得する技術を開発",
-   "summary": "日本電気株式会社（以下、NEC）は2日、衛星やドローンなどから得られる多様なデータを統合・分析し、救援・復旧などの災害対応の判断に必要な情報を、被災状況の変化に合わせて自律的に取得するAI技術を開発したと発表した。",
-   "summary_original": "日本電気株式会社（以下、NEC）は2日、衛星やドローンなどから得られる多様なデータを統合・分析し、救援・復旧などの災害対応の判断に必要な情報を、被災状況の変化に合わせて自律的に取得するAI技術を開発したと発表した。",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2161181.html",
-   "source_id": "impress_cloud",
-   "source_name": "クラウド Watch",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T11:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 24,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "NEC"
-   ]
-  },
-  {
-   "id": "87f0a40591c23a30",
-   "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新",
-   "title_original": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新",
-   "summary": "OpenAIは、ChatGPTの常駐型AIエージェント「dots」の提供対象を日本を含む世界の「Plus」（月額20ドル）ユーザーへ拡大すると発表した。会話していない間もバックグラウンドで作業を継続し、新たに作業状況を確認できる「Activity」画面や1Password連携を追加。モバイルアプリのUIも刷新した。",
-   "summary_original": "OpenAIは、ChatGPTの常駐型AIエージェント「dots」の提供対象を日本を含む世界の「Plus」（月額20ドル）ユーザーへ拡大すると発表した。会話していない間もバックグラウンドで作業を継続し、新たに作業状況を確認できる「Activity」画面や1Password連携を追加。モバイルアプリのUIも刷新した。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
-   "source_id": "itmedia_news",
-   "source_name": "ITmedia NEWS",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "その他",
-   "published_at": "2026-12-03T10:59:29+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 19,
-   "priority": "reference",
-   "reasons": [
-    "OPENAI"
-   ]
   }
  ],
  "slot": "夜",
@@ -14791,7 +14784,7 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "2件 / 全20件",
+   "status": "1件 / 全20件",
    "ok": true
   },
   {
@@ -14805,7 +14798,7 @@
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "2件 / 全50件",
+   "status": "1件 / 全50件",
    "ok": true
   },
   {
@@ -14833,7 +14826,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "3件 / 全30件",
+   "status": "2件 / 全30件",
    "ok": true
   },
   {
@@ -14854,7 +14847,7 @@
    "id": "publickey",
    "name": "Publickey",
    "region": "domestic",
-   "status": "AI関連なし（全15件）",
+   "status": "1件 / 全15件",
    "ok": true
   },
   {
@@ -14924,7 +14917,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "2件 / 全20件",
+   "status": "4件 / 全20件",
    "ok": true
   },
   {
@@ -14938,7 +14931,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "4件 / 全10件",
+   "status": "3件 / 全10件",
    "ok": true
   },
   {
