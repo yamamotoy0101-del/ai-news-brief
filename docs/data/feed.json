@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-13T12:58:07.303840+09:00",
+ "generated_at": "2026-12-13T18:31:23.415799+09:00",
  "runs": [
+  {
+   "at": "2026-12-13T18:31:23.415799+09:00",
+   "slot": "夜",
+   "fetched": 14,
+   "added": 0,
+   "enriched": 0
+  },
   {
    "at": "2026-12-13T12:58:07.303840+09:00",
    "slot": "昼",
@@ -202,13 +209,6 @@
    "slot": "夜",
    "fetched": 122,
    "added": 31,
-   "enriched": 0
-  },
-  {
-   "at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "fetched": 143,
-   "added": 55,
    "enriched": 0
   }
  ],
@@ -14785,7 +14785,7 @@
    ]
   }
  ],
- "slot": "昼",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
@@ -14833,7 +14833,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "6件 / 全30件",
+   "status": "3件 / 全30件",
    "ok": true
   },
   {
@@ -14896,7 +14896,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "1件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
@@ -14924,7 +14924,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "3件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
@@ -14938,7 +14938,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "5件 / 全10件",
+   "status": "4件 / 全10件",
    "ok": true
   },
   {
