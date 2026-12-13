@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-13T03:48:28.638896+09:00",
+ "generated_at": "2026-12-13T12:58:07.303840+09:00",
  "runs": [
+  {
+   "at": "2026-12-13T12:58:07.303840+09:00",
+   "slot": "昼",
+   "fetched": 20,
+   "added": 5,
+   "enriched": 0
+  },
   {
    "at": "2026-12-13T03:48:28.638896+09:00",
    "slot": "夜",
@@ -203,16 +210,128 @@
    "fetched": 143,
    "added": 55,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-03T02:20:39.004410+09:00",
-   "slot": "夜",
-   "fetched": 125,
-   "added": 16,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "309f5a5e7f4e2676",
+   "title": "退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
+   "title_original": "退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
+   "summary": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
+   "summary_original": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html",
+   "source_id": "atmarkit",
+   "source_name": "＠IT",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-13T08:00:00+09:00",
+   "collected_at": "2026-12-13T12:58:07.303840+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ"
+   ]
+  },
+  {
+   "id": "ef60bdbf79e01c94",
+   "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+   "title_original": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+   "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+   "summary_original": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+   "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+   "source_id": "itmedia_ai",
+   "source_name": "ITmedia AI+",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-13T07:57:07+09:00",
+   "collected_at": "2026-12-13T12:58:07.303840+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "ANTHROPIC"
+   ]
+  },
+  {
+   "id": "89bae6641daca986",
+   "title": "Google、AI生成物の検証ツール「SynthID Detector」を拡充　画像、動画、音声の編集履歴も確認",
+   "title_original": "Google、AI生成物の検証ツール「SynthID Detector」を拡充　画像、動画、音声の編集履歴も確認",
+   "summary": "Googleは12月10日、画像や動画、音声をアップロードすると、AIの電子透かしとファイルに記録された作成・編集履歴を同じ画面で確認できるよう、検証ツール「SynthID Detector」を更新したと発表した。",
+   "summary_original": "Googleは12月10日、画像や動画、音声をアップロードすると、AIの電子透かしとファイルに記録された作成・編集履歴を同じ画面で確認できるよう、検証ツール「SynthID Detector」を更新したと発表した。",
+   "url": "https://japan.cnet.com/article/35256266/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "その他",
+   "published_at": "2026-12-13T07:30:00+09:00",
+   "collected_at": "2026-12-13T12:58:07.303840+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 15,
+   "priority": "reference",
+   "reasons": [
+    "GOOGLE"
+   ]
+  },
+  {
+   "id": "9f9a55b46fbeeded",
+   "title": "AIがAIを改良する「再帰的自己改善」に現実味　Anthropic、次期モデルの学習延期",
+   "title_original": "AIがAIを改良する「再帰的自己改善」に現実味　Anthropic、次期モデルの学習延期",
+   "summary": "生成AI「Claude」を開発するAnthropicは12月10日、次世代のAIモデルの開発にAIを使うことで壊滅的な被害が生じるリスクについて、8月時点の評価を「低い」から「不確実」に見直したと発表した。同社は、リスクが低いと言い切れなくなったものの、「中程度」や「高い」とするのも行き過ぎだと説明した。",
+   "summary_original": "生成AI「Claude」を開発するAnthropicは12月10日、次世代のAIモデルの開発にAIを使うことで壊滅的な被害が生じるリスクについて、8月時点の評価を「低い」から「不確実」に見直したと発表した。同社は、リスクが低いと言い切れなくなったものの、「中程度」や「高い」とするのも行き過ぎだと説明した。",
+   "url": "https://japan.cnet.com/article/35256267/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-13T07:20:00+09:00",
+   "collected_at": "2026-12-13T12:58:07.303840+09:00",
+   "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 31,
+   "priority": "watch",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ",
+    "ANTHROPIC"
+   ]
+  },
+  {
+   "id": "1221b6ac423178de",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "title_original": "Researchers derailed AI cyberattacks with video games",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "summary_original": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-13T04:13:02+09:00",
+   "collected_at": "2026-12-13T12:58:07.303840+09:00",
+   "slot": "昼",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 8,
+   "priority": "reference",
+   "reasons": []
+  },
   {
    "id": "77fc56c4ac3c2f61",
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -14664,142 +14783,15 @@
    "reasons": [
     "OPENAI"
    ]
-  },
-  {
-   "id": "a7108ce262a29d96",
-   "title": "社内コードの7割超をAIが書くOracle　新製品で脆弱性の発見と修正もAIに任せる",
-   "title_original": "社内コードの7割超をAIが書くOracle　新製品で脆弱性の発見と修正もAIに任せる",
-   "summary": "AIが自社のビルドに悪意あるパッケージを混入させた――。Oracleは社内で得たこうした教訓を基に、脆弱性の発見から修正までをAIで担うサービスを打ち出した。OpenAIのアルトマン氏が、生産性向上よりも先に企業に勧めることとは。",
-   "summary_original": "AIが自社のビルドに悪意あるパッケージを混入させた――。Oracleは社内で得たこうした教訓を基に、脆弱性の発見から修正までをAIで担うサービスを打ち出した。OpenAIのアルトマン氏が、生産性向上よりも先に企業に勧めることとは。",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news006.html",
-   "source_id": "itmedia_enterprise",
-   "source_name": "ITmedia エンタープライズ",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-03T10:40:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 34,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "OPENAI",
-    "生産性"
-   ]
-  },
-  {
-   "id": "0041f7909f956308",
-   "title": "財務幹部の54％が人員・コスト削減でAI予算を確保へ　AI定着前に人員を減らすと何が起きるか",
-   "title_original": "財務幹部の54％が人員・コスト削減でAI予算を確保へ　AI定着前に人員を減らすと何が起きるか",
-   "summary": "人員を減らして浮いた資金をAIに回す。こうした資金計画を立てる企業は少なくない。では、AIを生かした業務が定着する前に人を減らすと何が起きるのか。Gartnerの調査と提言とは。",
-   "summary_original": "人員を減らして浮いた資金をAIに回す。こうした資金計画を立てる企業は少なくない。では、AIを生かした業務が定着する前に人を減らすと何が起きるのか。Gartnerの調査と提言とは。",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html",
-   "source_id": "itmedia_enterprise",
-   "source_name": "ITmedia エンタープライズ",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T10:30:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 19,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ"
-   ]
-  },
-  {
-   "id": "583559b158761e94",
-   "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
-   "title_original": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-   "summary": "OpenAIは常時稼働エージェント機能「dots」を全ての「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-   "summary_original": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T10:17:23+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 30,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "一次情報・重要メディア",
-    "OPENAI"
-   ]
-  },
-  {
-   "id": "8eb5e3a6564469b8",
-   "title": "米OpenAI、ChatGPT Plus向けに常時稼働エージェント「dots」を提供開始",
-   "title_original": "米OpenAI、ChatGPT Plus向けに常時稼働エージェント「dots」を提供開始",
-   "summary": "米OpenAIは2026年12月2日（米国時間）、ChatGPTの有料プラン「ChatGPT Plus」のユーザー向けに、常時稼働する能動的なパーソナルアシスタント機能「dots」の提供を始めた。欧州経済領域（EEA）、英国、スイスでも利用可能なプランを拡大する。",
-   "summary_original": "米OpenAIは2026年12月2日（米国時間）、ChatGPTの有料プラン「ChatGPT Plus」のユーザー向けに、常時稼働する能動的なパーソナルアシスタント機能「dots」の提供を始めた。欧州経済領域（EEA）、英国、スイスでも利用可能なプランを拡大する。",
-   "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03494/",
-   "source_id": "nikkei_xtech",
-   "source_name": "日経クロステック",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T10:15:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 28,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "一次情報・重要メディア",
-    "OPENAI"
-   ]
-  },
-  {
-   "id": "3b035cda578b7b2c",
-   "title": "「Creo」と「Onshape」はどう進化する？　PTCが設計支援AI機能を拡充",
-   "title_original": "「Creo」と「Onshape」はどう進化する？　PTCが設計支援AI機能を拡充",
-   "summary": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。",
-   "summary_original": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-03T10:00:00+09:00",
-   "collected_at": "2026-12-03T11:58:18.514534+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 24,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "一次情報・重要メディア"
-   ]
   }
  ],
- "slot": "夜",
+ "slot": "昼",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "5件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
@@ -14834,14 +14826,14 @@
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "2件 / 全30件",
+   "status": "AI関連なし（全30件）",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "5件 / 全30件",
+   "status": "6件 / 全30件",
    "ok": true
   },
   {
@@ -14932,7 +14924,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "4件 / 全20件",
+   "status": "3件 / 全20件",
    "ok": true
   },
   {
@@ -14946,7 +14938,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "6件 / 全10件",
+   "status": "5件 / 全10件",
    "ok": true
   },
   {
