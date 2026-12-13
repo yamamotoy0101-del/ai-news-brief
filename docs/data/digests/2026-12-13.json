@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T14:20:21.612974+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 8,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、OPENAI、ANTHROPIC",
+   "item": {
+    "id": "77fc56c4ac3c2f61",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 35
+   }
+  },
+  {
+   "point": "生成AI「Claude」を開発するAnthropicは12月10日、次世代のAIモデルの開発にAIを使うことで壊滅的な被害が生じるリスクについて、8月時点の評価を「低い」から「不確実」に見直したと発表した。同社は、リスクが低いと言い切れなくなったものの、「中程度」や「高い」とするのも行き過ぎだと説明した。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、ANTHROPIC",
+   "item": {
+    "id": "9f9a55b46fbeeded",
+    "title": "AIがAIを改良する「再帰的自己改善」に現実味　Anthropic、次期モデルの学習延期",
+    "url": "https://japan.cnet.com/article/35256267/",
+    "source_name": "CNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ",
+   "item": {
+    "id": "309f5a5e7f4e2676",
+    "title": "退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html",
+    "source_name": "＠IT",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 22
+   }
+  },
+  {
+   "point": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+   "so_what": "（自動要約なし）スコアの根拠: ANTHROPIC",
+   "item": {
+    "id": "ef60bdbf79e01c94",
+    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "source_name": "ITmedia AI+",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 22
+   }
+  },
+  {
+   "point": "OpenAI reportedly missed most of its revenue targets in November.",
+   "so_what": "（自動要約なし）スコアの根拠: OPENAI",
+   "item": {
+    "id": "ee664cb86545b692",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source_name": "TechCrunch (AI)",
+    "category": "投資・M&A",
+    "region": "global",
+    "score": 17
+   }
+  },
+  {
+   "point": "Googleは12月10日、画像や動画、音声をアップロードすると、AIの電子透かしとファイルに記録された作成・編集履歴を同じ画面で確認できるよう、検証ツール「SynthID Detector」を更新したと発表した。",
+   "so_what": "（自動要約なし）スコアの根拠: GOOGLE",
+   "item": {
+    "id": "89bae6641daca986",
+    "title": "Google、AI生成物の検証ツール「SynthID Detector」を拡充　画像、動画、音声の編集履歴も確認",
+    "url": "https://japan.cnet.com/article/35256266/",
+    "source_name": "CNET Japan",
+    "category": "その他",
+    "region": "domestic",
+    "score": 15
+   }
+  }
+ ],
+ "watchlist": []
+}
