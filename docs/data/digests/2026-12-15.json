@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T19:57:10.626867+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "米Anthropicのダリオ・アモデイ最高経営責任者（CEO）は、AIが今後10年以内に人類を滅ぼす確率は10％よりも「はるかに低い」との見方を示した。米CBSが12月13日（現地時間）に放送した報道番組「60 Minutes」のインタビューで語った。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、ANTHROPIC",
+   "item": {
+    "id": "2abefdaa88f69ebd",
+    "title": "AIが10年以内に人類を滅ぼす確率は「10％よりはるかに低い」--Anthropic CEO",
+    "url": "https://japan.cnet.com/article/35256343/",
+    "source_name": "CNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "米Anthropicは12月14日、NECなど日本の5社を通じて、生成AI「Claude」のAPIを円建てで販売する再販制度を始めたと発表した。当面の対象は、アマゾン ウェブ サービス（AWS）の生成AIサービス「Amazon Bedrock」を経由する場合に限られる。",
+   "so_what": "（自動要約なし）スコアの根拠: ANTHROPIC、NEC、AMAZON",
+   "item": {
+    "id": "46ce450aeac2c798",
+    "title": "「Claude」を円建てで--Anthropic、NECなど5社を通じて販売　現時点ではAPI限定",
+    "url": "https://japan.cnet.com/article/35256355/",
+    "source_name": "CNET Japan",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 30
+   }
+  },
+  {
+   "point": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or video",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、一次情報・重要メディア、EY",
+   "item": {
+    "id": "2897132784fbcef2",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "source_name": "MIT Technology Review (AI)",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 29
+   }
+  },
+  {
+   "point": "アナログな不動産業界にも、AI活用による生産性向上の波が来つつある。アナログだったからこそ、ハイテクの活用は業界の生産性を飛躍的に向上させる可能性もある。アナログな不動産業界のフシギとAIをテーマに、その可能性をひも解く。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、生産性",
+   "item": {
+    "id": "62ed25ccebfccc59",
+    "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
+    "source_name": "ITmedia AI+",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "Google Cloudによると、AIエージェントを使う攻撃では、偵察から認証情報の収集までにかかる時間が数日から数分に縮まった。Google Cloudは、アカウント乗っ取りにつながるリスクを4つに分類し、優先すべき対策を公開した。同社が挙げる4つのリスクとは何か。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、GOOGLE",
+   "item": {
+    "id": "fbe29f9d510236da",
+    "title": "AI攻撃は「数分」で認証情報を奪う　Googleが挙げる4つのリスクとは",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news072.html",
+    "source_name": "ITmedia エンタープライズ",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "筆者はカシオ計算機が開発したAI搭載のペットロボット「Moflin（モフリン）」を触って、もふもふの毛と動き、鳴き声から生き物らしさを感じた。米Metaが2026年12月に販売した「Muse Charm」の流れから、AIの「身体」について考えた。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、META",
+   "item": {
+    "id": "edb6ea314710f245",
+    "title": "もふもふのロボットを触って「生」を感じ、AIの「身体」について考えた",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/121102166/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 29
+   }
+  }
+ ],
+ "watchlist": []
+}
