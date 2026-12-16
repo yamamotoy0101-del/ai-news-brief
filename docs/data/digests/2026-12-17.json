@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T06:53:21.650509+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 22,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "生成AI（人工知能）の活用について、従業員間での分断が起きている。AIを活用して恩恵を受ける少数層と、学習や成長の機会に恵まれていない多数層では、経営層への信頼度や仕事に対するモチベーションに大きな差があることがPwCコンサルティングの調査で分かった。調査対象は日本を含む48の国・地域の約5万人。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、一次情報・重要メディア、PWC",
+   "item": {
+    "id": "ef0911b272506e77",
+    "title": "AI活用の恩恵に差、経営層への信頼度にも2倍超の開き　PwC調査",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12231/",
+    "source_name": "日経クロステック",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 47
+   }
+  },
+  {
+   "point": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、EY",
+   "item": {
+    "id": "57e55e4fa5c80337",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 30
+   }
+  },
+  {
+   "point": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On ",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、NIST、GOOGLE",
+   "item": {
+    "id": "2d5e1291902f1cd0",
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "source_name": "The Verge (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 30
+   }
+  },
+  {
+   "point": "生成AI（人工知能）が普及しIT業界全体の仕事も大きく変わりつつあるものの、ITエンジニアが自らの成長速度を落とす理由にはならない。企業が用意する環境や制度を生かしながら、AI時代に成長するエンジニアとはどのような人材なのか。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、一次情報・重要メディア、サイバーエージェント",
+   "item": {
+    "id": "fac3858e9d9b6b6e",
+    "title": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03830/120700005/",
+    "source_name": "日経クロステック",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "病歴や個人の資産など機微なデータを扱う業務領域で、特定の業務に特化させた「バーティカルAI（人工知能）」が広がり始めた。医療では、内閣府の国家プロジェクト「戦略的イノベーション創造プログラム（SIP）」により国産の医療AIモデルの開発が進み、院内のサーバーで生成AIを動かす事例が出つつある。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "f045164883db28bb",
+    "title": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 26
+   }
+  },
+  {
+   "point": "「『なのか』と問う人が日本を壊す」。ここ数年の間に聞いた中で最も印象に残っている言葉である。「なのか問題」の提唱者が今度は「AIの高尾山問題」を指摘した。AIを使いこなす組織能力で後れを取る危険があるという警告である。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "481c74e0816f57e0",
+    "title": "最高峰はまだ先にある、「AIの高尾山問題」は日本の試金石",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00166/121400214/",
+    "source_name": "日経クロステック",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 25
+   }
+  }
+ ],
+ "watchlist": []
+}
