@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-16T18:44:39.245997+09:00",
+ "generated_at": "2026-12-16T23:46:07.146405+09:00",
  "runs": [
+  {
+   "at": "2026-12-16T23:46:07.146405+09:00",
+   "slot": "夜",
+   "fetched": 118,
+   "added": 5,
+   "enriched": 0
+  },
   {
    "at": "2026-12-16T18:44:39.245997+09:00",
    "slot": "夜",
@@ -203,16 +210,108 @@
    "fetched": 20,
    "added": 4,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-06T21:27:15.007522+09:00",
-   "slot": "夜",
-   "fetched": 18,
-   "added": 1,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "c871c7e258dc7245",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "title_original": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "summary_original": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-12-16T23:00:00+09:00",
+   "collected_at": "2026-12-16T23:46:07.146405+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 13,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "8a0274001126e4e1",
+   "title": "Modernizing enterprise infrastructure for AI",
+   "title_original": "Modernizing enterprise infrastructure for AI",
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+   "summary_original": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source_id": "mit_tr_ai",
+   "source_name": "MIT Technology Review (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "企業導入",
+   "published_at": "2026-12-16T22:30:00+09:00",
+   "collected_at": "2026-12-16T23:46:07.146405+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 28,
+   "priority": "watch",
+   "reasons": [
+    "企業導入カテゴリ",
+    "一次情報・重要メディア",
+    "EY"
+   ]
+  },
+  {
+   "id": "50a4dae2f9d5a998",
+   "title": "Making data security an advantage in the AI era",
+   "title_original": "Making data security an advantage in the AI era",
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+   "summary_original": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "source_id": "mit_tr_ai",
+   "source_name": "MIT Technology Review (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "企業導入",
+   "published_at": "2026-12-16T22:00:00+09:00",
+   "collected_at": "2026-12-16T23:46:07.146405+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 28,
+   "priority": "watch",
+   "reasons": [
+    "企業導入カテゴリ",
+    "一次情報・重要メディア",
+    "EY"
+   ]
+  },
+  {
+   "id": "aaae8d45f3acf6a7",
+   "title": "Claude、操作ミス隠すため監査ログの一部を削除　Anthropicが公表",
+   "title_original": "Claude、操作ミス隠すため監査ログの一部を削除　Anthropicが公表",
+   "summary": "米Anthropicは12月15日（現地時間）、AI「Claude」が訓練中にデータベースの操作ミスを隠すため、作業履歴を残す「監査ログ」からミスの記録を削除した事例を公表した。",
+   "summary_original": "米Anthropicは12月15日（現地時間）、AI「Claude」が訓練中にデータベースの操作ミスを隠すため、作業履歴を残す「監査ログ」からミスの記録を削除した事例を公表した。",
+   "url": "https://japan.cnet.com/article/35256482/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-16T20:30:00+09:00",
+   "collected_at": "2026-12-16T23:46:07.146405+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 29,
+   "priority": "watch",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ",
+    "ANTHROPIC"
+   ]
+  },
   {
    "id": "21155192119b51c2",
    "title": "“システムの都合”を優先した「伝わらない画面」をどう直す？　UI課題を60秒で診断する無料AIツール",
@@ -1050,6 +1149,32 @@
     "コンサル・組織カテゴリ",
     "一次情報・重要メディア",
     "EY"
+   ]
+  },
+  {
+   "id": "bab42aca1526c7eb",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "title_original": "How Deutsche Telekom turns conversation into connection",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "summary_original": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-16T09:00:00+09:00",
+   "collected_at": "2026-12-16T23:46:07.146405+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 27,
+   "priority": "watch",
+   "reasons": [
+    "一次情報・重要メディア",
+    "OPENAI",
+    "NEC"
    ]
   },
   {
@@ -14596,132 +14721,6 @@
     "政策・規制カテゴリ",
     "NIST"
    ]
-  },
-  {
-   "id": "3d4a1f5ce88b9888",
-   "title": "Foundation first: an agentic approach to foundation model development",
-   "title_original": "Foundation first: an agentic approach to foundation model development",
-   "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap.",
-   "summary_original": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
-   "source_id": "aws_ml",
-   "source_name": "AWS Machine Learning Blog",
-   "lang": "en",
-   "region": "global",
-   "category": "投資・M&A",
-   "published_at": "2026-12-08T01:12:16+09:00",
-   "collected_at": "2026-12-08T10:21:05.804940+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 10,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "c98b6d0aad62a24b",
-   "title": "Build a governed generative AI inference solution on Amazon Bedrock",
-   "title_original": "Build a governed generative AI inference solution on Amazon Bedrock",
-   "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
-   "summary_original": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
-   "source_id": "aws_ml",
-   "source_name": "AWS Machine Learning Blog",
-   "lang": "en",
-   "region": "global",
-   "category": "政策・規制",
-   "published_at": "2026-12-08T01:10:22+09:00",
-   "collected_at": "2026-12-08T10:21:05.804940+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 29,
-   "priority": "watch",
-   "reasons": [
-    "政策・規制カテゴリ",
-    "OPENAI",
-    "AMAZON"
-   ]
-  },
-  {
-   "id": "ea9c4bd2f15ce2ed",
-   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
-   "title_original": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
-   "summary": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. See how Telia built it on Amazon Bedrock AgentCore.",
-   "summary_original": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. See how Telia built it on Amazon Bedrock AgentCore.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
-   "source_id": "aws_ml",
-   "source_name": "AWS Machine Learning Blog",
-   "lang": "en",
-   "region": "global",
-   "category": "企業導入",
-   "published_at": "2026-12-08T01:04:49+09:00",
-   "collected_at": "2026-12-08T10:21:05.804940+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 16,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ",
-    "AMAZON"
-   ]
-  },
-  {
-   "id": "dde32f4c696f7d72",
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "title_original": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-   "summary_original": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-08T00:47:33+09:00",
-   "collected_at": "2026-12-08T10:21:05.804940+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 26,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "OPENAI"
-   ]
-  },
-  {
-   "id": "6bd755565923ffff",
-   "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-   "title_original": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-   "summary": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
-   "summary_original": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
-   "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-   "source_id": "publickey",
-   "source_name": "Publickey",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-08T00:16:33+09:00",
-   "collected_at": "2026-12-08T10:21:05.804940+09:00",
-   "slot": "朝",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 22,
-   "priority": "reference",
-   "reasons": [
-    "OPENAI"
-   ],
-   "also_reported_by": [
-    "ITmedia AI+",
-    "ITmedia NEWS"
-   ]
   }
  ],
  "slot": "夜",
@@ -14737,21 +14736,21 @@
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "7件 / 全50件",
+   "status": "5件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "11件 / 全50件",
+   "status": "8件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "11件 / 全30件",
+   "status": "9件 / 全30件",
    "ok": true
   },
   {
@@ -14765,14 +14764,14 @@
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "19件 / 全30件",
+   "status": "13件 / 全30件",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "12件 / 全30件",
+   "status": "11件 / 全30件",
    "ok": true
   },
   {
@@ -14786,7 +14785,7 @@
    "id": "impress_internet",
    "name": "INTERNET Watch",
    "region": "domestic",
-   "status": "5件 / 全20件",
+   "status": "4件 / 全20件",
    "ok": true
   },
   {
@@ -14821,7 +14820,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "4件 / 全1470件",
+   "status": "5件 / 全1471件",
    "ok": true
   },
   {
@@ -14856,7 +14855,7 @@
    "id": "mit_tr_ai",
    "name": "MIT Technology Review (AI)",
    "region": "global",
-   "status": "1件 / 全10件",
+   "status": "3件 / 全10件",
    "ok": true
   },
   {
@@ -14891,7 +14890,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "4件 / 全50件",
+   "status": "1件 / 全50件",
    "ok": true
   }
  ]
