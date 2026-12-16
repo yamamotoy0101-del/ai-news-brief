@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T15:44:47.465391+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、OPENAI、ANTHROPIC、META",
+   "item": {
+    "id": "bd3e9de793485421",
+    "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+    "source_name": "ITmedia AI+",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 37
+   }
+  },
+  {
+   "point": "特定の産業や業務に特化させた「バーティカルAI（人工知能）」の活用が、日本企業の間で広がり始めた。製造業や社会インフラ、医療、金融などで、熟練者の不足を補い、暗黙知を継承する手段として期待されている。社会インフラ産業や製造業を代表して、ソフトバンクとJR東日本、三菱電機の現場で導入が始まったバーティカルAIの実例を見て",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、ソフトバンク、三菱",
+   "item": {
+    "id": "98f9bda18a8abd19",
+    "title": "熟練の知を生かす現場AI　ソフトバンクは基地局、JR東日本は鉄道保守に",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121400001/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 37
+   }
+  },
+  {
+   "point": "米OpenAIは、国家サイバー統括室とサイバーセキュリティに関する協力の覚書を結んだと発表した。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、OPENAI",
+   "item": {
+    "id": "2a52c1c5c000809d",
+    "title": "OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "アクセンチュアの新たなレポートによると、AIを活用したサイバー攻撃が増加している一方で、企業の対応が追いついていない。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、アクセンチュア",
+   "item": {
+    "id": "c255d74b3886afba",
+    "title": "AIの活用とセキュリティ態勢が整っている企業はわずか10％--巨額な財務リスクに",
+    "url": "https://japan.zdnet.com/article/35256432/",
+    "source_name": "ZDNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 33
+   }
+  },
+  {
+   "point": "NTTドコモビジネス株式会社（旧社名：NTTコミュニケーションズ株式会社）は15日、「大阪府行政AIエージェントコンソーシアム」の取り組みの1つとして、大阪府福祉部（以下、福祉部）と連携し、NTT株式会社の大規模言語モデル（LLM）「tsuzumi 2」を活用して、生活保護の審査請求事務を支援する実証を実施すると発表し",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、NTT、実証実験",
+   "item": {
+    "id": "5001652070d7ce94",
+    "title": "NTTドコモビジネス、大阪府福祉部と審査請求事務におけるAI活用の実証実験を開始　「tsuzumi 2」で審理補助文書案を出力",
+    "url": "https://cloud.watch.impress.co.jp/docs/news/2164911.html",
+    "source_name": "クラウド Watch",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "NVIDIAのジェンスン・フアンCEOが、これまでに明らかにしていた以外にも、少なくとも2人の女性と性的関係を持ったことを認めたという。米議会では、過去の証言との整合性や、外国の情報機関から脅迫を受けるリスクを巡って懸念が浮上している。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、NVIDIA",
+   "item": {
+    "id": "842b1f9b6dc8e0b9",
+    "title": "NVIDIAのフアンCEO、さらに2人以上の女性との不倫を認める　NYT報道",
+    "url": "https://japan.cnet.com/article/35256448/",
+    "source_name": "CNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 30
+   }
+  }
+ ],
+ "watchlist": []
+}
