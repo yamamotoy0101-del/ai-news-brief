@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T03:35:06.406055+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "生成AI（人工知能）の活用について、従業員間での分断が起きている。AIを活用して恩恵を受ける少数層と、学習や成長の機会に恵まれていない多数層では、経営層への信頼度や仕事に対するモチベーションに大きな差があることがPwCコンサルティングの調査で分かった。調査対象は日本を含む48の国・地域の約5万人。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、一次情報・重要メディア、PWC",
+   "item": {
+    "id": "ef0911b272506e77",
+    "title": "AI活用の恩恵に差、経営層への信頼度にも2倍超の開き　PwC調査",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12231/",
+    "source_name": "日経クロステック",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 47
+   }
+  },
+  {
+   "point": "2026年、AIは生産性を向上させた。しかし、多くの企業は自社のAIエージェントが何をしているのか、その費用がいくらなのか把握していない。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、ROI、生産性",
+   "item": {
+    "id": "663599d31d2c2f58",
+    "title": "AIリーダーの62％、投資家へのROI開示に消極的--Dataiku調査",
+    "url": "https://japan.zdnet.com/article/35256440/",
+    "source_name": "ZDNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 38
+   }
+  },
+  {
+   "point": "三菱UFJ銀行は2026年12月17日、法人向けデジタル金融サービス「BizMO」を2027年1月26日に提供開始すると発表した。3メガバンクの法人向けデジタル金融サービスで最後発となった同行だが、AIによる企業経営支援や更新系APIの提供など、機能拡充で先行2社を追撃する。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、三菱、みずほ",
+   "item": {
+    "id": "28739f9978c8ddb2",
+    "title": "三菱UFJが法人サービス「BizMO」、三井住友・みずほ追撃へ更新系APIも視野",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12238/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 37
+   }
+  },
+  {
+   "point": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、全社",
+   "item": {
+    "id": "3f015e91e47f54b2",
+    "title": "DeNA「AIにオールイン」してどうなった？　消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+    "source_name": "ITmedia AI+",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce comp",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、OPENAI、ANTHROPIC",
+   "item": {
+    "id": "578819d0083c56ab",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source_name": "TechCrunch (AI)",
+    "category": "リスク・ガバナンス",
+    "region": "global",
+    "score": 32
+   }
+  },
+  {
+   "point": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、OPENAI",
+   "item": {
+    "id": "7379159793efdd5e",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source_name": "OpenAI News",
+    "category": "リスク・ガバナンス",
+    "region": "global",
+    "score": 31
+   }
+  }
+ ],
+ "watchlist": []
+}
