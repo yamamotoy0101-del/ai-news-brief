@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-18T18:58:19.350592+09:00",
+ "generated_at": "2026-12-19T02:26:04.860656+09:00",
  "runs": [
+  {
+   "at": "2026-12-19T02:26:04.860656+09:00",
+   "slot": "夜",
+   "fetched": 102,
+   "added": 6,
+   "enriched": 0
+  },
   {
    "at": "2026-12-18T18:58:19.350592+09:00",
    "slot": "夜",
@@ -203,16 +210,83 @@
    "fetched": 136,
    "added": 30,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-09T08:09:59.987670+09:00",
-   "slot": "朝",
-   "fetched": 138,
-   "added": 48,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "d714817ae2f94085",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "title_original": "OpenAI adds live video chat to ChatGPT",
+   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "summary_original": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-19T01:00:00+09:00",
+   "collected_at": "2026-12-19T02:26:04.860656+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 30,
+   "priority": "watch",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "EY",
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "2d01740fb775e6fe",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "title_original": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+   "summary_original": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-12-18T22:00:03+09:00",
+   "collected_at": "2026-12-19T02:26:04.860656+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 16,
+   "priority": "reference",
+   "reasons": [
+    "ANTHROPIC"
+   ]
+  },
+  {
+   "id": "b72e301ce7b4654c",
+   "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
+   "title_original": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
+   "summary": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2260億パラメーターの国産LLMを開発した。一般提供はせず、国内の法人・団体を対象に非商用目的に限り無償で提供する。",
+   "summary_original": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2260億パラメーターの国産LLMを開発した。一般提供はせず、国内の法人・団体を対象に非商用目的に限り無償で提供する。",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+   "source_id": "itmedia_news",
+   "source_name": "ITmedia NEWS",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "投資・M&A",
+   "published_at": "2026-12-18T19:39:59+09:00",
+   "collected_at": "2026-12-19T02:26:04.860656+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 21,
+   "priority": "reference",
+   "reasons": [
+    "ソニー"
+   ]
+  },
   {
    "id": "83aea1d337c6f412",
    "title": "freee、ChatGPTと会話しながら帳簿を作れる新機能　「Dots」にも対応",
@@ -278,6 +352,56 @@
    "score": 11,
    "priority": "reference",
    "reasons": []
+  },
+  {
+   "id": "d7e1ba763c15f50e",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "title_original": "How we built Intelligent UI in ChatGPT",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "summary_original": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-18T17:00:00+09:00",
+   "collected_at": "2026-12-19T02:26:04.860656+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "一次情報・重要メディア",
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "3aeade938fbaf241",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "summary_original": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-18T17:00:00+09:00",
+   "collected_at": "2026-12-19T02:26:04.860656+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "一次情報・重要メディア",
+    "OPENAI"
+   ]
   },
   {
    "id": "fe4dfbf09c3f4a78",
@@ -812,10 +936,10 @@
   },
   {
    "id": "34127d6aefbdcf02",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "title_original": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-   "summary_original": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "title_original": "Thinking Machines launches its real-time AI model in limited preview",
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+   "summary_original": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "source_id": "techcrunch_ai",
    "source_name": "TechCrunch (AI)",
@@ -952,6 +1076,32 @@
    "reasons": [
     "政策・規制カテゴリ",
     "GOOGLE"
+   ]
+  },
+  {
+   "id": "73dd2a7b8870ab58",
+   "title": "Market beyond your means",
+   "title_original": "Market beyond your means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "summary_original": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "source_id": "openai",
+   "source_name": "OpenAI News",
+   "lang": "en",
+   "region": "global",
+   "category": "コンサル・組織",
+   "published_at": "2026-12-18T09:00:00+09:00",
+   "collected_at": "2026-12-19T02:26:04.860656+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 29,
+   "priority": "watch",
+   "reasons": [
+    "コンサル・組織カテゴリ",
+    "一次情報・重要メディア",
+    "EY"
    ]
   },
   {
@@ -14556,151 +14706,6 @@
    "score": 13,
    "priority": "reference",
    "reasons": []
-  },
-  {
-   "id": "f176fe470c1fa6b0",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "title_original": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-   "summary_original": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "source_id": "mit_tr_ai",
-   "source_name": "MIT Technology Review (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-09T23:54:05+09:00",
-   "collected_at": "2026-12-10T02:14:06.912241+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 22,
-   "priority": "reference",
-   "reasons": [
-    "一次情報・重要メディア",
-    "OPENAI"
-   ]
-  },
-  {
-   "id": "05cea067717200d7",
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "title_original": "Google is rolling out its Gemini AI agent for work",
-   "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-   "summary_original": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-   "source_id": "verge_ai",
-   "source_name": "The Verge (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "その他",
-   "published_at": "2026-12-09T23:30:00+09:00",
-   "collected_at": "2026-12-10T02:14:06.912241+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 14,
-   "priority": "reference",
-   "reasons": [
-    "NEC",
-    "GOOGLE"
-   ]
-  },
-  {
-   "id": "8f15e3915103dea7",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "title_original": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "summary": "Google has launched its own breed of cute little AI helpers.",
-   "summary_original": "Google has launched its own breed of cute little AI helpers.",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-09T23:30:00+09:00",
-   "collected_at": "2026-12-10T02:14:06.912241+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 13,
-   "priority": "reference",
-   "reasons": [
-    "GOOGLE"
-   ]
-  },
-  {
-   "id": "a238565ab542e191",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-   "title_original": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-   "summary_original": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-09T23:00:00+09:00",
-   "collected_at": "2026-12-10T02:14:06.912241+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 21,
-   "priority": "reference",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "AMAZON"
-   ]
-  },
-  {
-   "id": "6de4709edc950ce3",
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "title_original": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]",
-   "summary_original": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "source_id": "verge_ai",
-   "source_name": "The Verge (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "政策・規制",
-   "published_at": "2026-12-09T21:00:00+09:00",
-   "collected_at": "2026-12-10T02:14:06.912241+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 20,
-   "priority": "reference",
-   "reasons": [
-    "政策・規制カテゴリ"
-   ]
-  },
-  {
-   "id": "97ab3d137e140d1f",
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "title_original": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-   "summary_original": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-09T21:00:00+09:00",
-   "collected_at": "2026-12-10T02:14:06.912241+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 11,
-   "priority": "reference",
-   "reasons": []
   }
  ],
  "slot": "夜",
@@ -14709,28 +14714,28 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "17件 / 全20件",
+   "status": "11件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "4件 / 全50件",
+   "status": "2件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "11件 / 全50件",
+   "status": "5件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "11件 / 全30件",
+   "status": "6件 / 全30件",
    "ok": true
   },
   {
@@ -14744,14 +14749,14 @@
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "22件 / 全30件",
+   "status": "19件 / 全30件",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "9件 / 全30件",
+   "status": "8件 / 全30件",
    "ok": true
   },
   {
@@ -14793,14 +14798,14 @@
    "id": "digital_agency",
    "name": "デジタル庁",
    "region": "domestic",
-   "status": "1件 / 全37件",
+   "status": "AI関連なし（全37件）",
    "ok": true
   },
   {
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "2件 / 全1474件",
+   "status": "4件 / 全1477件",
    "ok": true
   },
   {
@@ -14842,7 +14847,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "12件 / 全20件",
+   "status": "10件 / 全20件",
    "ok": true
   },
   {
@@ -14856,7 +14861,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "6件 / 全10件",
+   "status": "7件 / 全10件",
    "ok": true
   },
   {
@@ -14870,7 +14875,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "3件 / 全50件",
+   "status": "AI関連なし（全50件）",
    "ok": true
   }
  ]
