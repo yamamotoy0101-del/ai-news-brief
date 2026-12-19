@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T02:48:39.514997+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 24,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "必要なときだけAIの「部署」を立ち上げ、仕事が終われば解散する。米OpenAIや米Anthropicに出資した投資家のエラッド・ギル氏は12月17日（米国時間）、テクノロジー企業でこうした働き方が広がるとの予測を公表した。2027年以降のAIの進化を展望した同氏の投稿に、実業家のイーロン・マスク氏はXで「大体その通りだ",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、OPENAI、ANTHROPIC",
+   "item": {
+    "id": "57f9a72779e2bf2d",
+    "title": "イーロン・マスク氏も「大体その通り」--2027年以降の予測、その内容とは",
+    "url": "https://japan.cnet.com/article/35256641/",
+    "source_name": "CNET Japan",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "米Anthropicは12月17日（現地時間）、AIモデルのすり替えを見抜く手掛かりとなる研究用ソフト「FlashProve」の改良版を公開した。利用者は、受け取った回答がAI事業者の約束したモデルの出力に十分近いかどうかを確かめられる。今回の改良で、事業者はモデルの詳しい設計を利用者に明かさずに済むようになった。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、ANTHROPIC",
+   "item": {
+    "id": "ccb8345fe0350a25",
+    "title": "AstraやFableの新版、発表直後は凄いけど時間が経つと…　的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術",
+    "url": "https://japan.cnet.com/article/35256637/",
+    "source_name": "CNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、OPENAI",
+   "item": {
+    "id": "d714817ae2f94085",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source_name": "TechCrunch (AI)",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 30
+   }
+  },
+  {
+   "point": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+   "so_what": "（自動要約なし）スコアの根拠: ROI、OPENAI",
+   "item": {
+    "id": "dd2c16faa665b769",
+    "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+    "source_name": "ITmedia AI+",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、ANTHROPIC",
+   "item": {
+    "id": "3b7112032653616a",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 29
+   }
+  },
+  {
+   "point": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ",
+   "item": {
+    "id": "c7e8455de51552a0",
+    "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+    "source_name": "ITmedia NEWS",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 25
+   }
+  }
+ ],
+ "watchlist": []
+}
