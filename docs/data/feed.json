@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-19T18:34:16.263564+09:00",
+ "generated_at": "2026-12-20T01:34:51.571637+09:00",
  "runs": [
+  {
+   "at": "2026-12-20T01:34:51.571637+09:00",
+   "slot": "夜",
+   "fetched": 46,
+   "added": 4,
+   "enriched": 0
+  },
   {
    "at": "2026-12-19T18:34:16.263564+09:00",
    "slot": "夜",
@@ -203,16 +210,101 @@
    "fetched": 113,
    "added": 18,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-10T11:28:29.623133+09:00",
-   "slot": "昼",
-   "fetched": 125,
-   "added": 51,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "e6d959b1ae835dec",
+   "title": "Of course AI can’t make GTA VI",
+   "title_original": "Of course AI can’t make GTA VI",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "summary_original": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-19T23:00:00+09:00",
+   "collected_at": "2026-12-20T01:34:51.571637+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 8,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "628588c4c4ef8887",
+   "title": "Our favorite Installer things of 2026",
+   "title_original": "Our favorite Installer things of 2026",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+   "summary_original": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2026-12-19T22:00:00+09:00",
+   "collected_at": "2026-12-20T01:34:51.571637+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 5,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "a169743a8773acb7",
+   "title": "Google、新音声AI「Gemini Live Duplex 1」発表　人間のように「話しながら聞く」が可能に",
+   "title_original": "Google、新音声AI「Gemini Live Duplex 1」発表　人間のように「話しながら聞く」が可能に",
+   "summary": "米Googleは12月16日（現地時間）、人が話している途中でも、間違いに気付けばその場で指摘できる音声対話AI「Gemini Live Duplex 1」を発表した。相手の話を聞きながら相づちを打つこともできる。主に英語向けに調整したモデルで、日本でも開発者向けの「Google AI Studio」で試せる。対象は18歳以上で、無料枠でも利用できる。",
+   "summary_original": "米Googleは12月16日（現地時間）、人が話している途中でも、間違いに気付けばその場で指摘できる音声対話AI「Gemini Live Duplex 1」を発表した。相手の話を聞きながら相づちを打つこともできる。主に英語向けに調整したモデルで、日本でも開発者向けの「Google AI Studio」で試せる。対象は18歳以上で、無料枠でも利用できる。",
+   "url": "https://japan.cnet.com/article/35256650/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-19T21:30:00+09:00",
+   "collected_at": "2026-12-20T01:34:51.571637+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 20,
+   "priority": "reference",
+   "reasons": [
+    "GOOGLE"
+   ]
+  },
+  {
+   "id": "c7e8455de51552a0",
+   "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+   "title_original": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+   "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
+   "summary_original": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+   "source_id": "itmedia_news",
+   "source_name": "ITmedia NEWS",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-19T18:56:09+09:00",
+   "collected_at": "2026-12-20T01:34:51.571637+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 25,
+   "priority": "watch",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ"
+   ]
+  },
   {
    "id": "dd2c16faa665b769",
    "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
@@ -14624,105 +14716,6 @@
     "企業導入カテゴリ",
     "全社"
    ]
-  },
-  {
-   "id": "556423da7ddb166c",
-   "title": "ChatGPTとClaudeをSlackとつないだら？　AIを使い倒す先回り仕事術",
-   "title_original": "ChatGPTとClaudeをSlackとつないだら？　AIを使い倒す先回り仕事術",
-   "summary": "SlackにAIエージェントを招き入れる動きが広がっているが、実際に楽になる業務や注意すべき点などを正しく理解できているだろうか。標準機能の「Slackbot」と外部AIエージェントの「Claude Tag」「ChatGPT dots」を使い込む現場の工夫から、導入の勘所を探る。",
-   "summary_original": "SlackにAIエージェントを招き入れる動きが広がっているが、実際に楽になる業務や注意すべき点などを正しく理解できているだろうか。標準機能の「Slackbot」と外部AIエージェントの「Claude Tag」「ChatGPT dots」を使い込む現場の工夫から、導入の勘所を探る。",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003870/",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-10T07:00:00+09:00",
-   "collected_at": "2026-12-10T11:28:29.623133+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 26,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "一次情報・重要メディア"
-   ]
-  },
-  {
-   "id": "a5ea94746af781e3",
-   "title": "拡張機能を消しても止まらない　正規AIエージェントを“実行役”にするClickFixの新手口",
-   "title_original": "拡張機能を消しても止まらない　正規AIエージェントを“実行役”にするClickFixの新手口",
-   "summary": "偽の認証画面で利用者自身にコマンドを実行させる「ClickFix」に、正規のAIコーディングエージェントを組み込む手口が見つかった。Microsoftが分析した攻撃で、攻撃者はAIエージェントに何をさせているのか。AIエージェントを使うことで、攻撃者は何ができるようになるのか。",
-   "summary_original": "偽の認証画面で利用者自身にコマンドを実行させる「ClickFix」に、正規のAIコーディングエージェントを組み込む手口が見つかった。Microsoftが分析した攻撃で、攻撃者はAIエージェントに何をさせているのか。AIエージェントを使うことで、攻撃者は何ができるようになるのか。",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news038.html",
-   "source_id": "itmedia_enterprise",
-   "source_name": "ITmedia エンタープライズ",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-10T07:00:00+09:00",
-   "collected_at": "2026-12-10T11:28:29.623133+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 26,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "MICROSOFT"
-   ]
-  },
-  {
-   "id": "11716d807bd746d6",
-   "title": "AIエージェント、試作は数日なのになぜ本番稼働に時間がかかるのか　Anthropicが示す13ステップ",
-   "title_original": "AIエージェント、試作は数日なのになぜ本番稼働に時間がかかるのか　Anthropicが示す13ステップ",
-   "summary": "AIエージェントの試作は数日でできるのに、本番稼働までには長い時間がかかる。Anthropicは、顧客企業への導入支援で得た知見を基に、構想から本番稼働までの手順を公開した。本番稼働を遅らせる原因とは。",
-   "summary_original": "AIエージェントの試作は数日でできるのに、本番稼働までには長い時間がかかる。Anthropicは、顧客企業への導入支援で得た知見を基に、構想から本番稼働までの手順を公開した。本番稼働を遅らせる原因とは。",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news037.html",
-   "source_id": "itmedia_enterprise",
-   "source_name": "ITmedia エンタープライズ",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-10T07:00:00+09:00",
-   "collected_at": "2026-12-10T11:28:29.623133+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 25,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "ANTHROPIC"
-   ]
-  },
-  {
-   "id": "ad178a9c266206d3",
-   "title": "AIにより米国で14万人が解雇、損失は推定100億ドルに",
-   "title_original": "AIにより米国で14万人が解雇、損失は推定100億ドルに",
-   "summary": "新たなデータによると、2026年は米国でAIを理由に13万9585人の雇用が削減された。これは年間推定100億ドルの賃金損失に相当する。",
-   "summary_original": "新たなデータによると、2026年は米国でAIを理由に13万9585人の雇用が削減された。これは年間推定100億ドルの賃金損失に相当する。",
-   "url": "https://japan.zdnet.com/article/35255917/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-10T07:00:00+09:00",
-   "collected_at": "2026-12-10T11:28:29.623133+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 20,
-   "priority": "reference",
-   "reasons": [
-    "コンサル・組織カテゴリ"
-   ]
   }
  ],
  "slot": "夜",
@@ -14731,42 +14724,42 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "13件 / 全20件",
+   "status": "4件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "3件 / 全50件",
+   "status": "1件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "8件 / 全50件",
+   "status": "5件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "5件 / 全30件",
+   "status": "1件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "4件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "14件 / 全30件",
+   "status": "6件 / 全30件",
    "ok": true
   },
   {
@@ -14780,14 +14773,14 @@
    "id": "impress_cloud",
    "name": "クラウド Watch",
    "region": "domestic",
-   "status": "5件 / 全15件",
+   "status": "2件 / 全15件",
    "ok": true
   },
   {
    "id": "impress_internet",
    "name": "INTERNET Watch",
    "region": "domestic",
-   "status": "2件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
@@ -14822,7 +14815,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "7件 / 全1481件",
+   "status": "3件 / 全1481件",
    "ok": true
   },
   {
@@ -14864,7 +14857,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "6件 / 全20件",
+   "status": "4件 / 全20件",
    "ok": true
   },
   {
