@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-20T09:39:53.223167+09:00",
+ "generated_at": "2026-12-20T18:40:50.488035+09:00",
  "runs": [
+  {
+   "at": "2026-12-20T18:40:50.488035+09:00",
+   "slot": "夜",
+   "fetched": 36,
+   "added": 2,
+   "enriched": 0
+  },
   {
    "at": "2026-12-20T09:39:53.223167+09:00",
    "slot": "朝",
@@ -203,16 +210,53 @@
    "fetched": 138,
    "added": 63,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-11T03:47:05.411104+09:00",
-   "slot": "夜",
-   "fetched": 102,
-   "added": 13,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "ca7c4c2d5dc1e39b",
+   "title": "国産AIプロジェクト「FRONTia」、初の言語モデル2種　国内企業などに無償提供",
+   "title_original": "国産AIプロジェクト「FRONTia」、初の言語モデル2種　国内企業などに無償提供",
+   "summary": "AI開発会社のNoetra（ノエトラ）は12月18日、大規模言語モデル（LLM）2種の利用申請を受け付け始めたと発表した。国産AIの開発プロジェクト「FRONTia（フロンティア）」の初の成果で、国内の法人・団体に研究開発や社内業務などの非商用目的に限って無償で提供する。",
+   "summary_original": "AI開発会社のNoetra（ノエトラ）は12月18日、大規模言語モデル（LLM）2種の利用申請を受け付け始めたと発表した。国産AIの開発プロジェクト「FRONTia（フロンティア）」の初の成果で、国内の法人・団体に研究開発や社内業務などの非商用目的に限って無償で提供する。",
+   "url": "https://japan.cnet.com/article/35256657/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-20T18:15:00+09:00",
+   "collected_at": "2026-12-20T18:40:50.488035+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 16,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "33162264335c3329",
+   "title": "LINEの返信案も作るAI「Agent i」　月額480円で利用枠が3倍に　新プラン提供",
+   "title_original": "LINEの返信案も作るAI「Agent i」　月額480円で利用枠が3倍に　新プラン提供",
+   "summary": "LINEヤフーは12月17日、LINEの未読メッセージを要約したり、返信文を提案したりするAI「Agent i」に、月額480円の有料プランを追加したと発表した。対象機能の利用枠が無料版の3倍になる。",
+   "summary_original": "LINEヤフーは12月17日、LINEの未読メッセージを要約したり、返信文を提案したりするAI「Agent i」に、月額480円の有料プランを追加したと発表した。対象機能の利用枠が無料版の3倍になる。",
+   "url": "https://japan.cnet.com/article/35256658/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "その他",
+   "published_at": "2026-12-20T17:39:00+09:00",
+   "collected_at": "2026-12-20T18:40:50.488035+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 11,
+   "priority": "reference",
+   "reasons": []
+  },
   {
    "id": "88136572006b8380",
    "title": "「Claude」の表計算、無料版にも　関数は「やりたいこと」を言葉で伝えればOK",
@@ -14663,57 +14707,9 @@
     "OPENAI",
     "MICROSOFT"
    ]
-  },
-  {
-   "id": "d5d798ea42a2dccd",
-   "title": "テラスカイなど3社、自社の営業プロセスに合わせてAIエージェントを構築する「AI エージェント for SFA」",
-   "title_original": "テラスカイなど3社、自社の営業プロセスに合わせてAIエージェントを構築する「AI エージェント for SFA」",
-   "summary": "株式会社テラスカイ、グループ会社の株式会社Cuon、株式会社BeeXの3社は、営業現場に散らばる顧客・商談データをAIが使える形に整え、自社の営業プロセスに合わせた専用のAIエージェントを構築する「AI エージェント for SFA」を12月9日より提供開始する。価格は個別見積もり。",
-   "summary_original": "株式会社テラスカイ、グループ会社の株式会社Cuon、株式会社BeeXの3社は、営業現場に散らばる顧客・商談データをAIが使える形に整え、自社の営業プロセスに合わせた専用のAIエージェントを構築する「AI エージェント for SFA」を12月9日より提供開始する。価格は個別見積もり。",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2163199.html",
-   "source_id": "impress_cloud",
-   "source_name": "クラウド Watch",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-10T08:30:00+09:00",
-   "collected_at": "2026-12-10T11:28:29.623133+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 17,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ"
-   ]
-  },
-  {
-   "id": "ec8b3cc9d965d33f",
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "title_original": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
-   "summary_original": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "source_id": "verge_ai",
-   "source_name": "The Verge (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "その他",
-   "published_at": "2026-12-10T08:19:04+09:00",
-   "collected_at": "2026-12-10T11:28:29.623133+09:00",
-   "slot": "昼",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 11,
-   "priority": "reference",
-   "reasons": [
-    "OPENAI"
-   ]
   }
  ],
- "slot": "朝",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
@@ -14761,7 +14757,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "12件 / 全30件",
+   "status": "14件 / 全30件",
    "ok": true
   },
   {
@@ -14824,7 +14820,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "3件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
@@ -14852,7 +14848,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "5件 / 全20件",
+   "status": "3件 / 全20件",
    "ok": true
   },
   {
@@ -14866,7 +14862,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "6件 / 全10件",
+   "status": "5件 / 全10件",
    "ok": true
   },
   {
