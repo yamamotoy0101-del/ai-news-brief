@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T02:54:10.787213+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 14,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、ANTHROPIC",
+   "item": {
+    "id": "33aa8cbb37136db4",
+    "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、GOOGLE",
+   "item": {
+    "id": "50b0433c4c124444",
+    "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、ANTHROPIC",
+   "item": {
+    "id": "a0810aa18a74df2c",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source_name": "TechCrunch (AI)",
+    "category": "リスク・ガバナンス",
+    "region": "global",
+    "score": 24
+   }
+  },
+  {
+   "point": "米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対",
+   "so_what": "（自動要約なし）スコアの根拠: ANTHROPIC",
+   "item": {
+    "id": "02ba3159969d29a3",
+    "title": "「AIがより賢いAIを作る」連鎖を警戒　Anthropic、Claudeの能力を意図的に制限",
+    "url": "https://japan.cnet.com/article/35256655/",
+    "source_name": "CNET Japan",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 22
+   }
+  },
+  {
+   "point": "米Anthropicは12月17日（現地時間）、対話型AI「Claude」の表計算機能「Claude Sheets」の正式提供を始め、無料版を含む全プランに順次展開すると発表した。11月に公開したベータ版は有料プラン向けだった。チャットで作りたい表を伝えると、Claudeが数式を組み込んだ表を作成する。編集権限を持つ利",
+   "so_what": "（自動要約なし）スコアの根拠: ANTHROPIC",
+   "item": {
+    "id": "88136572006b8380",
+    "title": "「Claude」の表計算、無料版にも　関数は「やりたいこと」を言葉で伝えればOK",
+    "url": "https://japan.cnet.com/article/35256656/",
+    "source_name": "CNET Japan",
+    "category": "その他",
+    "region": "domestic",
+    "score": 19
+   }
+  },
+  {
+   "point": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
+   "so_what": "（自動要約なし）",
+   "item": {
+    "id": "4be8320975f5af7c",
+    "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+    "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+    "source_name": "Publickey",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 16
+   }
+  }
+ ],
+ "watchlist": []
+}
