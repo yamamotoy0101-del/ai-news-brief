@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T06:47:41.258198+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 22,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "実際に業務の中に投入すると、様々な問題が噴出する。業務部門からは「精度が足りません」、セキュリティー部や監査からは「ちゃんとガバナンスについて検討できていますか」など、と様々な問い合わせが来る。業務投入にこぎつけるための壁の対処方法を見ていく。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "906a313e69acb266",
+    "title": "AIエージェントの業務導入で問題噴出、精度とガバナンスの壁をどう乗り越えるか",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800007/",
+    "source_name": "日経クロステック",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 30
+   }
+  },
+  {
+   "point": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness ",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、OPENAI",
+   "item": {
+    "id": "83ded02c4e455fb5",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "source_name": "TechCrunch (AI)",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 30
+   }
+  },
+  {
+   "point": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses gener",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、NIST、AMAZON",
+   "item": {
+    "id": "fa2c2fbdf20bf55d",
+    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+    "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+    "source_name": "AWS Machine Learning Blog",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 29
+   }
+  },
+  {
+   "point": "2026年はAI（人工知能）が「業務遂行能力」で人間の専門家を上回り始めた1年だった。2月にはソフトウエア開発の分野で「人間超え」が認識され始め、4月にはサイバーセキュリティー分野、9月には数学分野に同じ認識が広がった。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "ffc17ed095b471de",
+    "title": "AIが「業務遂行能力」で人間の専門家を上回った1年、RSIはさらに加速",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121700016/",
+    "source_name": "日経クロステック",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "過去にグーグルが提供していた検索ソフト「Googleデスクトップ」を覚えているだろうか。開発終了から久しいが、近年新しいデスクトップ版「Google」が登場した。アップデートにより日本語表示にも対応し、注目を集めている。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、GOOGLE",
+   "item": {
+    "id": "020c7b93f9171e5d",
+    "title": "AIモード搭載のWindows版「Google」アプリ、レンズによる画像解析も可能",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03821/110600007/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "日経クロステックの編集長や編集委員などが集まり、1年を振り返って注目すべきニュースを深掘り解説するとともに、2027年の技術トレンドを展望。テクノロジー業界の今とこれからを語り尽くした。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、NVIDIA",
+   "item": {
+    "id": "d21eaa0aabc4e4df",
+    "title": "AIの驚異・サイバー危機・NVIDIAの混乱、26年の重大ニュースを編集部が解説",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03520/122000029/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 28
+   }
+  }
+ ],
+ "watchlist": []
+}
