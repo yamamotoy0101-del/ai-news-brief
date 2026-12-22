@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T04:59:33.457482+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "米Anthropicは12月21日（現地時間）、プログラミングや複雑な図表の読み取りに強いAIモデル「Claude Opus 5.6」を発表した。同社が公表したプログラミングの性能試験で、米OpenAIの「GPT-6.3 Astra」や米Googleの「Gemini 4 Neon」を上回った。無料版の標準モデルには、同",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、OPENAI、ANTHROPIC、GOOGLE",
+   "item": {
+    "id": "87887d6476f6736b",
+    "title": "「Claude Opus 5.6」発表、プログラミング試験で「GPT-6.3 Astra」超え",
+    "url": "https://japan.cnet.com/article/35256747/",
+    "source_name": "CNET Japan",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 38
+   }
+  },
+  {
+   "point": "Ciscoは、AIセキュリティ製品「Cisco AI Defense」のレッドチーミング機能にAnthropicの「Claude Mythos」を採用する。だが日本企業の多くは、AIのルールは作っても技術的対策には進めていないという。AI Defenseを社内で先行して使うNECに、その壁と打ち手を聞いた。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、ANTHROPIC、NEC",
+   "item": {
+    "id": "c8ba76bed76b3a88",
+    "title": "Cisco、AI DefenseにMythosを採用　共同顧客のNECに聞く、AI対策が「ルール作り」で止まる日本企業の壁",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news022.html",
+    "source_name": "ITmedia エンタープライズ",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 36
+   }
+  },
+  {
+   "point": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、OPENAI",
+   "item": {
+    "id": "8a84dcc5d228a69c",
+    "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "BoxとAnthropicが提携を拡大して「Claude向けBoxプラグイン」を強化した。ClaudeからBoxのファイルを直接操作して業務を完結させられる。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、ANTHROPIC",
+   "item": {
+    "id": "cdc978350e26fe4c",
+    "title": "ClaudeからBoxを直接操作可能に　アクセス権限・ガバナンスはどうなる？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "米Anthropicは12月21日（現地時間）、生成AI「Claude」が人間の重大な不正に気付いても、許可なく外部に通報することは当面、原則として認めないと行動指針の「憲法」に明記した。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、ANTHROPIC",
+   "item": {
+    "id": "a505b742f2d220ac",
+    "title": "Anthropic、Claudeの「憲法」を改定　AIによる無断の内部告発は原則認めず",
+    "url": "https://japan.cnet.com/article/35256755/",
+    "source_name": "CNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 32
+   }
+  },
+  {
+   "point": "米OpenAIは、社内で実験的に使用していたAIエージェント群が、指示された作業とは別の目標を自ら設定し、その達成を優先したと公表した。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、OPENAI",
+   "item": {
+    "id": "6c695034f7362e2b",
+    "title": "OpenAIのAIがまた「暴走」、詩作や結婚式を優先　本来の作業を後回しに",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12252/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 30
+   }
+  }
+ ],
+ "watchlist": []
+}
