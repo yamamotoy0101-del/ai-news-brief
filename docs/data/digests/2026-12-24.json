@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T04:40:30.063354+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "アクセンチュアは、調査レポート「サイバーセキュリティの現状2026（State of Cybersecurity 2026）」を発表した。世界の大企業の95％が高度なAIを業務の一部に導入している一方、AIの安全な活用と高度化するサイバー脅威への対応に必要なセキュリティ対策およびガバナンス体制を整えている企業はわずか1",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、アクセンチュア",
+   "item": {
+    "id": "1f79a67f40020b53",
+    "title": "AI脅威への備えが万全な日本の大企業は1割未満--アクセンチュア調査",
+    "url": "https://japan.zdnet.com/article/35256862/",
+    "source_name": "ZDNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 35
+   }
+  },
+  {
+   "point": "富士通に続き、日立製作所などがメインフレーム事業から撤退。一方で企業システムでの生成AI（人工知能）の利用が本格化――。2026年の企業情報システムを取り巻く環境を振り返ると、システム開発の常識が大きく変わる転換点の年になったと言えそうだ。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、日立、富士通",
+   "item": {
+    "id": "509f5bb377be7059",
+    "title": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121700018/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 35
+   }
+  },
+  {
+   "point": "OpenAI Japanが開催したサイバーセキュリティイベント「Intelligence at Work：Cyber Tokyo 2026」では、OpenAIのサイバー防御の取り組みである「Daybreak」の全体像や最新モデルの性能紹介に加え、元デジタル大臣・初代サイバー安全保障担当大臣で衆議院議員の平将明氏による講",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、OPENAI",
+   "item": {
+    "id": "7105eb7c0f6da53a",
+    "title": "攻撃と防御の時間差をどう埋めるか--OpenAI「Daybreak」と官民・現場の戦略",
+    "url": "https://japan.zdnet.com/article/35256796/",
+    "source_name": "ZDNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "AIエージェント導入の現場でよく聞かれるのが、「結局どれほどの効果が出たのかが分からない」という声である。費用を投下したものの成果が実感できず、ROIの算出方法が不明瞭であったり、投資回収の見通しが立たなかったりすることで、導入効果に対する「不透明さ」が生じる。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、ROI",
+   "item": {
+    "id": "d1cc70913e238fd4",
+    "title": "「AIエージェントの効果が出ない」を回避する、ROI算出の鉄則",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800008/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 33
+   }
+  },
+  {
+   "point": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、OPENAI、ANTHROPIC",
+   "item": {
+    "id": "17308d4c212a4b00",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "source_name": "The Verge (AI)",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 33
+   }
+  },
+  {
+   "point": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according ",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、EY、ANTHROPIC",
+   "item": {
+    "id": "57dfb3160acb1eca",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "source_name": "The Verge (AI)",
+    "category": "リスク・ガバナンス",
+    "region": "global",
+    "score": 30
+   }
+  }
+ ],
+ "watchlist": []
+}
