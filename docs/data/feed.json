@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-24T19:50:14.558237+09:00",
+ "generated_at": "2026-12-25T03:21:10.146511+09:00",
  "runs": [
+  {
+   "at": "2026-12-25T03:21:10.146511+09:00",
+   "slot": "夜",
+   "fetched": 85,
+   "added": 5,
+   "enriched": 0
+  },
   {
    "at": "2026-12-24T19:50:14.558237+09:00",
    "slot": "夜",
@@ -203,16 +210,101 @@
    "fetched": 108,
    "added": 11,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-15T18:33:04.771055+09:00",
-   "slot": "夜",
-   "fetched": 123,
-   "added": 68,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "dd87d41dc2fa5cdd",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "title_original": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "summary_original": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-25T03:00:00+09:00",
+   "collected_at": "2026-12-25T03:21:10.146511+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 8,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "e1e483354d52a5de",
+   "title": "Why tech made us feel insane this year",
+   "title_original": "Why tech made us feel insane this year",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "summary_original": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-12-25T01:01:28+09:00",
+   "collected_at": "2026-12-25T03:21:10.146511+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 13,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "030bc2c4c896d301",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "title_original": "Popular to-do app Things now works with ChatGPT and Claude",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "summary_original": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "投資・M&A",
+   "published_at": "2026-12-25T00:00:00+09:00",
+   "collected_at": "2026-12-25T03:21:10.146511+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 13,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "ef080b5efb9135a8",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "title_original": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+   "summary_original": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "政策・規制",
+   "published_at": "2026-12-24T22:08:03+09:00",
+   "collected_at": "2026-12-25T03:21:10.146511+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 30,
+   "priority": "watch",
+   "reasons": [
+    "政策・規制カテゴリ",
+    "EY",
+    "META"
+   ]
+  },
   {
    "id": "59aa7564c36372f1",
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -1649,6 +1741,31 @@
    "published_at": "2026-12-24T05:00:00+09:00",
    "collected_at": "2026-12-24T11:20:42.417213+09:00",
    "slot": "昼",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 24,
+   "priority": "watch",
+   "reasons": [
+    "企業導入カテゴリ",
+    "一次情報・重要メディア"
+   ]
+  },
+  {
+   "id": "ed506156ea70d2d5",
+   "title": "AIエージェントの乱立を防ぐ、3つの役割とデータ設計",
+   "title_original": "AIエージェントの乱立を防ぐ、3つの役割とデータ設計",
+   "summary": "各部門が用途ごとにAI（人工知能）エージェントを作り続けると、AIエージェントが乱立します。こうした乱立を防ぐには、AIエージェントの役割を3つに分けます。今回はAIエージェントの役割の詳細や配置を解説します。",
+   "summary_original": "各部門が用途ごとにAI（人工知能）エージェントを作り続けると、AIエージェントが乱立します。こうした乱立を防ぐには、AIエージェントの役割を3つに分けます。今回はAIエージェントの役割の詳細や配置を解説します。",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03242/122300038/",
+   "source_id": "nikkei_xtech",
+   "source_name": "日経クロステック",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "企業導入",
+   "published_at": "2026-12-24T05:00:00+09:00",
+   "collected_at": "2026-12-25T03:21:10.146511+09:00",
+   "slot": "夜",
    "translated": true,
    "insight": "",
    "confidence": "",
@@ -14592,129 +14709,6 @@
     "一次情報・重要メディア",
     "EY"
    ]
-  },
-  {
-   "id": "3fff7cb451bf5d3f",
-   "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-   "title_original": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-   "summary": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
-   "summary_original": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
-   "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
-   "source_id": "mckinsey",
-   "source_name": "McKinsey Insights",
-   "lang": "en",
-   "region": "global",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-16T09:00:00+09:00",
-   "collected_at": "2026-12-17T05:49:17.826957+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 29,
-   "priority": "watch",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア",
-    "EY"
-   ]
-  },
-  {
-   "id": "bab42aca1526c7eb",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "title_original": "How Deutsche Telekom turns conversation into connection",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "summary_original": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "source_id": "openai",
-   "source_name": "OpenAI News",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-16T09:00:00+09:00",
-   "collected_at": "2026-12-16T23:46:07.146405+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 27,
-   "priority": "watch",
-   "reasons": [
-    "一次情報・重要メディア",
-    "OPENAI",
-    "NEC"
-   ]
-  },
-  {
-   "id": "6e64b1be5bc7d5d6",
-   "title": "グーグル、「Gemini」のAIエージェントを提供開始--「Muse」や「Dots」に対抗",
-   "title_original": "グーグル、「Gemini」のAIエージェントを提供開始--「Muse」や「Dots」に対抗",
-   "summary": "新しい「Gemini」のAIエージェントは、メールの自動作成やカレンダー管理だけでなく、店舗への電話代行までこなすことができる。",
-   "summary_original": "新しい「Gemini」のAIエージェントは、メールの自動作成やカレンダー管理だけでなく、店舗への電話代行までこなすことができる。",
-   "url": "https://japan.zdnet.com/article/35256429/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-16T08:57:00+09:00",
-   "collected_at": "2026-12-16T14:36:39.809345+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 15,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ"
-   ]
-  },
-  {
-   "id": "6e041aacb59626e3",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "title_original": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "summary_original": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "投資・M&A",
-   "published_at": "2026-12-16T08:48:41+09:00",
-   "collected_at": "2026-12-16T14:36:39.809345+09:00",
-   "slot": "昼",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 13,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "8d295b7ed0b69545",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "title_original": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "summary_original": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-16T08:35:00+09:00",
-   "collected_at": "2026-12-16T08:42:30.225511+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 26,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "OPENAI"
-   ]
   }
  ],
  "slot": "夜",
@@ -14723,42 +14717,42 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "17件 / 全20件",
+   "status": "16件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "10件 / 全50件",
+   "status": "7件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "8件 / 全50件",
+   "status": "5件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "6件 / 全30件",
+   "status": "4件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "9件 / 全20件",
+   "status": "10件 / 全20件",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "15件 / 全30件",
+   "status": "7件 / 全30件",
    "ok": true
   },
   {
@@ -14814,7 +14808,7 @@
    "id": "openai",
    "name": "OpenAI News",
    "region": "global",
-   "status": "2件 / 全1492件",
+   "status": "AI関連なし（全1492件）",
    "ok": true
   },
   {
@@ -14828,7 +14822,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "6件 / 全20件",
+   "status": "4件 / 全20件",
    "ok": true
   },
   {
@@ -14856,7 +14850,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "4件 / 全20件",
+   "status": "6件 / 全20件",
    "ok": true
   },
   {
@@ -14870,7 +14864,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "6件 / 全10件",
+   "status": "7件 / 全10件",
    "ok": true
   },
   {
@@ -14884,7 +14878,7 @@
    "id": "mckinsey",
    "name": "McKinsey Insights",
    "region": "global",
-   "status": "1件 / 全50件",
+   "status": "AI関連なし（全50件）",
    "ok": true
   }
  ]
