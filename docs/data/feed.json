@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-25T19:58:53.876672+09:00",
+ "generated_at": "2026-12-26T03:22:11.186564+09:00",
  "runs": [
+  {
+   "at": "2026-12-26T03:22:11.186564+09:00",
+   "slot": "夜",
+   "fetched": 70,
+   "added": 3,
+   "enriched": 0
+  },
   {
    "at": "2026-12-25T19:58:53.876672+09:00",
    "slot": "夜",
@@ -203,16 +210,83 @@
    "fetched": 133,
    "added": 13,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-16T14:36:39.809345+09:00",
-   "slot": "昼",
-   "fetched": 138,
-   "added": 25,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "341e55bfbbd7e593",
+   "title": "Google、薬剤による細胞の遺伝子発現の変化を予測するAI「CellGemma」　1万5000種類の化合物で仮想実験",
+   "title_original": "Google、薬剤による細胞の遺伝子発現の変化を予測するAI「CellGemma」　1万5000種類の化合物で仮想実験",
+   "summary": "Google DeepMindは薬剤を作用させた際に人の細胞の遺伝子発現がどう変化するかを予測するAI「CellGemma」を公開した。多数の薬剤の中から狙った変化を引き起こしそうな候補をコンピューター上で選び、実際の細胞で試すことができる。研究チームは1万5000種類の化合物などを仮想実験で調べた。さらに実際の細胞実験では、有望とされた化合物が一部の甲状腺がん細胞を免疫細胞の攻撃を受けやすくすることを確かめたという。",
+   "summary_original": "Google DeepMindは薬剤を作用させた際に人の細胞の遺伝子発現がどう変化するかを予測するAI「CellGemma」を公開した。多数の薬剤の中から狙った変化を引き起こしそうな候補をコンピューター上で選び、実際の細胞で試すことができる。研究チームは1万5000種類の化合物などを仮想実験で調べた。さらに実際の細胞実験では、有望とされた化合物が一部の甲状腺がん細胞を免疫細胞の攻撃を受けやすくすることを確かめたという。",
+   "url": "https://japan.cnet.com/article/35257034/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-25T21:08:00+09:00",
+   "collected_at": "2026-12-26T03:22:11.186564+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 20,
+   "priority": "reference",
+   "reasons": [
+    "GOOGLE"
+   ]
+  },
+  {
+   "id": "c1091c55604d60f6",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "title_original": "Jensen Huang and the dark side of the founder myth",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "summary_original": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2026-12-25T21:00:00+09:00",
+   "collected_at": "2026-12-26T03:22:11.186564+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 9,
+   "priority": "reference",
+   "reasons": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "e288cbf8190da1a3",
+   "title": "デジタル庁が耐量子暗号への移行でタスクフォース設置、AI発達で暗号に懸念",
+   "title_original": "デジタル庁が耐量子暗号への移行でタスクフォース設置、AI発達で暗号に懸念",
+   "summary": "デジタル庁は2026年12月25日、耐量子計算機暗号（PQC）への移行方針を早期に策定するため「暗号安全確保・PQC移行タスクフォース（PQC TF）」を設置したと発表した。最先端のAIの発達などで暗号の安全性が国際的に懸念されるとして、対策を加速する。",
+   "summary_original": "デジタル庁は2026年12月25日、耐量子計算機暗号（PQC）への移行方針を早期に策定するため「暗号安全確保・PQC移行タスクフォース（PQC TF）」を設置したと発表した。最先端のAIの発達などで暗号の安全性が国際的に懸念されるとして、対策を加速する。",
+   "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03522/",
+   "source_id": "nikkei_xtech",
+   "source_name": "日経クロステック",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "政策・規制",
+   "published_at": "2026-12-25T19:14:42+09:00",
+   "collected_at": "2026-12-26T03:22:11.186564+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 41,
+   "priority": "must-read",
+   "reasons": [
+    "政策・規制カテゴリ",
+    "一次情報・重要メディア",
+    "デジタル庁"
+   ]
+  },
   {
    "id": "5cfb12195efc5ec9",
    "title": "「Google Search Console」向けのMCPサーバー停止へ　Google担当者が明言",
@@ -14651,83 +14725,6 @@
    "reasons": [
     "一次情報・重要メディア"
    ]
-  },
-  {
-   "id": "ef0911b272506e77",
-   "title": "AI活用の恩恵に差、経営層への信頼度にも2倍超の開き　PwC調査",
-   "title_original": "AI活用の恩恵に差、経営層への信頼度にも2倍超の開き　PwC調査",
-   "summary": "生成AI（人工知能）の活用について、従業員間での分断が起きている。AIを活用して恩恵を受ける少数層と、学習や成長の機会に恵まれていない多数層では、経営層への信頼度や仕事に対するモチベーションに大きな差があることがPwCコンサルティングの調査で分かった。調査対象は日本を含む48の国・地域の約5万人。",
-   "summary_original": "生成AI（人工知能）の活用について、従業員間での分断が起きている。AIを活用して恩恵を受ける少数層と、学習や成長の機会に恵まれていない多数層では、経営層への信頼度や仕事に対するモチベーションに大きな差があることがPwCコンサルティングの調査で分かった。調査対象は日本を含む48の国・地域の約5万人。",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12231/",
-   "source_id": "nikkei_xtech",
-   "source_name": "日経クロステック",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-17T05:00:00+09:00",
-   "collected_at": "2026-12-17T05:49:17.826957+09:00",
-   "slot": "朝",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 47,
-   "priority": "must-read",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア",
-    "PWC"
-   ]
-  },
-  {
-   "id": "fac3858e9d9b6b6e",
-   "title": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
-   "title_original": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
-   "summary": "生成AI（人工知能）が普及しIT業界全体の仕事も大きく変わりつつあるものの、ITエンジニアが自らの成長速度を落とす理由にはならない。企業が用意する環境や制度を生かしながら、AI時代に成長するエンジニアとはどのような人材なのか。",
-   "summary_original": "生成AI（人工知能）が普及しIT業界全体の仕事も大きく変わりつつあるものの、ITエンジニアが自らの成長速度を落とす理由にはならない。企業が用意する環境や制度を生かしながら、AI時代に成長するエンジニアとはどのような人材なのか。",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03830/120700005/",
-   "source_id": "nikkei_xtech",
-   "source_name": "日経クロステック",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-17T05:00:00+09:00",
-   "collected_at": "2026-12-17T05:49:17.826957+09:00",
-   "slot": "朝",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 29,
-   "priority": "watch",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア",
-    "サイバーエージェント"
-   ]
-  },
-  {
-   "id": "f045164883db28bb",
-   "title": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
-   "title_original": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
-   "summary": "病歴や個人の資産など機微なデータを扱う業務領域で、特定の業務に特化させた「バーティカルAI（人工知能）」が広がり始めた。医療では、内閣府の国家プロジェクト「戦略的イノベーション創造プログラム（SIP）」により国産の医療AIモデルの開発が進み、院内のサーバーで生成AIを動かす事例が出つつある。",
-   "summary_original": "病歴や個人の資産など機微なデータを扱う業務領域で、特定の業務に特化させた「バーティカルAI（人工知能）」が広がり始めた。医療では、内閣府の国家プロジェクト「戦略的イノベーション創造プログラム（SIP）」により国産の医療AIモデルの開発が進み、院内のサーバーで生成AIを動かす事例が出つつある。",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/",
-   "source_id": "nikkei_xtech",
-   "source_name": "日経クロステック",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-17T05:00:00+09:00",
-   "collected_at": "2026-12-17T05:49:17.826957+09:00",
-   "slot": "朝",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 26,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "一次情報・重要メディア"
-   ]
   }
  ],
  "slot": "夜",
@@ -14736,63 +14733,63 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "16件 / 全20件",
+   "status": "9件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "7件 / 全50件",
+   "status": "4件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "10件 / 全50件",
+   "status": "5件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "7件 / 全30件",
+   "status": "4件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "9件 / 全20件",
+   "status": "10件 / 全20件",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "12件 / 全30件",
+   "status": "10件 / 全30件",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "7件 / 全30件",
+   "status": "8件 / 全30件",
    "ok": true
   },
   {
    "id": "impress_cloud",
    "name": "クラウド Watch",
    "region": "domestic",
-   "status": "7件 / 全15件",
+   "status": "6件 / 全15件",
    "ok": true
   },
   {
    "id": "impress_internet",
    "name": "INTERNET Watch",
    "region": "domestic",
-   "status": "4件 / 全20件",
+   "status": "3件 / 全20件",
    "ok": true
   },
   {
@@ -14820,7 +14817,7 @@
    "id": "digital_agency",
    "name": "デジタル庁",
    "region": "domestic",
-   "status": "4件 / 全59件",
+   "status": "3件 / 全60件",
    "ok": true
   },
   {
@@ -14841,7 +14838,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "2件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
@@ -14883,7 +14880,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "3件 / 全10件",
+   "status": "4件 / 全10件",
    "ok": true
   },
   {
