@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T04:25:10.128186+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "デジタル庁は2026年12月25日、耐量子計算機暗号（PQC）への移行方針を早期に策定するため「暗号安全確保・PQC移行タスクフォース（PQC TF）」を設置したと発表した。最先端のAIの発達などで暗号の安全性が国際的に懸念されるとして、対策を加速する。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア、デジタル庁",
+   "item": {
+    "id": "e288cbf8190da1a3",
+    "title": "デジタル庁が耐量子暗号への移行でタスクフォース設置、AI発達で暗号に懸念",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03522/",
+    "source_name": "日経クロステック",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 41
+   }
+  },
+  {
+   "point": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、全社、MICROSOFT",
+   "item": {
+    "id": "33bafb4f233349b5",
+    "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 41
+   }
+  },
+  {
+   "point": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、日立、みずほ",
+   "item": {
+    "id": "68012b3717adc6d9",
+    "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+    "source_name": "ITmedia AI+",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 39
+   }
+  },
+  {
+   "point": "オランダのアムステルダム地方裁判所は、プライバシー侵害やGDPR違反を理由に、米MetaのAIグラスの販売禁止と法的根拠のないデータ処理停止を命じる仮処分を下した。通常の眼鏡と見分けにくい設計やLEDの視認性の低さが盗撮を容易にすると判断した。同社は控訴する方針だ。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、GDPR、META",
+   "item": {
+    "id": "0c619bd043c0a0d7",
+    "title": "オランダ裁判所、MetaのAIグラスの販売を禁止　プライバシー侵害とGDPR違反で",
+    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+    "source_name": "ITmedia NEWS",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 39
+   }
+  },
+  {
+   "point": "第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "878e024b1f2a0d72",
+    "title": "第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました",
+    "url": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
+    "source_name": "デジタル庁",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "ガバメントAI 源内に関するアプリ解説動画を掲載しました",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "d412bb69ee8d505c",
+    "title": "ガバメントAI 源内に関するアプリ解説動画を掲載しました",
+    "url": "https://www.digital.go.jp/policies/genai",
+    "source_name": "デジタル庁",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 31
+   }
+  }
+ ],
+ "watchlist": []
+}
