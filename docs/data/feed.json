@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-26T11:09:28.750895+09:00",
+ "generated_at": "2026-12-26T19:31:03.009533+09:00",
  "runs": [
+  {
+   "at": "2026-12-26T19:31:03.009533+09:00",
+   "slot": "夜",
+   "fetched": 53,
+   "added": 3,
+   "enriched": 0
+  },
   {
    "at": "2026-12-26T11:09:28.750895+09:00",
    "slot": "昼",
@@ -203,16 +210,80 @@
    "fetched": 119,
    "added": 26,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-16T23:46:07.146405+09:00",
-   "slot": "夜",
-   "fetched": 118,
-   "added": 5,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "e99dc606389b80b8",
+   "title": "仮想空間だけで学習、ロボットが実物のAirPodsをケースに収納",
+   "title_original": "仮想空間だけで学習、ロボットが実物のAirPodsをケースに収納",
+   "summary": "仮想空間だけで学習したAIを使い、ロボットが実物のAirPodsをケースに収納する実演動画をロボット開発企業のRoboPartyが公開した。AIモデル「INTACT-zero」を実機で追加学習させることなく、細かな作業を自律的にこなしたという。",
+   "summary_original": "仮想空間だけで学習したAIを使い、ロボットが実物のAirPodsをケースに収納する実演動画をロボット開発企業のRoboPartyが公開した。AIモデル「INTACT-zero」を実機で追加学習させることなく、細かな作業を自律的にこなしたという。",
+   "url": "https://japan.cnet.com/article/35257054/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-26T15:30:00+09:00",
+   "collected_at": "2026-12-26T19:31:03.009533+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 16,
+   "priority": "reference",
+   "reasons": []
+  },
+  {
+   "id": "aa510fd0a169fb97",
+   "title": "AIでアプリを自作できる99ドルのスマホ「Violet Phone」　AndroidもiOSも搭載せず",
+   "title_original": "AIでアプリを自作できる99ドルのスマホ「Violet Phone」　AndroidもiOSも搭載せず",
+   "summary": "AIに作りたいアプリを音声で指示し、自分専用のアプリを作れる99ドルのスマートフォン「Violet Phone」が米国で登場した。AndroidやiOSではなく、オープンソースの独自OS「VioletOS」を搭載するのが特徴だ。",
+   "summary_original": "AIに作りたいアプリを音声で指示し、自分専用のアプリを作れる99ドルのスマートフォン「Violet Phone」が米国で登場した。AndroidやiOSではなく、オープンソースの独自OS「VioletOS」を搭載するのが特徴だ。",
+   "url": "https://japan.cnet.com/article/35257053/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2026-12-26T15:11:00+09:00",
+   "collected_at": "2026-12-26T19:31:03.009533+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 21,
+   "priority": "reference",
+   "reasons": [
+    "ROI"
+   ]
+  },
+  {
+   "id": "ac4ef6023790e946",
+   "title": "OpenAI、日本でハードウェアの発売準備か　東京で担当者を募集",
+   "title_original": "OpenAI、日本でハードウェアの発売準備か　東京で担当者を募集",
+   "summary": "米OpenAIがハードウェア製品の日本での発売準備などを担うマーケティング責任者を東京で募集している。iPhoneなどのデザインを手がけたジョニー・アイブ氏らと新たな製品の開発を進める同社が、日本での展開も視野に入れていることがうかがえる。",
+   "summary_original": "米OpenAIがハードウェア製品の日本での発売準備などを担うマーケティング責任者を東京で募集している。iPhoneなどのデザインを手がけたジョニー・アイブ氏らと新たな製品の開発を進める同社が、日本での展開も視野に入れていることがうかがえる。",
+   "url": "https://japan.cnet.com/article/35257052/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-26T15:10:00+09:00",
+   "collected_at": "2026-12-26T19:31:03.009533+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 29,
+   "priority": "watch",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ",
+    "OPENAI"
+   ]
+  },
   {
    "id": "0fe26b1ffb759555",
    "title": "ChatGPTとCodex、2日連続で利用枠リセットに--高速PC操作「Skydive」も年末年始に週1時間無料",
@@ -14644,99 +14715,22 @@
     "リスク・ガバナンスカテゴリ",
     "GOOGLE"
    ]
-  },
-  {
-   "id": "663599d31d2c2f58",
-   "title": "AIリーダーの62％、投資家へのROI開示に消極的--Dataiku調査",
-   "title_original": "AIリーダーの62％、投資家へのROI開示に消極的--Dataiku調査",
-   "summary": "2026年、AIは生産性を向上させた。しかし、多くの企業は自社のAIエージェントが何をしているのか、その費用がいくらなのか把握していない。",
-   "summary_original": "2026年、AIは生産性を向上させた。しかし、多くの企業は自社のAIエージェントが何をしているのか、その費用がいくらなのか把握していない。",
-   "url": "https://japan.zdnet.com/article/35256440/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "政策・規制",
-   "published_at": "2026-12-17T07:00:00+09:00",
-   "collected_at": "2026-12-17T11:09:42.440308+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 38,
-   "priority": "must-read",
-   "reasons": [
-    "政策・規制カテゴリ",
-    "ROI",
-    "生産性"
-   ]
-  },
-  {
-   "id": "3f015e91e47f54b2",
-   "title": "DeNA「AIにオールイン」してどうなった？　消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
-   "title_original": "DeNA「AIにオールイン」してどうなった？　消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
-   "summary": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違いと、全社で共有すべき「型」の作り方を聞いた。",
-   "summary_original": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違いと、全社で共有すべき「型」の作り方を聞いた。",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-17T07:00:00+09:00",
-   "collected_at": "2026-12-17T11:09:42.440308+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 34,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "一次情報・重要メディア",
-    "全社"
-   ]
-  },
-  {
-   "id": "9006e3e0fc1a59a9",
-   "title": "「Google Workspace」に「同僚エージェント」登場--固有のIDを持ち業務を処理",
-   "title_original": "「Google Workspace」に「同僚エージェント」登場--固有のIDを持ち業務を処理",
-   "summary": "Googleの企業向けAIエージェント「Geminiエージェント」が「Google Workspace」に標準搭載されるほか、特定の業務をこなすAIエージェント「minis」も登場した。minisに備わった安全対策のおかげで、エージェントがシステム内で暴走することを懸念している企業にとって、魅力的な選択肢となる可能性がある。",
-   "summary_original": "Googleの企業向けAIエージェント「Geminiエージェント」が「Google Workspace」に標準搭載されるほか、特定の業務をこなすAIエージェント「minis」も登場した。minisに備わった安全対策のおかげで、エージェントがシステム内で暴走することを懸念している企業にとって、魅力的な選択肢となる可能性がある。",
-   "url": "https://japan.zdnet.com/article/35256218/",
-   "source_id": "zdnet_jp",
-   "source_name": "ZDNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-17T07:00:00+09:00",
-   "collected_at": "2026-12-17T11:09:42.440308+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 25,
-   "priority": "watch",
-   "reasons": [
-    "企業導入カテゴリ",
-    "GOOGLE"
-   ]
   }
  ],
- "slot": "昼",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "11件 / 全20件",
+   "status": "8件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "5件 / 全50件",
+   "status": "4件 / 全50件",
    "ok": true
   },
   {
@@ -14750,42 +14744,42 @@
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "5件 / 全30件",
+   "status": "3件 / 全30件",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "9件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "9件 / 全30件",
+   "status": "6件 / 全30件",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "9件 / 全30件",
+   "status": "11件 / 全30件",
    "ok": true
   },
   {
    "id": "impress_cloud",
    "name": "クラウド Watch",
    "region": "domestic",
-   "status": "6件 / 全15件",
+   "status": "5件 / 全15件",
    "ok": true
   },
   {
    "id": "impress_internet",
    "name": "INTERNET Watch",
    "region": "domestic",
-   "status": "3件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
@@ -14862,7 +14856,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "4件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
@@ -14876,7 +14870,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "2件 / 全10件",
+   "status": "1件 / 全10件",
    "ok": true
   },
   {
