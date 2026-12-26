@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T03:16:53.422919+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 12,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア、NEC",
+   "item": {
+    "id": "e03cf6cafebb8712",
+    "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+    "source_name": "ITmedia AI+",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 31
+   }
+  },
+  {
+   "point": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could res",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、EY",
+   "item": {
+    "id": "c29ce0efef089af1",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "source_name": "TechCrunch (AI)",
+    "category": "政策・規制",
+    "region": "global",
+    "score": 30
+   }
+  },
+  {
+   "point": "米OpenAIがハードウェア製品の日本での発売準備などを担うマーケティング責任者を東京で募集している。iPhoneなどのデザインを手がけたジョニー・アイブ氏らと新たな製品の開発を進める同社が、日本での展開も視野に入れていることがうかがえる。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、OPENAI",
+   "item": {
+    "id": "ac4ef6023790e946",
+    "title": "OpenAI、日本でハードウェアの発売準備か　東京で担当者を募集",
+    "url": "https://japan.cnet.com/article/35257052/",
+    "source_name": "CNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "米当局の調査チームが、AIの安全対策を回避してテロ計画を生成しようと試みた。その結果、セキュリティ上の脆弱（ぜいじゃく）性が明らかになり、悪用防止を巡る疑問が浮上している。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ",
+   "item": {
+    "id": "fdad6e96ba679d62",
+    "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
+    "url": "https://japan.zdnet.com/article/35255932/",
+    "source_name": "ZDNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 26
+   }
+  },
+  {
+   "point": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、ROI",
+   "item": {
+    "id": "6dddb1e837653883",
+    "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+    "source_name": "ITmedia AI+",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 25
+   }
+  },
+  {
+   "point": "AIに作りたいアプリを音声で指示し、自分専用のアプリを作れる99ドルのスマートフォン「Violet Phone」が米国で登場した。AndroidやiOSではなく、オープンソースの独自OS「VioletOS」を搭載するのが特徴だ。",
+   "so_what": "（自動要約なし）スコアの根拠: ROI",
+   "item": {
+    "id": "aa510fd0a169fb97",
+    "title": "AIでアプリを自作できる99ドルのスマホ「Violet Phone」　AndroidもiOSも搭載せず",
+    "url": "https://japan.cnet.com/article/35257053/",
+    "source_name": "CNET Japan",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 21
+   }
+  }
+ ],
+ "watchlist": []
+}
