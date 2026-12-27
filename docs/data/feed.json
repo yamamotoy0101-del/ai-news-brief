@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-27T19:39:15.514951+09:00",
+ "generated_at": "2026-12-28T02:48:46.876783+09:00",
  "runs": [
+  {
+   "at": "2026-12-28T02:48:46.876783+09:00",
+   "slot": "夜",
+   "fetched": 18,
+   "added": 2,
+   "enriched": 0
+  },
   {
    "at": "2026-12-27T19:39:15.514951+09:00",
    "slot": "夜",
@@ -203,16 +210,57 @@
    "fetched": 133,
    "added": 47,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-18T02:41:18.932569+09:00",
-   "slot": "夜",
-   "fetched": 114,
-   "added": 12,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "1048b4170192570a",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "title_original": "Asia-Pacific ends 2026 on high cyber alert",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "summary_original": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source_id": "techcrunch_ai",
+   "source_name": "TechCrunch (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-28T02:00:00+09:00",
+   "collected_at": "2026-12-28T02:48:46.876783+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 20,
+   "priority": "reference",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ"
+   ]
+  },
+  {
+   "id": "0f1ee0be9447fd03",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary": "",
+   "summary_original": "",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source_id": "deepmind",
+   "source_name": "Google DeepMind",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-27T23:50:31+09:00",
+   "collected_at": "2026-12-28T02:48:46.876783+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 14,
+   "priority": "reference",
+   "reasons": [
+    "一次情報・重要メディア"
+   ]
+  },
   {
    "id": "4b5b3b77073e3482",
    "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
@@ -14674,56 +14722,6 @@
    "reasons": [
     "一次情報・重要メディア"
    ]
-  },
-  {
-   "id": "f2ff2a5bc97aac82",
-   "title": "NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供　自社サービスへの組み込みも推進",
-   "title_original": "NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供　自社サービスへの組み込みも推進",
-   "summary": "株式会社野村総合研究所（以下、NRI）は16日、米BerriAI（ベリーエーアイ）の生成AIゲートウェイ「LiteLLM（ライトエルエルエム）」の商用ライセンスの取り扱いと日本語による技術サポートをアジアで初めて開始すると発表した。あわせて、自社の生成AI関連サービスに「LiteLLM」を順次組み込み、複数の大規模言語モデル（LLM）を安全に活用するためのセキュリティとAIガバナンスの強化を支援する。",
-   "summary_original": "株式会社野村総合研究所（以下、NRI）は16日、米BerriAI（ベリーエーアイ）の生成AIゲートウェイ「LiteLLM（ライトエルエルエム）」の商用ライセンスの取り扱いと日本語による技術サポートをアジアで初めて開始すると発表した。あわせて、自社の生成AI関連サービスに「LiteLLM」を順次組み込み、複数の大規模言語モデル（LLM）を安全に活用するためのセキュリティとAIガバナンスの強化を支援する。",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2165307.html",
-   "source_id": "impress_cloud",
-   "source_name": "クラウド Watch",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-17T08:30:00+09:00",
-   "collected_at": "2026-12-17T11:09:42.440308+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 30,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "野村"
-   ]
-  },
-  {
-   "id": "18190233850b7980",
-   "title": "ARTEX、早速ASP.NETの脆弱性を悪用　Microsoftが提言する3つの対処法",
-   "title_original": "ARTEX、早速ASP.NETの脆弱性を悪用　Microsoftが提言する3つの対処法",
-   "summary": "Microsoftは、AIエージェント型攻撃フレームワーク「ARTEX」による「ASP.NET」や「IIS」の脆弱性悪用を確認し、防衛策を公開した。パッチ適用だけでは不十分な理由と3つの優先対策を解説している。",
-   "summary_original": "Microsoftは、AIエージェント型攻撃フレームワーク「ARTEX」による「ASP.NET」や「IIS」の脆弱性悪用を確認し、防衛策を公開した。パッチ適用だけでは不十分な理由と3つの優先対策を解説している。",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news019.html",
-   "source_id": "atmarkit",
-   "source_name": "＠IT",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-17T08:15:00+09:00",
-   "collected_at": "2026-12-17T11:09:42.440308+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 25,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ",
-    "MICROSOFT"
-   ]
   }
  ],
  "slot": "夜",
@@ -14732,28 +14730,28 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "6件 / 全20件",
+   "status": "5件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "3件 / 全50件",
+   "status": "2件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "3件 / 全50件",
+   "status": "2件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "2件 / 全30件",
+   "status": "1件 / 全30件",
    "ok": true
   },
   {
@@ -14774,7 +14772,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "5件 / 全30件",
+   "status": "4件 / 全30件",
    "ok": true
   },
   {
@@ -14830,7 +14828,7 @@
    "id": "deepmind",
    "name": "Google DeepMind",
    "region": "global",
-   "status": "AI関連なし（全100件）",
+   "status": "1件 / 全100件",
    "ok": true
   },
   {
