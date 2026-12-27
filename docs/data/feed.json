@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-27T10:19:37.651548+09:00",
+ "generated_at": "2026-12-27T19:39:15.514951+09:00",
  "runs": [
+  {
+   "at": "2026-12-27T19:39:15.514951+09:00",
+   "slot": "夜",
+   "fetched": 22,
+   "added": 1,
+   "enriched": 0
+  },
   {
    "at": "2026-12-27T10:19:37.651548+09:00",
    "slot": "朝",
@@ -203,16 +210,33 @@
    "fetched": 114,
    "added": 12,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-17T19:23:40.814415+09:00",
-   "slot": "夜",
-   "fetched": 135,
-   "added": 24,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "4b5b3b77073e3482",
+   "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+   "title_original": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+   "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+   "summary_original": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "source_id": "itmedia_ai",
+   "source_name": "ITmedia AI+",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-27T12:00:00+09:00",
+   "collected_at": "2026-12-27T19:39:15.514951+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 25,
+   "priority": "watch",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ"
+   ]
+  },
   {
    "id": "9bd1572de3e8b52e",
    "title": "AIに丸投げ……で失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
@@ -14700,31 +14724,9 @@
     "リスク・ガバナンスカテゴリ",
     "MICROSOFT"
    ]
-  },
-  {
-   "id": "b76926c80a87081c",
-   "title": "Claudeを駆使し科学論文の信頼性を検証、「実測値」が「乱数」と一致した論文が500本見つかる",
-   "title_original": "Claudeを駆使し科学論文の信頼性を検証、「実測値」が「乱数」と一致した論文が500本見つかる",
-   "summary": "科学論文を検証するBlacklightは12月10日、500本の論文で実測値として示されたデータの一部を、コンピューターの乱数を使って再現できたと発表した。",
-   "summary_original": "科学論文を検証するBlacklightは12月10日、500本の論文で実測値として示されたデータの一部を、コンピューターの乱数を使って再現できたと発表した。",
-   "url": "https://japan.cnet.com/article/35256493/",
-   "source_id": "cnet_jp",
-   "source_name": "CNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-17T08:10:00+09:00",
-   "collected_at": "2026-12-17T11:09:42.440308+09:00",
-   "slot": "昼",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 14,
-   "priority": "reference",
-   "reasons": []
   }
  ],
- "slot": "朝",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
@@ -14744,7 +14746,7 @@
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "2件 / 全50件",
+   "status": "3件 / 全50件",
    "ok": true
   },
   {
@@ -14765,14 +14767,14 @@
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "1件 / 全30件",
+   "status": "AI関連なし（全30件）",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "6件 / 全30件",
+   "status": "5件 / 全30件",
    "ok": true
   },
   {
