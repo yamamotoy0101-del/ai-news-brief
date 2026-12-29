@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-29T13:10:09.241877+09:00",
+ "generated_at": "2026-12-29T20:30:20.660930+09:00",
  "runs": [
+  {
+   "at": "2026-12-29T20:30:20.660930+09:00",
+   "slot": "夜",
+   "fetched": 49,
+   "added": 2,
+   "enriched": 0
+  },
   {
    "at": "2026-12-29T13:10:09.241877+09:00",
    "slot": "昼",
@@ -203,16 +210,58 @@
    "fetched": 46,
    "added": 4,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-19T18:34:16.263564+09:00",
-   "slot": "夜",
-   "fetched": 87,
-   "added": 9,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "711573dcb6334a91",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "title_original": "Anthropic removes Claude feature that silently scanned your devices",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+   "summary_original": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2026-12-29T20:11:29+09:00",
+   "collected_at": "2026-12-29T20:30:20.660930+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 11,
+   "priority": "reference",
+   "reasons": [
+    "ANTHROPIC"
+   ]
+  },
+  {
+   "id": "3f7b80acb827d8eb",
+   "title": "Claude、利用者のPC情報をひそかに収集　発覚後に機能を削除",
+   "title_original": "Claude、利用者のPC情報をひそかに収集　発覚後に機能を削除",
+   "summary": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュリティ設定などを調べ、その結果を同社のサーバーに送信する非公表の機能が組み込まれていたことが分かった。外部の開発者がアプリを解析して発見した。同社は一部のアカウントを対象に実施した試験だったと説明しており、最新版では当該プログラムが削除されたことも確認されている。",
+   "summary_original": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュリティ設定などを調べ、その結果を同社のサーバーに送信する非公表の機能が組み込まれていたことが分かった。外部の開発者がアプリを解析して発見した。同社は一部のアカウントを対象に実施した試験だったと説明しており、最新版では当該プログラムが削除されたことも確認されている。",
+   "url": "https://japan.cnet.com/article/35257123/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "リスク・ガバナンス",
+   "published_at": "2026-12-29T13:19:00+09:00",
+   "collected_at": "2026-12-29T20:30:20.660930+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 31,
+   "priority": "watch",
+   "reasons": [
+    "リスク・ガバナンスカテゴリ",
+    "ANTHROPIC"
+   ]
+  },
   {
    "id": "4b4df53e89f0fac6",
    "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
@@ -14655,86 +14704,36 @@
    "reasons": [
     "KDDI"
    ]
-  },
-  {
-   "id": "f5bb7c120a91d1c9",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "title_original": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "summary_original": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "投資・M&A",
-   "published_at": "2026-12-18T05:52:29+09:00",
-   "collected_at": "2026-12-18T10:19:53.898944+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 17,
-   "priority": "reference",
-   "reasons": [
-    "NVIDIA"
-   ]
-  },
-  {
-   "id": "221c6ff026f71c38",
-   "title": "「AI-RANとエッジ処理でロボット2倍速」など5本",
-   "title_original": "「AI-RANとエッジ処理でロボット2倍速」など5本",
-   "summary": "2026年11月30日～12月6日に移動通信関連企業・組織が発表したニュース5本をお届けします。AIアプリの動作をAI-RAN上で具体的に検証した実証実験の話題から音声AIの使い勝手の分析、その土台となる5G SAの利用状況まで、幅広い話題を世界各国から集めました。",
-   "summary_original": "2026年11月30日～12月6日に移動通信関連企業・組織が発表したニュース5本をお届けします。AIアプリの動作をAI-RAN上で具体的に検証した実証実験の話題から音声AIの使い勝手の分析、その土台となる5G SAの利用状況まで、幅広い話題を世界各国から集めました。",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02928/121200127/",
-   "source_id": "nikkei_xtech",
-   "source_name": "日経クロステック",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-18T05:00:00+09:00",
-   "collected_at": "2026-12-18T10:19:53.898944+09:00",
-   "slot": "朝",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 31,
-   "priority": "watch",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア",
-    "実証実験"
-   ]
   }
  ],
- "slot": "昼",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "17件 / 全20件",
+   "status": "10件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "5件 / 全50件",
+   "status": "3件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "9件 / 全50件",
+   "status": "5件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "10件 / 全30件",
+   "status": "6件 / 全30件",
    "ok": true
   },
   {
@@ -14748,14 +14747,14 @@
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "6件 / 全30件",
+   "status": "3件 / 全30件",
    "ok": true
   },
   {
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "4件 / 全30件",
+   "status": "3件 / 全30件",
    "ok": true
   },
   {
@@ -14769,7 +14768,7 @@
    "id": "impress_internet",
    "name": "INTERNET Watch",
    "region": "domestic",
-   "status": "2件 / 全20件",
+   "status": "1件 / 全20件",
    "ok": true
   },
   {
@@ -14846,7 +14845,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "5件 / 全20件",
+   "status": "3件 / 全20件",
    "ok": true
   },
   {
@@ -14860,7 +14859,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "4件 / 全10件",
+   "status": "5件 / 全10件",
    "ok": true
   },
   {
