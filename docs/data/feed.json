@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-30T11:33:45.109504+09:00",
+ "generated_at": "2026-12-30T20:08:53.293719+09:00",
  "runs": [
+  {
+   "at": "2026-12-30T20:08:53.293719+09:00",
+   "slot": "夜",
+   "fetched": 39,
+   "added": 2,
+   "enriched": 0
+  },
   {
    "at": "2026-12-30T11:33:45.109504+09:00",
    "slot": "昼",
@@ -203,16 +210,57 @@
    "fetched": 22,
    "added": 4,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-20T18:40:50.488035+09:00",
-   "slot": "夜",
-   "fetched": 36,
-   "added": 2,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "b0383381971fbc62",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "title_original": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "summary_original": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "技術・モデル",
+   "published_at": "2026-12-30T20:00:48+09:00",
+   "collected_at": "2026-12-30T20:08:53.293719+09:00",
+   "slot": "夜",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 12,
+   "priority": "reference",
+   "reasons": [
+    "GOOGLE"
+   ]
+  },
+  {
+   "id": "08029cb842037c1e",
+   "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+   "title_original": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+   "summary": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。",
+   "summary_original": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を考える。",
+   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+   "source_id": "itmedia_news",
+   "source_name": "ITmedia NEWS",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "政策・規制",
+   "published_at": "2026-12-30T14:12:48+09:00",
+   "collected_at": "2026-12-30T20:08:53.293719+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 23,
+   "priority": "reference",
+   "reasons": [
+    "政策・規制カテゴリ"
+   ]
+  },
   {
    "id": "284d505ad5aa6764",
    "title": "AIが進化しても残る難題　「リアルタイム翻訳」は会話に合う訳し方を選べるか",
@@ -14656,87 +14704,36 @@
     "EY",
     "OPENAI"
    ]
-  },
-  {
-   "id": "419dbe5041588d76",
-   "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
-   "title_original": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
-   "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
-   "summary_original": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "政策・規制",
-   "published_at": "2026-12-18T09:00:00+09:00",
-   "collected_at": "2026-12-18T10:19:53.898944+09:00",
-   "slot": "朝",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 29,
-   "priority": "watch",
-   "reasons": [
-    "政策・規制カテゴリ",
-    "GOOGLE"
-   ]
-  },
-  {
-   "id": "73dd2a7b8870ab58",
-   "title": "Market beyond your means",
-   "title_original": "Market beyond your means",
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "summary_original": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "source_id": "openai",
-   "source_name": "OpenAI News",
-   "lang": "en",
-   "region": "global",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-18T09:00:00+09:00",
-   "collected_at": "2026-12-19T02:26:04.860656+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 29,
-   "priority": "watch",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "一次情報・重要メディア",
-    "EY"
-   ]
   }
  ],
- "slot": "昼",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "14件 / 全20件",
+   "status": "10件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "4件 / 全50件",
+   "status": "2件 / 全50件",
    "ok": true
   },
   {
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "4件 / 全50件",
+   "status": "5件 / 全50件",
    "ok": true
   },
   {
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "1件 / 全30件",
+   "status": "AI関連なし（全30件）",
    "ok": true
   },
   {
@@ -14750,7 +14747,7 @@
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "6件 / 全30件",
+   "status": "3件 / 全30件",
    "ok": true
   },
   {
@@ -14820,7 +14817,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "5件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
@@ -14848,7 +14845,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "7件 / 全20件",
+   "status": "4件 / 全20件",
    "ok": true
   },
   {
