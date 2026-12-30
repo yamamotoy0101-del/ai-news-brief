@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T05:23:47.538607+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 28,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア、GOOGLE",
+   "item": {
+    "id": "dfe8bc833d0d1cce",
+    "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 32
+   }
+  },
+  {
+   "point": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+   "so_what": "（自動要約なし）スコアの根拠: 一次情報・重要メディア、ソフトバンク、富士通",
+   "item": {
+    "id": "84ec043729783671",
+    "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+    "source_name": "ITmedia AI+",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 30
+   }
+  },
+  {
+   "point": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとして",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、GOOGLE",
+   "item": {
+    "id": "2125b39325e4ac36",
+    "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+    "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "2030年には、企業の様々な業務でAIエージェントが人間に代わって判断し、処理を実行するようになるだろう。サイバーセキュリティーの分野も例外ではない。攻撃する側も防御する側もAIを駆使し、攻防のスピードは今より格段に速くなる。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "be52da05d534d22f",
+    "title": "AIに任せる時代　人間に問われる「采配力」",
+    "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700003/",
+    "source_name": "日経クロステック",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "9daf29af219c7a08",
+    "title": "AIに任せた業務を誰が監視する？　企業セキュリティの新たな問題",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+    "source_name": "ITmedia AI+",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+   "so_what": "（自動要約なし）スコアの根拠: 一次情報・重要メディア、OPENAI",
+   "item": {
+    "id": "654dd093d7c5993d",
+    "title": "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+    "source_name": "ITmedia AI+",
+    "category": "投資・M&A",
+    "region": "domestic",
+    "score": 27
+   }
+  }
+ ],
+ "watchlist": []
+}
