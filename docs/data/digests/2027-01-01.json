@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T05:39:25.905182+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 23,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、OPENAI",
+   "item": {
+    "id": "41d836294ae92fbc",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source_name": "TechCrunch (AI)",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 30
+   }
+  },
+  {
+   "point": "2027年、AIなど最新ITへの取り組み次第で企業の間に差が付いていく。成功するにはまず経営者がITで事業や組織を変えることを真剣に考える。続いてITの責任者は「変えたい」と思う事業部門の人を探し、手を組む。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "e8a9d24df2021ab3",
+    "title": "AI時代に輝くユーザー企業　消えるユーザー企業との違い",
+    "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020900021/121800233/",
+    "source_name": "日経クロステック",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "米Metaの最高AI責任者（CAIO）を務めるアレクサンダー・ワン氏は12月29日、AIが人間よりも事業を築くのがうまくなると語った際に、知的障害者に対する侮蔑語を使ったことを謝罪した。米紙ニューヨーク・タイムズが同日、夏の非公開会合での発言を報じた。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、META",
+   "item": {
+    "id": "4b3162d895ff300b",
+    "title": "知的障害者への侮蔑語で人間を揶揄　MetaのAI責任者が謝罪",
+    "url": "https://japan.cnet.com/article/35257162/",
+    "source_name": "CNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "中国の最高人民法院（最高裁判所）は、AI（人工知能）は中国の特許法上の「発明者」にはなれないとの最終判決を下した。12月30日に公表した判決の解説では、AIが生み出した発明そのものが特許で保護される可能性まで否定するものではないとしている。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ",
+   "item": {
+    "id": "f32640a9e6814e1c",
+    "title": "「AIは発明者になれない」中国の最高裁が最終判断　AIによる発明の特許保護は否定せず",
+    "url": "https://japan.cnet.com/article/35257163/",
+    "source_name": "CNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 26
+   }
+  },
+  {
+   "point": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、AMAZON",
+   "item": {
+    "id": "5d38687d9cc28471",
+    "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+    "source_name": "AWS Machine Learning Blog",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 24
+   }
+  },
+  {
+   "point": "AIの普及で極まった「摩擦ゼロ」の滑らかな社会は今、思考の空洞化やサイバー被害の連鎖、技術分断という死角を露呈している。熟練工の技などを手がかりに、2027年に実装すべき「意図的な摩擦」を問う。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "5021026ce892cc54",
+    "title": "2027年、AI支配の「滑らかすぎる社会」に抗う　凹凸に宿る熟練工の思想",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00139/123000112/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 24
+   }
+  }
+ ],
+ "watchlist": []
+}
