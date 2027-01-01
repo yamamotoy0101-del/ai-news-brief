@@ -1,6 +1,13 @@
 {
- "generated_at": "2027-01-01T20:43:11.114193+09:00",
+ "generated_at": "2027-01-02T04:29:11.938634+09:00",
  "runs": [
+  {
+   "at": "2027-01-02T04:29:11.938634+09:00",
+   "slot": "朝",
+   "fetched": 17,
+   "added": 2,
+   "enriched": 0
+  },
   {
    "at": "2027-01-01T20:43:11.114193+09:00",
    "slot": "夜",
@@ -203,16 +210,57 @@
    "fetched": 135,
    "added": 51,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-23T03:48:14.506184+09:00",
-   "slot": "夜",
-   "fetched": 120,
-   "added": 9,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "953292800cf8febc",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "title_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "summary_original": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "その他",
+   "published_at": "2027-01-02T01:56:47+09:00",
+   "collected_at": "2027-01-02T04:29:11.938634+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 11,
+   "priority": "reference",
+   "reasons": [
+    "ANTHROPIC"
+   ]
+  },
+  {
+   "id": "c6fd94d5401c2a25",
+   "title": "Meet the new tech laws of 2027",
+   "title_original": "Meet the new tech laws of 2027",
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+   "summary_original": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source_id": "verge_ai",
+   "source_name": "The Verge (AI)",
+   "lang": "en",
+   "region": "global",
+   "category": "政策・規制",
+   "published_at": "2027-01-01T22:00:00+09:00",
+   "collected_at": "2027-01-02T04:29:11.938634+09:00",
+   "slot": "朝",
+   "translated": false,
+   "insight": "",
+   "confidence": "",
+   "score": 20,
+   "priority": "reference",
+   "reasons": [
+    "政策・規制カテゴリ"
+   ]
+  },
   {
    "id": "352031f85860d259",
    "title": "OpenAIのAI、「宇宙検閲官仮説」に反例を提示　ブラックホールに隠れない特異点",
@@ -14656,65 +14704,15 @@
     "政策・規制カテゴリ",
     "ANTHROPIC"
    ]
-  },
-  {
-   "id": "e8a3a402c6ac52f2",
-   "title": "Introducing GLM 5.4 on Amazon Bedrock",
-   "title_original": "Introducing GLM 5.4 on Amazon Bedrock",
-   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
-   "summary_original": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-   "source_id": "aws_ml",
-   "source_name": "AWS Machine Learning Blog",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-19T04:10:24+09:00",
-   "collected_at": "2026-12-19T10:07:30.080283+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 16,
-   "priority": "reference",
-   "reasons": [
-    "NEC",
-    "AMAZON"
-   ]
-  },
-  {
-   "id": "f297deb1ca68aec8",
-   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-   "title_original": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
-   "summary_original": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-   "source_id": "aws_ml",
-   "source_name": "AWS Machine Learning Blog",
-   "lang": "en",
-   "region": "global",
-   "category": "企業導入",
-   "published_at": "2026-12-19T03:44:55+09:00",
-   "collected_at": "2026-12-19T10:07:30.080283+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 16,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ",
-    "AMAZON"
-   ]
   }
  ],
- "slot": "夜",
+ "slot": "朝",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "3件 / 全20件",
+   "status": "1件 / 全20件",
    "ok": true
   },
   {
@@ -14728,7 +14726,7 @@
    "id": "itmedia_news",
    "name": "ITmedia NEWS",
    "region": "domestic",
-   "status": "2件 / 全50件",
+   "status": "AI関連なし（全50件）",
    "ok": true
   },
   {
@@ -14756,7 +14754,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "4件 / 全30件",
+   "status": "3件 / 全30件",
    "ok": true
   },
   {
@@ -14861,7 +14859,7 @@
    "id": "verge_ai",
    "name": "The Verge (AI)",
    "region": "global",
-   "status": "1件 / 全10件",
+   "status": "3件 / 全10件",
    "ok": true
   },
   {
