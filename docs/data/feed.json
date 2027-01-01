@@ -1,6 +1,13 @@
 {
- "generated_at": "2027-01-01T11:34:34.170693+09:00",
+ "generated_at": "2027-01-01T20:43:11.114193+09:00",
  "runs": [
+  {
+   "at": "2027-01-01T20:43:11.114193+09:00",
+   "slot": "夜",
+   "fetched": 20,
+   "added": 2,
+   "enriched": 0
+  },
   {
    "at": "2027-01-01T11:34:34.170693+09:00",
    "slot": "昼",
@@ -203,16 +210,58 @@
    "fetched": 120,
    "added": 9,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-22T19:40:11.786251+09:00",
-   "slot": "夜",
-   "fetched": 140,
-   "added": 22,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "352031f85860d259",
+   "title": "OpenAIのAI、「宇宙検閲官仮説」に反例を提示　ブラックホールに隠れない特異点",
+   "title_original": "OpenAIのAI、「宇宙検閲官仮説」に反例を提示　ブラックホールに隠れない特異点",
+   "summary": "米OpenAIは12月31日、未公開のAIモデルが、物理学者ロジャー・ペンローズ氏の提唱した「宇宙検閲官仮説」の反例を数学的に構成したと発表した。一般相対性理論の枠内で、重力崩壊によってブラックホールに隠れない特異点が生じ得ることや、同じ初期条件から将来の時空が一意に定まらない場合があることを示したという。",
+   "summary_original": "米OpenAIは12月31日、未公開のAIモデルが、物理学者ロジャー・ペンローズ氏の提唱した「宇宙検閲官仮説」の反例を数学的に構成したと発表した。一般相対性理論の枠内で、重力崩壊によってブラックホールに隠れない特異点が生じ得ることや、同じ初期条件から将来の時空が一意に定まらない場合があることを示したという。",
+   "url": "https://japan.cnet.com/article/35257193/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "技術・モデル",
+   "published_at": "2027-01-01T16:16:00+09:00",
+   "collected_at": "2027-01-01T20:43:11.114193+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 22,
+   "priority": "reference",
+   "reasons": [
+    "OPENAI"
+   ]
+  },
+  {
+   "id": "5f25b504316bbec8",
+   "title": "米政府、暗号技術「P-256」などの利用を28年から原則禁止　8年前倒し",
+   "title_original": "米政府、暗号技術「P-256」などの利用を28年から原則禁止　8年前倒し",
+   "summary": "米政府は12月30日、AIの進化などを受け、一部の公開鍵暗号から新しい暗号方式への移行期限を8年前倒しした。通信や電子署名に使われる「P-256」「Ed25519」などが対象で、米国立標準技術研究所（NIST）の新たな指針では、一般的な移行期限が2035年末から2027年末となる。",
+   "summary_original": "米政府は12月30日、AIの進化などを受け、一部の公開鍵暗号から新しい暗号方式への移行期限を8年前倒しした。通信や電子署名に使われる「P-256」「Ed25519」などが対象で、米国立標準技術研究所（NIST）の新たな指針では、一般的な移行期限が2035年末から2027年末となる。",
+   "url": "https://japan.cnet.com/article/35257184/",
+   "source_id": "cnet_jp",
+   "source_name": "CNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "政策・規制",
+   "published_at": "2027-01-01T12:49:00+09:00",
+   "collected_at": "2027-01-01T20:43:11.114193+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 34,
+   "priority": "watch",
+   "reasons": [
+    "政策・規制カテゴリ",
+    "NIST"
+   ]
+  },
   {
    "id": "c629ea32a084d3f9",
    "title": "SpaceXSI、最新AI「Grok 5」発表　テスラの開発試験でAstraやFable超え",
@@ -14657,65 +14706,15 @@
     "企業導入カテゴリ",
     "AMAZON"
    ]
-  },
-  {
-   "id": "892b550766625b01",
-   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-   "title_original": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
-   "summary_original": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-   "source_id": "aws_ml",
-   "source_name": "AWS Machine Learning Blog",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-19T03:17:12+09:00",
-   "collected_at": "2026-12-19T10:07:30.080283+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 11,
-   "priority": "reference",
-   "reasons": [
-    "AMAZON"
-   ]
-  },
-  {
-   "id": "d714817ae2f94085",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "title_original": "OpenAI adds live video chat to ChatGPT",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-   "summary_original": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source_id": "techcrunch_ai",
-   "source_name": "TechCrunch (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-19T01:00:00+09:00",
-   "collected_at": "2026-12-19T02:26:04.860656+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 30,
-   "priority": "watch",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "EY",
-    "OPENAI"
-   ]
   }
  ],
- "slot": "昼",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "5件 / 全20件",
+   "status": "3件 / 全20件",
    "ok": true
   },
   {
@@ -14736,14 +14735,14 @@
    "id": "atmarkit",
    "name": "＠IT",
    "region": "domestic",
-   "status": "1件 / 全30件",
+   "status": "AI関連なし（全30件）",
    "ok": true
   },
   {
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "8件 / 全20件",
+   "status": "5件 / 全20件",
    "ok": true
   },
   {
@@ -14757,7 +14756,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "5件 / 全30件",
+   "status": "4件 / 全30件",
    "ok": true
   },
   {
@@ -14820,7 +14819,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "5件 / 全20件",
+   "status": "1件 / 全20件",
    "ok": true
   },
   {
@@ -14848,7 +14847,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "3件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
