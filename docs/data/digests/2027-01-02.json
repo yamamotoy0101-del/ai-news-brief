@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T05:58:35.978538+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 18,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "米政府は12月30日、AIの進化などを受け、一部の公開鍵暗号から新しい暗号方式への移行期限を8年前倒しした。通信や電子署名に使われる「P-256」「Ed25519」などが対象で、米国立標準技術研究所（NIST）の新たな指針では、一般的な移行期限が2035年末から2027年末となる。",
+   "so_what": "（自動要約なし）スコアの根拠: 政策・規制カテゴリ、NIST",
+   "item": {
+    "id": "5f25b504316bbec8",
+    "title": "米政府、暗号技術「P-256」などの利用を28年から原則禁止　8年前倒し",
+    "url": "https://japan.cnet.com/article/35257184/",
+    "source_name": "CNET Japan",
+    "category": "政策・規制",
+    "region": "domestic",
+    "score": 34
+   }
+  },
+  {
+   "point": "ARTEX（アルテックス）やCairn（ケルン）といった侵入テスト用AI（人工知能）エージェントをサイバー攻撃者が悪用し始めている。対抗策として思いつくのが、そういったAIエージェントで自社システムを診断することだ。まさに本来の使い方である。だが、診断の際には注意が必要だという。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "39e694a8a83d8bfe",
+    "title": "AIによる侵入テストに落とし穴　新たな脆弱性を招くおそれ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/",
+    "source_name": "日経クロステック",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 30
+   }
+  },
+  {
+   "point": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ、EY、OPENAI",
+   "item": {
+    "id": "41d836294ae92fbc",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source_name": "TechCrunch (AI)",
+    "category": "コンサル・組織",
+    "region": "global",
+    "score": 30
+   }
+  },
+  {
+   "point": "米SpaceX Super Intelligence（SpaceXSI）は12月31日、ソフトウェア開発や技術者の業務に重点を置いた最新AIモデル「Grok 5」のベータ版を発表した。テスラの自動車や人型ロボットのソフトウェア開発を想定した試験では、推論時の費用を抑えた設定でも、米OpenAIの「GPT-6.3 Ast",
+   "so_what": "（自動要約なし）スコアの根拠: OPENAI、ANTHROPIC",
+   "item": {
+    "id": "c629ea32a084d3f9",
+    "title": "SpaceXSI、最新AI「Grok 5」発表　テスラの開発試験でAstraやFable超え",
+    "url": "https://japan.cnet.com/article/35257182/",
+    "source_name": "CNET Japan",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 28
+   }
+  },
+  {
+   "point": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "577d146feeb7cd16",
+    "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+    "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+    "source_name": "ITmedia AI+",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 24
+   }
+  },
+  {
+   "point": "機械学習手法の1つである「強化学習」は、AI（人工知能）の性能向上の原動力だ。一方で「AIの暴走」の原因だとの指摘もある。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ、一次情報・重要メディア",
+   "item": {
+    "id": "5c85306083afe36e",
+    "title": "強化学習は人類の敵か味方か　「報酬ハッキング」の深い闇",
+    "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100111/122300194/",
+    "source_name": "日経クロステック",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 24
+   }
+  }
+ ],
+ "watchlist": []
+}
