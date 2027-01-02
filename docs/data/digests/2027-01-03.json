@@ -1,0 +1,89 @@
+{
+ "date": "2027-01-03",
+ "generated_at": "2027-01-03T04:02:27.320377+09:00",
+ "generated_by": "score-only",
+ "candidate_count": 12,
+ "headline": "重要度スコア上位の記事（自動要約なし）",
+ "overview": "Claude APIが利用できなかったため、要約は生成していません。以下はキーワードベースの重要度スコアが高い順に並べた記事です。",
+ "highlights": [
+  {
+   "point": "Anthropicは、生成AI「Claude」のチャットやプロジェクト、アーティファクトのタイトルを、不正アカウント検知の委託先であるSiftへ約2年半にわたり誤って送信していたと公表した。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ、ANTHROPIC",
+   "item": {
+    "id": "10fa5503513ae336",
+    "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+    "url": "https://japan.cnet.com/article/35257203/",
+    "source_name": "CNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 29
+   }
+  },
+  {
+   "point": "AIボイスレコーダーを手掛けるPlaudは12月31日、クラウドに保存されていた一部ユーザーの録音データや文字起こし、AIによる要約に第三者が不正アクセスしたと発表した。これらのデータが漏洩した可能性がある。ユーザーには順次メールで通知している。",
+   "so_what": "（自動要約なし）スコアの根拠: リスク・ガバナンスカテゴリ",
+   "item": {
+    "id": "1d421cb1efe924c8",
+    "title": "AIボイスレコーダー「Plaud」、録音データや文字起こしに不正アクセスを確認",
+    "url": "https://japan.cnet.com/article/35257204/",
+    "source_name": "CNET Japan",
+    "category": "リスク・ガバナンス",
+    "region": "domestic",
+    "score": 25
+   }
+  },
+  {
+   "point": "東京六大学野球で長く最下位に甘んじている、東京大学野球部。首脳陣や選手たちとは別に、2020年からアナリスト組織を立ち上げ、AIなどを駆使しながらデータ分析や戦略の立案を行っている。2027年度のチームから新設された役職「チーフアナリスト」に就いた、3年生の榎 祥吾さんに組織運営の裏側を聞いた。",
+   "so_what": "（自動要約なし）スコアの根拠: コンサル・組織カテゴリ",
+   "item": {
+    "id": "580c0065b1a106db",
+    "title": "プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫",
+    "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+    "source_name": "ITmedia NEWS",
+    "category": "コンサル・組織",
+    "region": "domestic",
+    "score": 22
+   }
+  },
+  {
+   "point": "米OpenAIのAIコーディングツール「Codex」のデスクトップ版で、AIの学習へのデータ利用と分析データの収集をいずれも無効にしていても、端末内のコードの変更内容などが同社のサーバーに送信される不具合が見つかった。OpenAIは問題の機能を停止し、受信したデータの削除を進めているという。",
+   "so_what": "（自動要約なし）スコアの根拠: OPENAI",
+   "item": {
+    "id": "287ca50767e9717d",
+    "title": "ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信　研究者が報告",
+    "url": "https://japan.cnet.com/article/35257206/",
+    "source_name": "CNET Japan",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 22
+   }
+  },
+  {
+   "point": "2026年4月からZDNET Japanに再び専任するようになってから驚いたのはAIエージェントの可能性です。",
+   "so_what": "（自動要約なし）スコアの根拠: 企業導入カテゴリ",
+   "item": {
+    "id": "d55adaf36e2b8502",
+    "title": "「AIエージェントって何ですか？　食べたことないです」な人間が見たAIエージェントの可能性と脅威",
+    "url": "https://japan.zdnet.com/article/35256472/",
+    "source_name": "ZDNET Japan",
+    "category": "企業導入",
+    "region": "domestic",
+    "score": 19
+   }
+  },
+  {
+   "point": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+   "so_what": "（自動要約なし）スコアの根拠: 一次情報・重要メディア",
+   "item": {
+    "id": "4fa1b8e88221ef05",
+    "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+    "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+    "source_name": "ITmedia AI+",
+    "category": "技術・モデル",
+    "region": "domestic",
+    "score": 19
+   }
+  }
+ ],
+ "watchlist": []
+}
