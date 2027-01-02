@@ -1,6 +1,13 @@
 {
- "generated_at": "2027-01-02T11:33:02.238872+09:00",
+ "generated_at": "2027-01-02T19:43:45.799920+09:00",
  "runs": [
+  {
+   "at": "2027-01-02T19:43:45.799920+09:00",
+   "slot": "夜",
+   "fetched": 19,
+   "added": 1,
+   "enriched": 0
+  },
   {
    "at": "2027-01-02T11:33:02.238872+09:00",
    "slot": "昼",
@@ -203,16 +210,33 @@
    "fetched": 100,
    "added": 10,
    "enriched": 0
-  },
-  {
-   "at": "2026-12-23T19:43:42.650340+09:00",
-   "slot": "夜",
-   "fetched": 120,
-   "added": 26,
-   "enriched": 0
   }
  ],
  "items": [
+  {
+   "id": "d55adaf36e2b8502",
+   "title": "「AIエージェントって何ですか？　食べたことないです」な人間が見たAIエージェントの可能性と脅威",
+   "title_original": "「AIエージェントって何ですか？　食べたことないです」な人間が見たAIエージェントの可能性と脅威",
+   "summary": "2026年4月からZDNET Japanに再び専任するようになってから驚いたのはAIエージェントの可能性です。",
+   "summary_original": "2026年4月からZDNET Japanに再び専任するようになってから驚いたのはAIエージェントの可能性です。",
+   "url": "https://japan.zdnet.com/article/35256472/",
+   "source_id": "zdnet_jp",
+   "source_name": "ZDNET Japan",
+   "lang": "ja",
+   "region": "domestic",
+   "category": "企業導入",
+   "published_at": "2027-01-02T12:00:00+09:00",
+   "collected_at": "2027-01-02T19:43:45.799920+09:00",
+   "slot": "夜",
+   "translated": true,
+   "insight": "",
+   "confidence": "",
+   "score": 19,
+   "priority": "reference",
+   "reasons": [
+    "企業導入カテゴリ"
+   ]
+  },
   {
    "id": "580c0065b1a106db",
    "title": "プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫",
@@ -14479,131 +14503,9 @@
    "reasons": [
     "GOOGLE"
    ]
-  },
-  {
-   "id": "c7e8455de51552a0",
-   "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
-   "title_original": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
-   "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
-   "summary_original": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-   "source_id": "itmedia_news",
-   "source_name": "ITmedia NEWS",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "リスク・ガバナンス",
-   "published_at": "2026-12-19T18:56:09+09:00",
-   "collected_at": "2026-12-20T01:34:51.571637+09:00",
-   "slot": "夜",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 25,
-   "priority": "watch",
-   "reasons": [
-    "リスク・ガバナンスカテゴリ"
-   ]
-  },
-  {
-   "id": "dd2c16faa665b769",
-   "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-   "title_original": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-   "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-   "summary_original": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-19T18:13:57+09:00",
-   "collected_at": "2026-12-19T18:34:16.263564+09:00",
-   "slot": "夜",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 29,
-   "priority": "watch",
-   "reasons": [
-    "ROI",
-    "OPENAI"
-   ]
-  },
-  {
-   "id": "975d1526cf706c8c",
-   "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-   "title_original": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-   "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
-   "summary_original": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
-   "source_id": "itmedia_ai",
-   "source_name": "ITmedia AI+",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "その他",
-   "published_at": "2026-12-19T13:00:00+09:00",
-   "collected_at": "2026-12-19T18:34:16.263564+09:00",
-   "slot": "夜",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 13,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "a68fbf789163801b",
-   "title": "Google、新AIモデル「Gemini Helium」を発表　処理を高速化、無料版にも導入",
-   "title_original": "Google、新AIモデル「Gemini Helium」を発表　処理を高速化、無料版にも導入",
-   "summary": "米Googleは12月18日（現地時間）、複数の手順を伴う作業を高速化した新AIモデル「Gemini Helium」（ヘリウム）を発表した。同日から世界各地で順次提供を始め、無料版の「Gemini」アプリにも導入した。",
-   "summary_original": "米Googleは12月18日（現地時間）、複数の手順を伴う作業を高速化した新AIモデル「Gemini Helium」（ヘリウム）を発表した。同日から世界各地で順次提供を始め、無料版の「Gemini」アプリにも導入した。",
-   "url": "https://japan.cnet.com/article/35256644/",
-   "source_id": "cnet_jp",
-   "source_name": "CNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "企業導入",
-   "published_at": "2026-12-19T12:50:00+09:00",
-   "collected_at": "2026-12-19T18:34:16.263564+09:00",
-   "slot": "夜",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 23,
-   "priority": "reference",
-   "reasons": [
-    "企業導入カテゴリ",
-    "GOOGLE"
-   ]
-  },
-  {
-   "id": "57f9a72779e2bf2d",
-   "title": "イーロン・マスク氏も「大体その通り」--2027年以降の予測、その内容とは",
-   "title_original": "イーロン・マスク氏も「大体その通り」--2027年以降の予測、その内容とは",
-   "summary": "必要なときだけAIの「部署」を立ち上げ、仕事が終われば解散する。米OpenAIや米Anthropicに出資した投資家のエラッド・ギル氏は12月17日（米国時間）、テクノロジー企業でこうした働き方が広がるとの予測を公表した。2027年以降のAIの進化を展望した同氏の投稿に、実業家のイーロン・マスク氏はXで「大体その通りだと思う（Sounds about right）」と返信した。どの予測に賛同したかは明らかにしていない。",
-   "summary_original": "必要なときだけAIの「部署」を立ち上げ、仕事が終われば解散する。米OpenAIや米Anthropicに出資した投資家のエラッド・ギル氏は12月17日（米国時間）、テクノロジー企業でこうした働き方が広がるとの予測を公表した。2027年以降のAIの進化を展望した同氏の投稿に、実業家のイーロン・マスク氏はXで「大体その通りだと思う（Sounds about right）」と返信した。どの予測に賛同したかは明らかにしていない。",
-   "url": "https://japan.cnet.com/article/35256641/",
-   "source_id": "cnet_jp",
-   "source_name": "CNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "コンサル・組織",
-   "published_at": "2026-12-19T11:50:00+09:00",
-   "collected_at": "2026-12-19T18:34:16.263564+09:00",
-   "slot": "夜",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 34,
-   "priority": "watch",
-   "reasons": [
-    "コンサル・組織カテゴリ",
-    "OPENAI",
-    "ANTHROPIC"
-   ]
   }
  ],
- "slot": "昼",
+ "slot": "夜",
  "sources": [
   {
    "id": "itmedia_ai",
@@ -14637,14 +14539,14 @@
    "id": "nikkei_xtech",
    "name": "日経クロステック",
    "region": "domestic",
-   "status": "5件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
    "id": "zdnet_jp",
    "name": "ZDNET Japan",
    "region": "domestic",
-   "status": "1件 / 全30件",
+   "status": "2件 / 全30件",
    "ok": true
   },
   {
@@ -14665,7 +14567,7 @@
    "id": "impress_internet",
    "name": "INTERNET Watch",
    "region": "domestic",
-   "status": "1件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
@@ -14714,7 +14616,7 @@
    "id": "aws_ml",
    "name": "AWS Machine Learning Blog",
    "region": "global",
-   "status": "1件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
@@ -14742,7 +14644,7 @@
    "id": "techcrunch_ai",
    "name": "TechCrunch (AI)",
    "region": "global",
-   "status": "2件 / 全20件",
+   "status": "AI関連なし（全20件）",
    "ok": true
   },
   {
