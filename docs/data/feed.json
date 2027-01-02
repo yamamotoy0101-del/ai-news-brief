@@ -1,6 +1,13 @@
 {
- "generated_at": "2027-01-02T19:43:45.799920+09:00",
+ "generated_at": "2027-01-03T02:55:22.770460+09:00",
  "runs": [
+  {
+   "at": "2027-01-03T02:55:22.770460+09:00",
+   "slot": "夜",
+   "fetched": 15,
+   "added": 0,
+   "enriched": 0
+  },
   {
    "at": "2027-01-02T19:43:45.799920+09:00",
    "slot": "夜",
@@ -202,13 +209,6 @@
    "slot": "昼",
    "fetched": 117,
    "added": 46,
-   "enriched": 0
-  },
-  {
-   "at": "2026-12-24T03:42:29.321233+09:00",
-   "slot": "夜",
-   "fetched": 100,
-   "added": 10,
    "enriched": 0
   }
  ],
@@ -14413,96 +14413,6 @@
     "リスク・ガバナンスカテゴリ",
     "ANTHROPIC"
    ]
-  },
-  {
-   "id": "62ac0a4ffafce5f9",
-   "title": "The year AI got better, and the backlash got worse",
-   "title_original": "The year AI got better, and the backlash got worse",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-   "summary_original": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "source_id": "verge_ai",
-   "source_name": "The Verge (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-20T00:00:00+09:00",
-   "collected_at": "2026-12-20T09:39:53.223167+09:00",
-   "slot": "朝",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 8,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "e6d959b1ae835dec",
-   "title": "Of course AI can’t make GTA VI",
-   "title_original": "Of course AI can’t make GTA VI",
-   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-   "summary_original": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "source_id": "verge_ai",
-   "source_name": "The Verge (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "技術・モデル",
-   "published_at": "2026-12-19T23:00:00+09:00",
-   "collected_at": "2026-12-20T01:34:51.571637+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 8,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "628588c4c4ef8887",
-   "title": "Our favorite Installer things of 2026",
-   "title_original": "Our favorite Installer things of 2026",
-   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-   "summary_original": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "source_id": "verge_ai",
-   "source_name": "The Verge (AI)",
-   "lang": "en",
-   "region": "global",
-   "category": "その他",
-   "published_at": "2026-12-19T22:00:00+09:00",
-   "collected_at": "2026-12-20T01:34:51.571637+09:00",
-   "slot": "夜",
-   "translated": false,
-   "insight": "",
-   "confidence": "",
-   "score": 5,
-   "priority": "reference",
-   "reasons": []
-  },
-  {
-   "id": "a169743a8773acb7",
-   "title": "Google、新音声AI「Gemini Live Duplex 1」発表　人間のように「話しながら聞く」が可能に",
-   "title_original": "Google、新音声AI「Gemini Live Duplex 1」発表　人間のように「話しながら聞く」が可能に",
-   "summary": "米Googleは12月16日（現地時間）、人が話している途中でも、間違いに気付けばその場で指摘できる音声対話AI「Gemini Live Duplex 1」を発表した。相手の話を聞きながら相づちを打つこともできる。主に英語向けに調整したモデルで、日本でも開発者向けの「Google AI Studio」で試せる。対象は18歳以上で、無料枠でも利用できる。",
-   "summary_original": "米Googleは12月16日（現地時間）、人が話している途中でも、間違いに気付けばその場で指摘できる音声対話AI「Gemini Live Duplex 1」を発表した。相手の話を聞きながら相づちを打つこともできる。主に英語向けに調整したモデルで、日本でも開発者向けの「Google AI Studio」で試せる。対象は18歳以上で、無料枠でも利用できる。",
-   "url": "https://japan.cnet.com/article/35256650/",
-   "source_id": "cnet_jp",
-   "source_name": "CNET Japan",
-   "lang": "ja",
-   "region": "domestic",
-   "category": "技術・モデル",
-   "published_at": "2026-12-19T21:30:00+09:00",
-   "collected_at": "2026-12-20T01:34:51.571637+09:00",
-   "slot": "夜",
-   "translated": true,
-   "insight": "",
-   "confidence": "",
-   "score": 20,
-   "priority": "reference",
-   "reasons": [
-    "GOOGLE"
-   ]
   }
  ],
  "slot": "夜",
@@ -14511,14 +14421,14 @@
    "id": "itmedia_ai",
    "name": "ITmedia AI+",
    "region": "domestic",
-   "status": "3件 / 全20件",
+   "status": "2件 / 全20件",
    "ok": true
   },
   {
    "id": "itmedia_enterprise",
    "name": "ITmedia エンタープライズ",
    "region": "domestic",
-   "status": "1件 / 全50件",
+   "status": "AI関連なし（全50件）",
    "ok": true
   },
   {
@@ -14553,7 +14463,7 @@
    "id": "cnet_jp",
    "name": "CNET Japan",
    "region": "domestic",
-   "status": "7件 / 全30件",
+   "status": "5件 / 全30件",
    "ok": true
   },
   {
